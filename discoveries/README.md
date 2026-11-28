@@ -2,6 +2,7 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Checking trial inputs in the Swiss RSV assessment](swiss-rsv-evidence-audit/): reconciles observed versus missing trial outcomes and traces a hospitalization multiplier to its original follow-up window and statistical measure. No change to policy or model results is claimed.
 - [Two source-label discrepancies in ENRICH reporting](enrich-reporting-check/): verifies reversed subgroup count labels and distinguishes a guideline's day-30 prose from its source's day-180 counts. No change to treatment estimates or pooled analysis is claimed.
 - [Three reporting checks in refractory cardiac arrest studies](ohca-reporting-check/): verifies a baseline-rhythm percentage, a mislabeled follow-up row, and the distinction between discharge survival and neurological status. No inference about treatment or the pooled analysis.
 

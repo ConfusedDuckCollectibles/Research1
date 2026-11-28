@@ -1,0 +1,76 @@
+{
+  "melody": [
+    {
+      "endpoint": "RSV-related lower respiratory tract infection with hospitalization",
+      "hta": [
+        40,
+        38
+      ],
+      "events": [
+        9,
+        20
+      ],
+      "imputation": [
+        31,
+        18
+      ],
+      "crudeObservedRelativeReductionPercent": 77.533599,
+      "ifHTACountsWereUsedAsObservedPercent": 47.447015
+    },
+    {
+      "endpoint": "Medically attended RSV-related lower respiratory tract infection",
+      "hta": [
+        55,
+        71
+      ],
+      "events": [
+        24,
+        54
+      ],
+      "imputation": [
+        31,
+        17
+      ],
+      "crudeObservedRelativeReductionPercent": 77.810962,
+      "ifHTACountsWereUsedAsObservedPercent": 61.325444
+    }
+  ],
+  "harmony": [
+    {
+      "endpoint": "RSV hospitalization",
+      "season": [
+        11,
+        60
+      ],
+      "day180": [
+        12,
+        68
+      ],
+      "observedPer1000DifferenceSeason": 12.196866,
+      "observedPer1000DifferenceDay180": 13.947864
+    },
+    {
+      "endpoint": "Very severe RSV hospitalization",
+      "season": [
+        5,
+        19
+      ],
+      "day180": [
+        6,
+        24
+      ],
+      "observedPer1000DifferenceSeason": 3.486649,
+      "observedPer1000DifferenceDay180": 4.485751
+    }
+  ],
+  "illustrativeInputOnly": {
+    "firstSeasonIRR": 0.104,
+    "day180IRR": 0.097,
+    "relativeChangePct": -6.730769,
+    "fixedCoverageBlendBeforeWaning": [
+      0.241984,
+      0.236062
+    ]
+  }
+}
+
