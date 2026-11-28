@@ -1,0 +1,1 @@
+{"minimum":[272,204,136],"cubic5":[[[0,1,2,3,4],8,8],[[0,1,2,3,5],5,5],[[0,1,2,4,5],1,1],[[0,1,2,3,6],12,12]],"cubic6":{"normalizations":204,"linear":2136,"congruent":0,"sols":[]},"quartic":[[1,240,240],[3,120,120],[9,32,32],[10,48,48]],"liftShapes":[24,264],"rawTuplesMatchFrozen":true,"chartReplayMatches":true}

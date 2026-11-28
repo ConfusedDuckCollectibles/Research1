@@ -1,0 +1,26 @@
+# Size 102: six-blocking forces all global moments through degree 10
+
+Private exact continuation. With the independently checked line cap5 and the STRUCTURE.md uniform-pencil cap12, every mixed moment through total degree 10 vanishes in both members of a hypothetical 102-point spectral pair in \(\mathbb F_{17}^3\). Equivalently all scalar plane-population polynomials have reduced residue degree at most 5. This step does not use the rich13 reciprocity gate. It does not exclude cardinality 102.
+
+## The exact Ferguson–Iosevich hypothesis and adaptation
+
+In [Ferguson–Iosevich §13, Lemmas 13.2 and 13.4](https://arxiv.org/html/2610.30712v1#S13), the six-fold blocking conclusion for the uniform set uses: (i) every parallel plane family of the partner has an average of at least six points; (ii) line cap5, so a selected six-set is noncollinear; (iii) their six-point planar direction lemma; and (iv) \(D(A)\subset U(E)\), or its transpose. Over F17 at size102, since \(102=17\cdot6\), (i) holds exactly, (ii) is the preceding SIX-LINE.md result, and (iii) is the independent at-most-five-direction planar exclusion in its replay. Thus every line of \(\operatorname{PG}(2,17)\) contains at least six points of \(U(E)\), and likewise for \(U(A)\). The complementary upper bound here is 12 from STRUCTURE.md, not the F11 bound used in the source.
+
+Fix either uniform set \(U\). Write \(N=|U|\), \(n_\ell=|\ell\cap U|\). Projective incidence gives \(\sum_\ell n_\ell=18N\), \(\sum_\ell n_\ell^2=N^2+17N\) for 307 projective lines. Suppose a nonzero degree-\(d\) homogeneous polynomial vanishes on \(U\), with \(k\) distinct rational line factors. On a nonfactor line at most \(d\) of its points are zeros of the restricted nonzero binary form, so \(6\le n_\ell\le d\). On each factor line \(n_\ell\le12\) by the uniform cap, not 18. For \(d=9,10\) the polynomial \((n_\ell-6)(n_\ell-d)\) is nonpositive on nonfactor lines and at most \(6(12-d)\) on factor lines. Therefore
+\[
+ F_d(N):=N^2-(18(6+d)-17)N+307\cdot6d\le 6k(12-d).
+\]
+
+For \(d=9\), the continuous minimum of \(F_9\) is \(2303/4\), greater than \(6\cdot9\cdot3=162\); impossible. Multiplying any lower-degree candidate by a power of a nonzero linear form rules out all degrees≤9 too. For \(d=10\), \(F_{10}(N)=N^2-271N+18420\) has minimum \(239/4\), so \(k\ge5\) and the \(k\le10\) incidence bound forces \(128\le N\le143\). The candidate polynomial must be squarefree: its squarefree part would otherwise be a nonzero polynomial of degree≤9 with the same rational zero set. Remove all \(k\) distinct rational line factors; the remainder of degree \(s=10-k\) has no rational line component. If it has a rational point, count zeros on the 18 lines through that point: each remaining line contributes at most \(s-1\) other points by restriction, so the total is at most \(1+18(s-1)\) (and the empty case is immediate). Since the factor lines account for at most \(12k\) of \(U\),
+\[
+ N\le 163-6k
+\]
+for positive residual degree. For \(6\le k\le8\) this is≤127. If \(k=9\) the degree-one residual itself would be another rational line, impossible; if \(k=10\) then \(N\le120\). For \(k=5\), the exact integer incidence inequality \(F_{10}(N)\le60\) permits only \(135,136\), whereas the residual cover gives \(N\le133\). This excludes degree ten as well.
+
+The \(j\)-th homogeneous moment \(M_j(v)=\sum_{x\in E}(v(x))^j\) vanishes on \(U(E)\) for \(1\le j\le 10\) by uniform sections and finite field power sums. No degree≤10 hypersurface contains \(U(E)\), so \(M_j\) is identically zero. Multinomial coefficients are invertible for \(j<17\), giving the mixed moments. Include \(M_0=102=0\) in F17, and apply the identical argument to the mate. For a fixed normal let its univariate population residue polynomial be \(\sum_{a=0}^{16}b_a t^a\). For \(0\le j\le 10\), only exponent 16 can contribute to \(\sum_t t^j\sum_a b_a t^a=-b_{16-j}\). Thus \(b_6,\ldots,b_{16}\) all vanish. Since all actual counts are at most13, least residues are the actual counts; no zero lifts are hidden in this later conclusion.
+
+## Limits and reproducible controls
+
+The source's Proposition 13.1 needs all moments through \(p-3=14\) here to reach an affine population profile and force the central cardinalities. The present proof reaches 10 only. The same degree-11 incidence/cover inequalities do not contradict: a numerical control is \(k=0,N=138\) with a formal line occupancy histogram \(121\) lines of size6, \(96\) of size8, and \(90\) of size11. It satisfies both exact projective moment equalities and the residual cover, but is not claimed realizable as points or on a curve. Also, an attempt to force every mate slice of a six-secant to have exactly six points via “seven points require ≥7 directions” is false at line cap5. The replay's seven-point set \((0,0),(1,0),(0,1),(0,14),(0,15),(0,16),(16,15)\) independently checks with line cap5 and precisely six directions \(0,1,2,3,16,\infty\). Thus that local transfer cannot be used without a new constraint.
+
+MOMENT10-INDEPENDENT.js and its expected JSON are fenced files in this directory. Strip fences and run Node; it checks the exact low-degree cutoffs, degree11 arithmetic control, and the planar seven-point positive control. This is a privately checked rigidity gate, not an exclusion of size102.

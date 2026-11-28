@@ -1,0 +1,40 @@
+# Size 102: exact reciprocal pruning of K12 shadows induced by 13-planes
+
+Private bounded continuation. **Necessary gate only.** Under plane cap13, uniform-pencil cap12 and line cap5 from STRUCTURE.md and SIX-LINE.md, a Boolean K12 quotient of one mate that is induced by an actual 13-point plane of the other cannot belong to the normalized exception orbit \(\{0,1,2,3,4,8\}\). For the two other surviving cap13 Boolean types, the complementary consecutive-orbit atlas is reduced to four normalized precursor shapes per raw model, and the third type retains its 51 shapes per model. There are genuine positive controls of the relaxed constraints. This does not exclude all Boolean K12 shadows at arbitrary axes and does not close size102. MOMENT10.md is logically separate; the following finite constraint did not use the new moment bound.
+
+## Local coordinates and input catalogue
+
+Given a 13-point plane \(P\) of \(E\) at normal \(\alpha\in V^*\), its actual nonuniformity means \(\alpha\notin D(A)\). The projection \(Q=\pi_\alpha A\) is therefore injective and Boolean. In this note assume its pencil has K12. Its six exceptional ray labels \(S\subset\mathbb P^1(\mathbb F_{17})\) are directions missing from \(D(P)\): each belongs to a nonuniform normal in \(A\), hence absent from \(D(E)\). Coordinates are aligned as follows. In the normalized quotient \(Q\) use the normal forms \(Y-sX\). Their evaluations correspond to geometrically dual vectors \((-s,1)\) in the tangent plane of \(P\). Represent a point with coordinates \((x,y)\) on \(P\) as \((-y,x)\) in that dual basis; then the physical affine slope \(s\) is precisely the ray \((-s,1)\). Projection along it uses the scalar \(y-sx\) (vertical infinity uses \(x\)). This is an invertible linear coordinate convention, and all six directions move together under a change of basis.
+
+A complete 13-point cap5 partial graph catalogue tests every domain orbit and allowed palette, with columns:
+* at most 10 directions: 8 cells, 10 normalized heights, 165,741 visits;
+* at most 11: 38 cells, 62 heights, 352,420 visits; all these heights actually have exactly 10 directions;
+* at most 12: 115 cells, 1,021 heights, 994,998 visits; actual counts 10 or12.
+A height is counted in each padded palette where it fits; these are not affine-isomorphism counts. The abscissa atlas goes over all 2,380 size13 masks in 11 AGL classes. Normalization of the selected missing axis to vertical, then of the remaining missing palette up to height scale/shear and of the abscissae up to homothety/translation, loses no graph. All possible actual slopes, pair counts, and line caps are tested. The code inverts both coordinate changes when it computes each candidate's six projected-domain orbit labels.
+
+The Boolean K12 atlas is independently reconstructed in the same file using six-special integer Radon and 3+3 variance/moment joining from the SIX-LINE proof (80 normalized configurations under the relaxed cap15). Exactly 12 of these have line max≤13: four each in the following three groups, with representative six-exception masks and quartic phases:
+* A: \(\{0,1,2,3,4,5\}\), phase3;
+* B: \(\{0,1,3,4,5,7\}\), phase9;
+* C: \(\{0,1,2,3,4,8\}\), two at phase1, two at phase9.
+These are raw normalized model counts, not counts of affine isomorphism classes. In each such grid the nonempty exceptional profile peaks describe the actual \(A\) sections at the corresponding \(\beta\) normal in the original space, because \(\beta\) annihilates \(\alpha\). In particular a 13-point row is the graph-domain projection of an actual \(A\) 13-point section along the missing direction \(\alpha\). The canonical domain label is the *minimum integer bitmask* of its 13 scalar coordinates over all 272 affine maps \(x\mapsto ax+b\).
+
+## Reciprocal rule and simultaneous support pruning
+
+For each rich exception \(\beta\) of \(Q\) (one with a row of size13), test its marked domain masks against the cap5 \(\le11\)-direction lift catalogue. If **any** of its size13 projected-row domains is not in that catalogue, that actual \(A\) 13-plane must determine ≥12 directions. Its reciprocal injective \(E\) quotient \(Q'=\pi_\beta E\) therefore has K12. (Any nonuniform 13-normal permits this projection; global K≤12 supplies equality.) When none of these domains force, no premise asserting the reciprocal K12 branch is introduced. The present computation leaves possible K10/lower branches in that case rather than attempting a local K10/11 quotient classification.
+
+Each forced reciprocal step has the following two-direction domain conditions:
+1. \(Q'\) must have some exceptional normal label \(s'\) representing the original \(\alpha\), with a size13 row whose domain orbit is the projected domain of the **same** actual \(P\) along \(\beta\). This is because \(\alpha\) annihilates \(\beta\), the actual populations persist, and \(P\) projects bijectively.
+2. Relative to that same \(Q'\) and the **same marked ray** \(s'\), for **each** actual 13-plane at \(\beta\) in \(A\), some compatible precursor shape must project along \(s'\) to the corresponding domain of \(Q\)'s marked \(\beta\)-row. Shapes for different planes may differ. This only asks for domain-orbit equality, not a common 3D embedding, and is necessary for the actual configuration.
+
+The program begins with the complete list of candidate precursor shapes for every normalized \(Q\). In each round it simultaneously removes a tentative \((Q,P)\) if some forced reciprocal axis has no witness satisfying both conditions in the currently admitted predecessors. Every actual \((Q,P)\) must survive round zero, and induction proves that every actual \((Q,P)\) survives each subsequent round. The proof uses a simultaneous old-set snapshot; it does not assume a marked domain equality at one axis forces equality of full geometry. Translation/affine choices of row chart are absorbed by the domain orbit, and quotient normalization keeps the pair condition tied to one actual marked label. Affine choices of the missing vertical anchor give the same complete list up to the harmless direction-preserving planar changes.
+
+The measured forced masks and counts are:
+* Group A, each of four models: three rich directions and six size13 marked lines; mask types 20479, 24063, 24573, each twice. Only 24063 forces reciprocal K12. Per model precursor counts **24→8→4→4**; final direction histogram 3 with 10 and 1 with 12.
+* Group B, each of four: one rich ray and two marks, both 8191. Neither forces reciprocal K12. All **51** normalized precursor shapes survive (10 with 10 directions, 41 with 12).
+* Group C, each of four: two rich rays and four marks, types 15871 and 24063, each twice. Both force reciprocal K12. All **10→0** precursor shapes fail the very first simultaneous round. Thus no actual 13-plane can induce a group C K12 shadow.
+
+A genuine positive control is provided by the first consecutive model: driving 13-point shape \((0,0),(8,1),(6,2),(6,3),(0,4),(4,5),(15,6),(9,7),(13,8),(7,9),(7,10),(5,11),(13,12)\), cap5, ten directions, projected domain word \((8191,8191,24573,24573,8191,8191)\) in exception order \(0,1,2,3,4,5\). Relative to the first raw normalized model, \(s=4\) is the forced mark with domain 24063; this candidate survives the fixed point. It was generated by the standalone atlas, not asserted from a spectral example. The output also records explicit controls for all 51/4 surviving groups by model. These are positive controls on a **relaxation only**, not witnesses of a genuine pair.
+
+## Replay
+
+RICH13-RECIPROCITY-INDEPENDENT.js and RICH13-RECIPROCITY-INDEPENDENT-EXPECTED.json are fenced, standalone JS and expected JSON. Strip fences and run Node; no dependencies. The full replay redoes the 13-point palette catalogue, the independent Boolean 102 Radon reconstruction, the marked reciprocal bins and the geometric replay of every candidate slope and line cap after inverse normalization. This branch did not try to manage or preclude the general K10/K11 local atlas. No public release or additional action.

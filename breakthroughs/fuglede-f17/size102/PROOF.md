@@ -1,0 +1,3 @@
+# No 102-point spectral set in \(\mathbb F_{17}^3\)
+
+[Read the endpoint proof](SIZE102-CLOSURE.md). Its analytic prerequisites are [initial structure](STRUCTURE.md), [six-line geometry](SIX-LINE.md), [moments through ten](MOMENT10.md), [five-line and rich-13 exclusion](FIVE-LINE-AND-RICH13.md), and the [weighted K12 exclusion](WEIGHTED-K12.md). The [K11 atlas](K11-ATLAS.md) and its [weighted version](K11-WEIGHTED.md) leave three exact marked K10 drivers. The endpoint excludes them and the final genuinely weighted cap-ten K10 pencils. The finite shard ranges are exhaustive; no timeout or sampled check stands for a branch. See [reproduction](../REPRODUCE.md) and [audit scope](AUDIT.md).

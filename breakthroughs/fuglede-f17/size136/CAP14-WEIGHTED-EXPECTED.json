@@ -1,0 +1,181 @@
+[
+  [
+    {
+      "T": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "orbit": 1224,
+      "lead": 16,
+      "linear": 1,
+      "linearOK": 16,
+      "constOK": 0,
+      "shadow": [],
+      "reconstructOK": 0
+    },
+    {
+      "T": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "orbit": 1224,
+      "lead": 16,
+      "linear": 1,
+      "linearOK": 16,
+      "constOK": 0,
+      "shadow": [],
+      "reconstructOK": 0
+    },
+    {
+      "T": [
+        0,
+        1,
+        2,
+        7
+      ],
+      "orbit": 612,
+      "lead": 16,
+      "linear": 1,
+      "linearOK": 16,
+      "constOK": 0,
+      "shadow": [],
+      "reconstructOK": 0
+    }
+  ],
+  [
+    {
+      "T": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "orbit": 2448,
+      "lead": 208,
+      "linear": 17,
+      "linearOK": 3536,
+      "constOK": 192,
+      "shadow": [],
+      "reconstructOK": 0
+    },
+    {
+      "T": [
+        0,
+        1,
+        2,
+        3,
+        5
+      ],
+      "orbit": 2448,
+      "lead": 208,
+      "linear": 17,
+      "linearOK": 3536,
+      "constOK": 288,
+      "shadow": [],
+      "reconstructOK": 0
+    },
+    {
+      "T": [
+        0,
+        1,
+        2,
+        3,
+        6
+      ],
+      "orbit": 1224,
+      "lead": 208,
+      "linear": 17,
+      "linearOK": 3536,
+      "constOK": 272,
+      "shadow": [],
+      "reconstructOK": 0
+    },
+    {
+      "T": [
+        0,
+        1,
+        2,
+        3,
+        10
+      ],
+      "orbit": 2448,
+      "lead": 208,
+      "linear": 17,
+      "linearOK": 3536,
+      "constOK": 336,
+      "shadow": [],
+      "reconstructOK": 0
+    }
+  ],
+  [
+    {
+      "T": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "orbit": 2448,
+      "lead": 1,
+      "linear": 4913,
+      "linearOK": 131,
+      "constOK": 14,
+      "shadow": [],
+      "reconstructOK": 0
+    },
+    {
+      "T": [
+        0,
+        1,
+        2,
+        3,
+        5
+      ],
+      "orbit": 2448,
+      "lead": 1,
+      "linear": 4913,
+      "linearOK": 130,
+      "constOK": 3,
+      "shadow": [],
+      "reconstructOK": 0
+    },
+    {
+      "T": [
+        0,
+        1,
+        2,
+        3,
+        6
+      ],
+      "orbit": 1224,
+      "lead": 1,
+      "linear": 4913,
+      "linearOK": 120,
+      "constOK": 10,
+      "shadow": [],
+      "reconstructOK": 0
+    },
+    {
+      "T": [
+        0,
+        1,
+        2,
+        3,
+        10
+      ],
+      "orbit": 2448,
+      "lead": 1,
+      "linear": 4913,
+      "linearOK": 122,
+      "constOK": 6,
+      "shadow": [],
+      "reconstructOK": 0
+    }
+  ]
+]

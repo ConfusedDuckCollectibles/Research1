@@ -1,0 +1,212 @@
+[
+  {
+    "S": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "size": 2448,
+    "outer": 1196,
+    "prefix": 1196,
+    "local": 0,
+    "quadratic": 2634228,
+    "modular": 170032,
+    "energy": 170032,
+    "positive": 0,
+    "energyPeak": {},
+    "witness": []
+  },
+  {
+    "S": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      7
+    ],
+    "size": 4896,
+    "outer": 1196,
+    "prefix": 1196,
+    "local": 0,
+    "quadratic": 2614868,
+    "modular": 186816,
+    "energy": 186816,
+    "positive": 0,
+    "energyPeak": {},
+    "witness": []
+  },
+  {
+    "S": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      6,
+      7
+    ],
+    "size": 2448,
+    "outer": 1196,
+    "prefix": 1196,
+    "local": 0,
+    "quadratic": 2670309,
+    "modular": 190258,
+    "energy": 190258,
+    "positive": 0,
+    "energyPeak": {},
+    "witness": []
+  },
+  {
+    "S": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      8
+    ],
+    "size": 2448,
+    "outer": 1196,
+    "prefix": 1196,
+    "local": 0,
+    "quadratic": 2411222,
+    "modular": 182028,
+    "energy": 182028,
+    "positive": 0,
+    "energyPeak": {},
+    "witness": []
+  },
+  {
+    "S": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      6,
+      8
+    ],
+    "size": 4896,
+    "outer": 1196,
+    "prefix": 1196,
+    "local": 0,
+    "quadratic": 2567561,
+    "modular": 179216,
+    "energy": 179216,
+    "positive": 0,
+    "energyPeak": {},
+    "witness": []
+  },
+  {
+    "S": [
+      0,
+      1,
+      2,
+      4,
+      5,
+      6,
+      8
+    ],
+    "size": 2448,
+    "outer": 1196,
+    "prefix": 1196,
+    "local": 0,
+    "quadratic": 2560176,
+    "modular": 196450,
+    "energy": 196450,
+    "positive": 0,
+    "energyPeak": {},
+    "witness": []
+  },
+  {
+    "S": [
+      0,
+      2,
+      3,
+      4,
+      5,
+      6,
+      8
+    ],
+    "size": 2448,
+    "outer": 1196,
+    "prefix": 1196,
+    "local": 0,
+    "quadratic": 2531044,
+    "modular": 202296,
+    "energy": 202296,
+    "positive": 0,
+    "energyPeak": {},
+    "witness": []
+  },
+  {
+    "S": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      9
+    ],
+    "size": 4896,
+    "outer": 1196,
+    "prefix": 1196,
+    "local": 0,
+    "quadratic": 2519459,
+    "modular": 170814,
+    "energy": 170814,
+    "positive": 0,
+    "energyPeak": {},
+    "witness": []
+  },
+  {
+    "S": [
+      0,
+      1,
+      3,
+      4,
+      5,
+      6,
+      9
+    ],
+    "size": 2448,
+    "outer": 1196,
+    "prefix": 1196,
+    "local": 0,
+    "quadratic": 3073315,
+    "modular": 179504,
+    "energy": 179504,
+    "positive": 0,
+    "energyPeak": {},
+    "witness": []
+  },
+  {
+    "S": [
+      0,
+      1,
+      2,
+      3,
+      5,
+      8,
+      9
+    ],
+    "size": 2448,
+    "outer": 1196,
+    "prefix": 1196,
+    "local": 0,
+    "quadratic": 2617589,
+    "modular": 183052,
+    "energy": 183052,
+    "positive": 0,
+    "energyPeak": {},
+    "witness": []
+  }
+]

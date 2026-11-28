@@ -1,0 +1,322 @@
+[
+  {
+    "S": [
+      0,
+      1,
+      3,
+      4,
+      5,
+      7
+    ],
+    "lam": 1,
+    "quadratic": 3617,
+    "linear": 28449,
+    "variance": 84200,
+    "constant": 10,
+    "boolean": 10,
+    "chartCounts": {
+      "0": 10
+    },
+    "examples": []
+  },
+  {
+    "S": [
+      0,
+      1,
+      3,
+      4,
+      5,
+      7
+    ],
+    "lam": 3,
+    "quadratic": 4513,
+    "linear": 19937,
+    "variance": 112312,
+    "constant": 32,
+    "boolean": 32,
+    "chartCounts": {
+      "0": 32
+    },
+    "examples": []
+  },
+  {
+    "S": [
+      0,
+      1,
+      3,
+      4,
+      5,
+      7
+    ],
+    "lam": 9,
+    "quadratic": 3841,
+    "linear": 19424,
+    "variance": 108064,
+    "constant": 76,
+    "boolean": 76,
+    "chartCounts": {
+      "0": 76
+    },
+    "examples": []
+  },
+  {
+    "S": [
+      0,
+      1,
+      3,
+      4,
+      5,
+      7
+    ],
+    "lam": 10,
+    "quadratic": 3680,
+    "linear": 24488,
+    "variance": 91568,
+    "constant": 48,
+    "boolean": 48,
+    "chartCounts": {
+      "0": 48
+    },
+    "examples": []
+  },
+  {
+    "S": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "lam": 1,
+    "quadratic": 3897,
+    "linear": 21217,
+    "variance": 100828,
+    "constant": 18,
+    "boolean": 18,
+    "chartCounts": {
+      "0": 18
+    },
+    "examples": []
+  },
+  {
+    "S": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "lam": 3,
+    "quadratic": 4017,
+    "linear": 20744,
+    "variance": 94868,
+    "constant": 16,
+    "boolean": 16,
+    "chartCounts": {
+      "0": 16
+    },
+    "examples": []
+  },
+  {
+    "S": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "lam": 9,
+    "quadratic": 3577,
+    "linear": 24616,
+    "variance": 91004,
+    "constant": 20,
+    "boolean": 20,
+    "chartCounts": {
+      "0": 20
+    },
+    "examples": []
+  },
+  {
+    "S": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "lam": 10,
+    "quadratic": 4105,
+    "linear": 22601,
+    "variance": 90996,
+    "constant": 11,
+    "boolean": 11,
+    "chartCounts": {
+      "0": 11
+    },
+    "examples": []
+  },
+  {
+    "S": [
+      0,
+      3,
+      4,
+      5,
+      6,
+      9
+    ],
+    "lam": 1,
+    "quadratic": 3588,
+    "linear": 21452,
+    "variance": 122712,
+    "constant": 240,
+    "boolean": 240,
+    "chartCounts": {
+      "0": 240
+    },
+    "examples": []
+  },
+  {
+    "S": [
+      0,
+      3,
+      4,
+      5,
+      6,
+      9
+    ],
+    "lam": 3,
+    "quadratic": 3792,
+    "linear": 22752,
+    "variance": 70624,
+    "constant": 120,
+    "boolean": 120,
+    "chartCounts": {
+      "0": 120
+    },
+    "examples": []
+  },
+  {
+    "S": [
+      0,
+      3,
+      4,
+      5,
+      6,
+      9
+    ],
+    "lam": 9,
+    "quadratic": 3721,
+    "linear": 26493,
+    "variance": 77264,
+    "constant": 32,
+    "boolean": 32,
+    "chartCounts": {
+      "0": 32
+    },
+    "examples": []
+  },
+  {
+    "S": [
+      0,
+      3,
+      4,
+      5,
+      6,
+      9
+    ],
+    "lam": 10,
+    "quadratic": 4913,
+    "linear": 17697,
+    "variance": 105100,
+    "constant": 48,
+    "boolean": 48,
+    "chartCounts": {
+      "0": 48
+    },
+    "examples": []
+  },
+  {
+    "S": [
+      0,
+      1,
+      2,
+      4,
+      6,
+      8
+    ],
+    "lam": 1,
+    "quadratic": 3701,
+    "linear": 22984,
+    "variance": 96278,
+    "constant": 38,
+    "boolean": 38,
+    "chartCounts": {
+      "0": 38
+    },
+    "examples": []
+  },
+  {
+    "S": [
+      0,
+      1,
+      2,
+      4,
+      6,
+      8
+    ],
+    "lam": 3,
+    "quadratic": 4041,
+    "linear": 22028,
+    "variance": 96288,
+    "constant": 12,
+    "boolean": 12,
+    "chartCounts": {
+      "0": 12
+    },
+    "examples": []
+  },
+  {
+    "S": [
+      0,
+      1,
+      2,
+      4,
+      6,
+      8
+    ],
+    "lam": 9,
+    "quadratic": 3701,
+    "linear": 22984,
+    "variance": 96278,
+    "constant": 38,
+    "boolean": 38,
+    "chartCounts": {
+      "0": 38
+    },
+    "examples": []
+  },
+  {
+    "S": [
+      0,
+      1,
+      2,
+      4,
+      6,
+      8
+    ],
+    "lam": 10,
+    "quadratic": 4041,
+    "linear": 22028,
+    "variance": 96288,
+    "constant": 12,
+    "boolean": 12,
+    "chartCounts": {
+      "0": 12
+    },
+    "examples": []
+  }
+]

@@ -1,0 +1,3 @@
+# No 136-point spectral set in \(\mathbb F_{17}^3\)
+
+The proof has four load-bearing parts: [initial structure](STRUCTURE.md), [four-line reductions and the cap-three endpoint](FOUR-LINE.md), [the K11 gate](K11-PROOF.md), and [the last K10 gate](K10-PROOF.md). The [reciprocal high-profile](MAX16-RECIPROCAL.md) and [full-axis](FULL-RECIPROCITY-ROOT.md) deductions connect those finite gates to actual spectral mates. Some exactly labeled shadow fixtures are shared with the [153-point module](../size153/PROOF.md). Those cross-size inputs, their provenance and the exact commands are detailed in [reproduction](../REPRODUCE.md); project verification is summarized in the [audit](AUDIT.md).

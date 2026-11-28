@@ -1,0 +1,429 @@
+{
+  "catalogue": [
+    {
+      "hist": {},
+      "n": 0,
+      "minVariance": null,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "hist": {},
+      "n": 0,
+      "minVariance": null,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "hist": {},
+      "n": 0,
+      "minVariance": null,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "hist": {
+        "136": 16,
+        "170": 24,
+        "204": 8,
+        "272": 8
+      },
+      "n": 56,
+      "minVariance": 136,
+      "counts": [
+        0,
+        5,
+        6,
+        2,
+        5,
+        2,
+        1,
+        1,
+        6,
+        6,
+        1,
+        1,
+        2,
+        5,
+        2,
+        6,
+        5
+      ]
+    },
+    {
+      "hist": {
+        "102": 32,
+        "136": 96,
+        "170": 160,
+        "204": 144,
+        "238": 80,
+        "272": 32,
+        "306": 16
+      },
+      "n": 560,
+      "minVariance": 102,
+      "counts": [
+        0,
+        35,
+        35,
+        35,
+        35,
+        35,
+        35,
+        35,
+        35,
+        35,
+        35,
+        35,
+        35,
+        35,
+        35,
+        35,
+        35
+      ]
+    }
+  ],
+  "stats": [
+    {
+      "orbitSize": 2448,
+      "rich": false,
+      "mask": 131247,
+      "T": [
+        0,
+        1,
+        4,
+        6,
+        8,
+        11,
+        16
+      ],
+      "firstMinPairs": 84,
+      "quad": 1428,
+      "possibleLocal": 640,
+      "nodes": 3228,
+      "exactVariance": 49,
+      "c2": 0
+    },
+    {
+      "orbitSize": 4896,
+      "rich": false,
+      "mask": 131167,
+      "T": [
+        0,
+        1,
+        4,
+        8,
+        10,
+        11,
+        16
+      ],
+      "firstMinPairs": 84,
+      "quad": 1428,
+      "possibleLocal": 599,
+      "nodes": 3063,
+      "exactVariance": 57,
+      "c2": 0
+    },
+    {
+      "orbitSize": 2448,
+      "rich": true,
+      "mask": 131135,
+      "T": [
+        0,
+        4,
+        8,
+        10,
+        11,
+        14,
+        16
+      ],
+      "firstMinPairs": 84,
+      "quad": 1428,
+      "possibleLocal": 617,
+      "nodes": 3117,
+      "exactVariance": 62,
+      "c2": 0
+    },
+    {
+      "orbitSize": 2448,
+      "rich": true,
+      "mask": 131191,
+      "T": [
+        0,
+        1,
+        6,
+        8,
+        9,
+        11,
+        16
+      ],
+      "firstMinPairs": 84,
+      "quad": 1428,
+      "possibleLocal": 613,
+      "nodes": 3193,
+      "exactVariance": 71,
+      "c2": 0
+    },
+    {
+      "orbitSize": 4896,
+      "rich": false,
+      "mask": 131183,
+      "T": [
+        0,
+        1,
+        4,
+        8,
+        9,
+        11,
+        16
+      ],
+      "firstMinPairs": 84,
+      "quad": 1428,
+      "possibleLocal": 624,
+      "nodes": 3175,
+      "exactVariance": 62,
+      "c2": 0
+    },
+    {
+      "orbitSize": 2448,
+      "rich": true,
+      "mask": 131287,
+      "T": [
+        0,
+        1,
+        6,
+        8,
+        11,
+        13,
+        16
+      ],
+      "firstMinPairs": 84,
+      "quad": 1428,
+      "possibleLocal": 637,
+      "nodes": 3284,
+      "exactVariance": 77,
+      "c2": 0
+    },
+    {
+      "orbitSize": 2448,
+      "rich": true,
+      "mask": 131303,
+      "T": [
+        0,
+        6,
+        8,
+        9,
+        11,
+        13,
+        16
+      ],
+      "firstMinPairs": 84,
+      "quad": 1428,
+      "possibleLocal": 607,
+      "nodes": 3234,
+      "exactVariance": 64,
+      "c2": 0
+    },
+    {
+      "orbitSize": 4896,
+      "rich": true,
+      "mask": 131431,
+      "T": [
+        0,
+        6,
+        7,
+        8,
+        9,
+        11,
+        16
+      ],
+      "firstMinPairs": 84,
+      "quad": 1428,
+      "possibleLocal": 600,
+      "nodes": 3118,
+      "exactVariance": 43,
+      "c2": 0
+    },
+    {
+      "orbitSize": 2448,
+      "rich": true,
+      "mask": 131387,
+      "T": [
+        0,
+        1,
+        3,
+        6,
+        8,
+        9,
+        16
+      ],
+      "firstMinPairs": 84,
+      "quad": 1428,
+      "possibleLocal": 616,
+      "nodes": 3273,
+      "exactVariance": 87,
+      "c2": 0
+    },
+    {
+      "orbitSize": 2448,
+      "rich": false,
+      "mask": 131471,
+      "T": [
+        0,
+        4,
+        6,
+        8,
+        11,
+        13,
+        16
+      ],
+      "firstMinPairs": 84,
+      "quad": 1428,
+      "possibleLocal": 624,
+      "nodes": 3174,
+      "exactVariance": 46,
+      "c2": 0
+    }
+  ],
+  "positiveControl": {
+    "mask": 131135,
+    "T": [
+      0,
+      4,
+      8,
+      10,
+      11,
+      14,
+      16
+    ],
+    "coeffsAscending": [
+      [
+        5,
+        15,
+        9,
+        6,
+        0,
+        6
+      ],
+      [
+        5,
+        3,
+        16,
+        1,
+        0,
+        15
+      ],
+      [
+        4,
+        5,
+        0,
+        1,
+        0,
+        9
+      ],
+      [
+        12,
+        9,
+        0,
+        6,
+        0,
+        12
+      ],
+      [
+        0,
+        7,
+        5,
+        12,
+        0,
+        11
+      ],
+      [
+        5,
+        12,
+        1,
+        13,
+        0,
+        9
+      ],
+      [
+        12,
+        4,
+        0,
+        12,
+        0,
+        6
+      ]
+    ],
+    "variance": [
+      102,
+      102,
+      102,
+      136,
+      204,
+      102,
+      136
+    ],
+    "C3": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "C2": [
+      14,
+      14,
+      3
+    ]
+  }
+}
