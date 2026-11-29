@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [How much do sky measurements alone say about neutrino ordering?](neutrino-ordering-odds-audit/): separates an oscillation multiplier from a cosmological likelihood and certifies an upper bound on the latter's odds under priors shared by both orderings.
+
 - [What the pooled stroke rates after AF ablation measure](af-ablation-incidence-audit/): reproduces a review's incidence rows from precomputed rates instead of event counts and shows that the higher-risk group described as untreated included an aspirin arm contributing all four observed strokes.
 
 - [A pulsar-timing source ranking changes after a data correction](pta-spectrum-version-audit/): two integrations show that switching to the sampler-corrected public spectrum reverses a published phase-transition-versus-binary template ranking. Very large odds from reusing the old boundary floor are sensitive to the new data grid.

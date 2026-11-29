@@ -1,0 +1,212 @@
+{
+  "quadrature": {
+    "oscillatorMultipliers": [
+      [
+        1.5,
+        2.117000016612675
+      ],
+      [
+        4.6,
+        9.974182454814718
+      ],
+      [
+        5.9,
+        19.10595372823165
+      ],
+      [
+        6.1,
+        21.11534442254061
+      ],
+      [
+        9.4,
+        109.94717245212352
+      ]
+    ],
+    "cosmologyIfDivideByPrintedFormula": [
+      4.618176822299782,
+      21.11534442254061,
+      101.49403212954563,
+      103.54434758328101
+    ],
+    "cosmologyIfDivideByPrintedNumber": [
+      24.178832547418757,
+      110.55106736243128,
+      531.3800882575486,
+      542.1146781038865
+    ],
+    "floorNo_eV": 0.05896672110268728,
+    "floorIo_eV": [
+      0.10104476560272688,
+      0.098918251712304
+    ],
+    "equalLightMassSupport_eV": [
+      1e-13,
+      0.497
+    ],
+    "rows": [
+      {
+        "name": "Jimenez-v1 Eq.4",
+        "mu": -0.036,
+        "sig": 0.043,
+        "likelihood95": 0.06393340211899279,
+        "flatLight": 14.587116376560706,
+        "logLight": 14.073399335972525,
+        "flatSumTail": 18.931768316701806,
+        "floorRatio": 14.012709713955118,
+        "largest_grid_ratio": 15.019365135934326,
+        "at_eV": 0.00688,
+        "upper_enclosure": 15.024301942011226
+      },
+      {
+        "name": "Jimenez-v1 Eq.5",
+        "mu": 0.032,
+        "sig": 0.051,
+        "likelihood95": 0.12328114851115224,
+        "flatLight": 2.5639654083790187,
+        "logLight": 2.196896133195332,
+        "flatSumTail": 3.395860855059024,
+        "floorRatio": 2.174110655025026,
+        "largest_grid_ratio": 4.101436827259351,
+        "at_eV": 0.49700000000000005,
+        "upper_enclosure": 4.101552680163418
+      },
+      {
+        "name": "Chebat Table 2 flat LCDM, same parabola",
+        "mu": -0.036,
+        "sig": 0.043,
+        "likelihood95": 0.06393340211899279,
+        "flatLight": 14.587116376560706,
+        "logLight": 14.073399335972525,
+        "flatSumTail": 18.931768316701806,
+        "floorRatio": 14.012709713955118,
+        "largest_grid_ratio": 15.019365135934326,
+        "at_eV": 0.00688,
+        "upper_enclosure": 15.024301942011226
+      },
+      {
+        "name": "Chebat Table 2 curved LCDM",
+        "mu": -0.044,
+        "sig": 0.064,
+        "likelihood95": 0.0998597626581681,
+        "flatLight": 3.5649106370206596,
+        "logLight": 3.580965079138933,
+        "flatSumTail": 4.594154613588949,
+        "floorRatio": 3.5747886357366228,
+        "largest_grid_ratio": 3.67622499271455,
+        "at_eV": 0.00599,
+        "upper_enclosure": 3.6767570143856063
+      },
+      {
+        "name": "Chebat Table 2 w0waCDM",
+        "mu": 0.024,
+        "sig": 0.078,
+        "likelihood95": 0.16952413940032152,
+        "flatLight": 1.597222747939944,
+        "logLight": 1.4813622274840181,
+        "flatSumTail": 2.0228788261598,
+        "floorRatio": 1.473065865350871,
+        "largest_grid_ratio": 1.8343078921545148,
+        "at_eV": 0.49700000000000005,
+        "upper_enclosure": 1.8343301642654453
+      },
+      {
+        "name": "Chebat Table 2 w0waCDM plus DES-Y5",
+        "mu": -0.007,
+        "sig": 0.068,
+        "likelihood95": 0.12874889707974724,
+        "flatLight": 2.3022748501580006,
+        "logLight": 2.215432355144622,
+        "flatSumTail": 2.9620284961011003,
+        "floorRatio": 2.207245979673971,
+        "largest_grid_ratio": 2.328037015461825,
+        "at_eV": 0.020659999999999998,
+        "upper_enclosure": 2.328368035816533
+      },
+      {
+        "name": "Chebat Table 2 Planck PR4 without DESI",
+        "mu": -0.067,
+        "sig": 0.13,
+        "likelihood95": 0.21457485042953728,
+        "flatLight": 1.3999831609567266,
+        "logLight": 1.4409115620895727,
+        "flatSumTail": 1.6955863304880736,
+        "floorRatio": 1.441982052226783,
+        "largest_grid_ratio": 1.4495309238171867,
+        "at_eV": 0.00443,
+        "upper_enclosure": 1.4495789525174134
+      }
+    ],
+    "reinterpretedIO": [
+      {
+        "name": "Jimenez-v1 Eq.4",
+        "mu": -0.036,
+        "sig": 0.043,
+        "likelihood95": 0.06393340211899279,
+        "flatLight": 12.377842353888843,
+        "logLight": 12.030946586527442,
+        "flatSumTail": 15.974549746542124,
+        "floorRatio": 11.984018452054443,
+        "largest_grid_ratio": 12.752751446525831,
+        "at_eV": 0.006389999999999999,
+        "upper_enclosure": 12.756690104063223
+      },
+      {
+        "name": "Jimenez-v1 Eq.5",
+        "mu": 0.032,
+        "sig": 0.051,
+        "likelihood95": 0.12328114851115224,
+        "flatLight": 2.3977068809573874,
+        "logLight": 2.0768353683113316,
+        "flatSumTail": 3.1506033862716394,
+        "floorRatio": 2.056570254673196,
+        "largest_grid_ratio": 3.638436559991596,
+        "at_eV": 0.49700000000000005,
+        "upper_enclosure": 3.6385324888305215
+      }
+    ]
+  },
+  "certificate": {
+    "eq4": {
+      "num": "10020356034438622952508",
+      "den": "3698000000000000000000",
+      "log_upper": 2.7096690195885946,
+      "ratio_upper": 15.024301942205332,
+      "anchor": 0.00688
+    },
+    "eq5": {
+      "num": "7341923876865071279786",
+      "den": "5202000000000000000000",
+      "log_upper": 1.4113656049336933,
+      "ratio_upper": 4.10155268194445,
+      "anchor": 0.49699
+    },
+    "eq4_io32": {
+      "num": "9415314526123729396635",
+      "den": "3698000000000000000000",
+      "log_upper": 2.546055848059418,
+      "ratio_upper": 12.756690104383239,
+      "anchor": 0.0064
+    },
+    "eq5_io32": {
+      "num": "6718801441404092871630",
+      "den": "5202000000000000000000",
+      "log_upper": 1.2915804385628784,
+      "ratio_upper": 3.6385324910690944,
+      "anchor": 0.49699
+    },
+    "chebat_evolving": {
+      "num": "7382074718929071279786",
+      "den": "12168000000000000000000",
+      "log_upper": 0.6066793818975239,
+      "ratio_upper": 1.8343301645032468,
+      "anchor": 0.49699
+    },
+    "chebat_evolving_sn": {
+      "num": "7816110041655477452928",
+      "den": "9248000000000000000000",
+      "log_upper": 0.8451676083104972,
+      "ratio_upper": 2.3283680356998486,
+      "anchor": 0.02065
+    }
+  }
+}
