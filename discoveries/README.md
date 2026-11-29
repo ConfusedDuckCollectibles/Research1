@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [A pulsar-timing source ranking changes after a data correction](pta-spectrum-version-audit/): two integrations show that switching to the sampler-corrected public spectrum reverses a published phase-transition-versus-binary template ranking. Very large odds from reusing the old boundary floor are sensitive to the new data grid.
+
 - [Checking the six-month transfusion mortality interval](mint-180-day-precision/): proves that the published confidence interval is too narrow under standard information-based Cox analysis, even under generous event-count assumptions. This is a methods audit, not a new pooled estimate or treatment recommendation.
 
 - [Galaxy-motion uncertainty in a local Hubble-diagram test](hubble-intercept-velocity-uncertainty/): reproduces a roughly 3.9-standard-error internal comparison at fixed velocities and measures the effect of adding the cited host-level scatter. The broader Hubble tension is not tested.
