@@ -1,0 +1,112 @@
+{
+  "arms": [
+    {
+      "name": "early TAVR",
+      "n": 455,
+      "death": 38,
+      "stroke": 19,
+      "disabling": 8,
+      "deathOrDisabling": 44,
+      "primary": 122,
+      "broadHospital": 95,
+      "hf": 15,
+      "strict": 62
+    },
+    {
+      "name": "surveillance",
+      "n": 446,
+      "death": 41,
+      "stroke": 30,
+      "disabling": 13,
+      "deathOrDisabling": 50,
+      "primary": 202,
+      "broadHospital": 186,
+      "hf": 44,
+      "strict": 95
+    }
+  ],
+  "strata": [
+    {
+      "name": "no Class II indication",
+      "n": 636,
+      "d": 49,
+      "s": 25,
+      "f": 33,
+      "b": 11,
+      "dfUnion": 71,
+      "dsfUnion": 92
+    },
+    {
+      "name": "any Class II indication",
+      "n": 265,
+      "d": 30,
+      "s": 24,
+      "f": 26,
+      "b": 10,
+      "dfUnion": 48,
+      "dsfUnion": 65
+    }
+  ],
+  "strokesAlsoDeathOrHF": 11,
+  "deathAndDisablingPerArm": [
+    2,
+    4
+  ],
+  "extraNonDisablingOverlapsAtMost": 5,
+  "feasibleJointOverlapTableCount": 21,
+  "hardEndpointRD": [
+    0.01813433203567734,
+    0.04033410535652687
+  ],
+  "strictCompositeRD": 0.07674074804119649,
+  "broadMinusStrictDifference": 0.10804218203321339,
+  "allCompositeRD": 0.18478293007440988,
+  "broadOnlyDisjointRD": [
+    0.144448824717883,
+    0.16664859803873255
+  ],
+  "broadOnlyShareOfObservedDifference": [
+    0.781721691823564,
+    0.9018614326097392
+  ],
+  "minWitness": {
+    "inBoth": [
+      2,
+      9
+    ],
+    "hardCounts": [
+      55,
+      62
+    ],
+    "pooledOverlapByBaseline": [
+      4,
+      7
+    ],
+    "earlyNoClassCounts": [
+      0,
+      13,
+      0
+    ],
+    "rd": 0.01813433203567734
+  },
+  "maxWitness": {
+    "inBoth": [
+      7,
+      4
+    ],
+    "hardCounts": [
+      50,
+      67
+    ],
+    "pooledOverlapByBaseline": [
+      4,
+      7
+    ],
+    "earlyNoClassCounts": [
+      0,
+      13,
+      0
+    ],
+    "rd": 0.04033410535652687
+  }
+}

@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [What makes up the EARLY TAVR trial's headline difference?](early-tavr-endpoint-bounds/): combines three public sources to bound recorded death-or-stroke differences and separate them from the much larger broad composite difference.
+
 - [How much do sky measurements alone say about neutrino ordering?](neutrino-ordering-odds-audit/): separates an oscillation multiplier from a cosmological likelihood and certifies an upper bound on the latter's odds under priors shared by both orderings.
 
 - [What the pooled stroke rates after AF ablation measure](af-ablation-incidence-audit/): reproduces a review's incidence rows from precomputed rates instead of event counts and shows that the higher-risk group described as untreated included an aspirin arm contributing all four observed strokes.
