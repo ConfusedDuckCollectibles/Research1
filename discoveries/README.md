@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [What the pooled stroke rates after AF ablation measure](af-ablation-incidence-audit/): reproduces a review's incidence rows from precomputed rates instead of event counts and shows that the higher-risk group described as untreated included an aspirin arm contributing all four observed strokes.
+
 - [A pulsar-timing source ranking changes after a data correction](pta-spectrum-version-audit/): two integrations show that switching to the sampler-corrected public spectrum reverses a published phase-transition-versus-binary template ranking. Very large odds from reusing the old boundary floor are sensitive to the new data grid.
 
 - [Checking the six-month transfusion mortality interval](mint-180-day-precision/): proves that the published confidence interval is too narrow under standard information-based Cox analysis, even under generous event-count assumptions. This is a methods audit, not a new pooled estimate or treatment recommendation.
