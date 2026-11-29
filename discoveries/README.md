@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Can trapped air be ruled out by a subsecond diffusion calculation?](dark-oxygen-bubble-timescale/): reconstructs a 15-row time-to-distance mismatch and tests how the water-side oxygen gradient and mixing assumptions affect the bound. It does not identify the source of the oxygen.
+
 - [What makes up the EARLY TAVR trial's headline difference?](early-tavr-endpoint-bounds/): combines three public sources to bound recorded death-or-stroke differences and separate them from the much larger broad composite difference.
 
 - [How much do sky measurements alone say about neutrino ordering?](neutrino-ordering-odds-audit/): separates an oscillation multiplier from a cosmological likelihood and certifies an upper bound on the latter's odds under priors shared by both orderings.
