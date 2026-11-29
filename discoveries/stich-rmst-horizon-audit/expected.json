@@ -1,0 +1,52 @@
+{
+  "rows": [
+    {
+      "name": "all-cause mortality",
+      "reportDifference": 213,
+      "reportRatio": 0.9,
+      "riskSum": 3298,
+      "floorDays": 1999.6179401993356,
+      "impliedUpperDays": 1629.1904761904761,
+      "gapDays": 370.4274640088595,
+      "excluded": true
+    },
+    {
+      "name": "cardiovascular mortality",
+      "reportDifference": 276,
+      "reportRatio": 0.84,
+      "riskSum": 3298,
+      "floorDays": 1999.6179401993356,
+      "impliedUpperDays": 1983.3030303030303,
+      "gapDays": 16.31490989630538,
+      "excluded": true
+    },
+    {
+      "name": "death or revascularization",
+      "reportDifference": 662,
+      "reportRatio": 0.76,
+      "riskSum": 1753,
+      "floorDays": 1062.8654485049833,
+      "impliedUpperDays": 953,
+      "gapDays": 109.8654485049833,
+      "excluded": true
+    },
+    {
+      "name": "death or cardiovascular hospitalization",
+      "reportDifference": 222,
+      "reportRatio": 0.91,
+      "riskSum": 1811,
+      "floorDays": 1098.0315614617941,
+      "impliedUpperDays": 1321.4210526315787,
+      "gapDays": -223.3894911697846,
+      "excluded": false
+    }
+  ],
+  "reportedPairImplied": 4631,
+  "roundingCompatibleHorizonDays": [
+    4524.809523809524,
+    4748.368421052632
+  ],
+  "ratioAt3653": 0.8151041666666666,
+  "empiricalMedicalTenYearDays": 2231.6775000000002,
+  "syntheticKMHistories": 256
+}

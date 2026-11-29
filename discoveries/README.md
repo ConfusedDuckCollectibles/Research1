@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Checking the ten-year survival numbers reported for STICH](stich-rmst-horizon-audit/): uses complementary survival areas and the original trial’s at-risk counts to test a follow-up analysis’s ten-year interpretation. The original randomized result is unchanged.
+
 - [NordICC sex-interaction audit](nordicc-sex-interaction-audit/): Checks a reported subgroup comparison against published 13-year risk sets, without changing the trial’s overall results.
 
 - [Global Carbon Budget 2026 land-sink comparison](gcb-2026-land-sink-comparison/): What changes when the projected 2026 sink is compared with the 2025 estimate using the same method.
