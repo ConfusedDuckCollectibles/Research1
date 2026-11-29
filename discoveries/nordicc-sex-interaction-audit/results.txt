@@ -1,0 +1,4 @@
+Men/women ratio of risk ratios: [0.878640, 0.901370]
+Men minus women risk-difference contrast: [-0.330, -0.290] percentage points
+Independent-cell Greenwood log-RR |z| <= 1.065059; two-sided Wald p >= 0.286849
+Independent-cell Greenwood additive |z| <= 1.743697; two-sided Wald p >= 0.081212

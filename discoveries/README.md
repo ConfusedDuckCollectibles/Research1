@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [NordICC sex-interaction audit](nordicc-sex-interaction-audit/): Checks a reported subgroup comparison against published 13-year risk sets, without changing the trial’s overall results.
+
 - [Global Carbon Budget 2026 land-sink comparison](gcb-2026-land-sink-comparison/): What changes when the projected 2026 sink is compared with the 2025 estimate using the same method.
 
 - [Checking the reported late semaglutide signal in EVOKE](evoke-late-signal-audit/): traces conflicting trial and group labels and independently checks whether the published standard-error bars reproduce the reported statistic. No new treatment effect is estimated.
