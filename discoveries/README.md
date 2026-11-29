@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Checking the six-month transfusion mortality interval](mint-180-day-precision/): proves that the published confidence interval is too narrow under standard information-based Cox analysis, even under generous event-count assumptions. This is a methods audit, not a new pooled estimate or treatment recommendation.
+
 - [Galaxy-motion uncertainty in a local Hubble-diagram test](hubble-intercept-velocity-uncertainty/): reproduces a roughly 3.9-standard-error internal comparison at fixed velocities and measures the effect of adding the cited host-level scatter. The broader Hubble tension is not tested.
 
 - [Checking trial inputs in the Swiss RSV assessment](swiss-rsv-evidence-audit/): reconciles observed versus missing trial outcomes and traces a hospitalization multiplier to its original follow-up window and statistical measure. No change to policy or model results is claimed.
