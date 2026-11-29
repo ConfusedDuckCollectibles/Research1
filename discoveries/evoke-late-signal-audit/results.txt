@@ -1,0 +1,8 @@
+Figure 1: endpoints (318, 359) (373, 418); |t|=1.8726; normal p=0.06112; ±4 px upper |t|=2.6221, lower p=0.00874
+Figure 2: endpoints (332, 376) (391, 438); |t|=1.8794; normal p=0.06019; ±4 px upper |t|=2.5812, lower p=0.00984
+Body as SEM, placebo/drug (433, 448): |t|=0.13513, df=868.474, p=0.892542
+Body as SD, placebo/drug (433, 448): |t|=2.83875, df=871.414, p=0.004634
+Body as SEM, placebo/drug (448, 433): |t|=0.13513, df=861.088, p=0.892542
+Body as SD, placebo/drug (448, 433): |t|=2.83261, df=856.806, p=0.004725
+Observed week-130 counts / randomized across both trials: 1833 1715 3808
+Week-104 Lancet CDR-SB approximate common effect 0.010 [-0.1845, 0.2045]
