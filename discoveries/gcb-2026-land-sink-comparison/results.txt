@@ -1,0 +1,16 @@
+Year: model gross (2026 unavailable), residual gross, residual net, book imbalance (GtC/yr)
+2024 +2.231829 +0.406150 -0.762550 -1.825679
+2025 +3.635783 +4.101341 +2.913465 +0.465558
+2026 NA +4.098177 +2.711300 +0.000000
+Cross-method change, 2025–26: +0.462394
+Same residual, 2025–26 gross:  -0.003165
+Same residual, 2025–26 net:    -0.202165
+2025 gap causing difference:  +0.465558
+2024–25 gross model/residual rebound: +1.403954 / +3.695191
+Method gap's share of the 2024–25 gross residual rebound: 62.0%
+2025 rank model gross: level 1/67; gain 6/66
+  Highest, next: (2025, '3.635783') (2011, '3.361592')
+2025 rank residual gross: level 5/67; gain 1/66
+  Highest, next: (2011, '4.649609') (2009, '4.160754')
+2025 rank residual net: level 1/67; gain 1/66
+  Highest, next: (2025, '2.913465') (2011, '2.908789')
