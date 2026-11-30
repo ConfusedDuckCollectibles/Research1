@@ -1,0 +1,64 @@
+{
+  "contrastOrientation": "restrictive minus liberal",
+  "daysByDay28": {
+    "meanTenths": [
+      197,
+      154
+    ],
+    "reportedDifferenceTenths": 43,
+    "reported95CITenths": [
+      10,
+      75
+    ]
+  },
+  "first24hUse": {
+    "restrictive": [
+      68,
+      92
+    ],
+    "liberal": [
+      52,
+      104
+    ],
+    "meanDurationTenthsHoursAmongUsers": [
+      138,
+      74
+    ]
+  },
+  "akiUntilDay7": {
+    "armCounts": {
+      "restrictive": {
+        "group": 48,
+        "stageCounts": [
+          11,
+          3,
+          0
+        ],
+        "total": 14
+      },
+      "liberal": {
+        "group": 59,
+        "stageCounts": [
+          9,
+          1,
+          1
+        ],
+        "total": 11
+      }
+    },
+    "resultsDenominator58TenthsPct": 190,
+    "supplementDenominator59TenthsPct": 186,
+    "supplementLiberalStageTenthsPct": [
+      153,
+      17,
+      17
+    ],
+    "discussionPercent": [
+      29,
+      14
+    ],
+    "tableCrudeRiskDifferencePercentagePoints": 10.522599,
+    "discussionPrintedGapPercentagePoints": 15,
+    "gapExcessVersusTablePercentagePoints": 4.477401
+  }
+}
