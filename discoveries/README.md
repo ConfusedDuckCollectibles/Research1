@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [A 1,000-fold mismatch in a catalogued photon-mass limit](frb-photon-mass-audit/): reconciles the conversion for the Review of Particle Physics’ CHANG 25 listing and tests the underlying lensing estimate against the radio signal’s propagation ceiling. The Review’s recommended bound is unchanged.
+
 - [Checking the one- and two-year COAPT subgroup results](coapt-subgroup-horizon-audit/): traces a follow-up label mismatch and a reversal of treatment and control numbers against original risk sets. The overall randomized result is unchanged.
 
 - [Checking the ten-year survival numbers reported for STICH](stich-rmst-horizon-audit/): uses complementary survival areas and the original trial’s at-risk counts to test a follow-up analysis’s ten-year interpretation. The original randomized result is unchanged.

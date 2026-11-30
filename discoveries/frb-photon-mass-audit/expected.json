@@ -1,0 +1,26 @@
+{
+  "publishedKg": 5.3e-42,
+  "studyEvPerC2": 0.00000297308196,
+  "studyEvRoundedPdgFactor": 0.00000297251823,
+  "listedEvPerC2": 3e-9,
+  "listedEquivalentKg": 5.34798576e-45,
+  "mismatchFactor": 991.02732,
+  "studyEndpointCutoffMHz": 718.88802,
+  "frequencyCeilingsKg": {
+    "manuscript400MHz": 2.94899893e-42,
+    "catalogLow400p2MHz": 2.95047343e-42,
+    "catalogMax550p7MHz": 4.06003428e-42
+  },
+  "catalogFittedBandsMHz": [
+    [
+      400.2,
+      550.7
+    ],
+    [
+      400.2,
+      545.7
+    ]
+  ],
+  "acceptedManuscriptEq14Kg": 5.31742364e-42,
+  "acceptedManuscriptEq14Epsilon": 3.25127193
+}
