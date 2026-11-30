@@ -1,0 +1,237 @@
+{
+  "contrasts": {
+    "group1": {
+      "fdaProse12": 5.300000000000001,
+      "graph12": -5.300000000000001,
+      "fdaGraph24": -27.499999999999996,
+      "jamaBody24": -27.7
+    },
+    "group2": {
+      "graph12": -18.700000000000003,
+      "jamaBody24": -25.700000000000003
+    },
+    "composite12interaction": {
+      "ratio": 1.7647058823529411,
+      "CI": [
+        0.6251382516676297,
+        4.981597019385093
+      ]
+    },
+    "composite24interaction": {
+      "ratio": 1.1041666666666667,
+      "CI": [
+        0.42277753271559265,
+        2.88374838640713
+      ]
+    }
+  },
+  "oracle": {
+    "deviceE0": [
+      5,
+      6
+    ],
+    "deviceE1": [
+      0,
+      0
+    ],
+    "controlE0": [
+      11,
+      11
+    ],
+    "controlE1": [
+      3,
+      7
+    ]
+  },
+  "curve": {
+    "device": {
+      "matches": 2,
+      "supports": [
+        {
+          "e0": 5,
+          "e1": 0,
+          "risk12": 27.77777777777778,
+          "risk24": 27.77777777777778,
+          "mask": 496
+        },
+        {
+          "e0": 6,
+          "e1": 0,
+          "risk12": 27.807486631016044,
+          "risk24": 27.807486631016044,
+          "mask": 111
+        }
+      ]
+    },
+    "controlFDA": {
+      "matches": 304,
+      "supports": [
+        {
+          "e0": 11,
+          "e1": 3,
+          "risk12": 33.13725490196078,
+          "risk24": 55.3087554466231,
+          "mask": 339742711
+        },
+        {
+          "e0": 11,
+          "e1": 4,
+          "risk12": 33.13725490196078,
+          "risk24": 55.342136854741895,
+          "mask": 145756151
+        },
+        {
+          "e0": 11,
+          "e1": 5,
+          "risk12": 33.13725490196078,
+          "risk24": 55.27154644663295,
+          "mask": 23728119
+        },
+        {
+          "e0": 11,
+          "e1": 6,
+          "risk12": 33.13725490196078,
+          "risk24": 55.28683299945365,
+          "mask": 4100087
+        },
+        {
+          "e0": 11,
+          "e1": 7,
+          "risk12": 33.13725490196078,
+          "risk24": 55.3235294117647,
+          "mask": 1040375
+        }
+      ]
+    },
+    "controlIfPaper24": {
+      "matches": 298,
+      "supports": [
+        {
+          "e0": 11,
+          "e1": 4,
+          "risk12": 33.13725490196078,
+          "risk24": 55.50738320019366,
+          "mask": 105385975
+        },
+        {
+          "e0": 11,
+          "e1": 5,
+          "risk12": 33.13725490196078,
+          "risk24": 55.499752842313384,
+          "mask": 24252407
+        },
+        {
+          "e0": 11,
+          "e1": 6,
+          "risk12": 33.13725490196078,
+          "risk24": 55.53311635045382,
+          "mask": 7049207
+        },
+        {
+          "e0": 11,
+          "e1": 7,
+          "risk12": 33.13725490196078,
+          "risk24": 55.51488743645605,
+          "mask": 1802231
+        }
+      ]
+    },
+    "controlIfAbstract24": {
+      "matches": 2,
+      "supports": [
+        {
+          "e0": 11,
+          "e1": 0,
+          "risk12": 33.13725490196078,
+          "risk24": 33.13725490196078,
+          "mask": 4087
+        }
+      ]
+    }
+  },
+  "reshape": {
+    "device": {
+      "f": 0.272,
+      "rep": 0.168,
+      "total": 0.44,
+      "admissionAndDeath": 22,
+      "admissionNoObservedDeath": 46,
+      "diedNoAdmission": 29,
+      "neither": 153
+    },
+    "control": {
+      "f": 0.4117647058823529,
+      "rep": 0.28627450980392155,
+      "total": 0.6980392156862745,
+      "admissionAndDeath": 45,
+      "admissionNoObservedDeath": 60,
+      "diedNoAdmission": 22,
+      "neither": 128
+    },
+    "observedRD": -0.1397647058823529,
+    "differenceInTotalEventsPerPatient": -0.25803921568627447,
+    "differenceInSubsequentEventsPerPatient": -0.11827450980392154,
+    "firstShare": 0.5416413373860182
+  },
+  "mitra": {
+    "device": {
+      "f": 0.5592105263157895,
+      "rep": 0.4868421052631579,
+      "total": 1.0460526315789473,
+      "admissionAndDeath": 41,
+      "admissionNoObservedDeath": 44,
+      "diedNoAdmission": 12,
+      "neither": 55
+    },
+    "control": {
+      "f": 0.618421052631579,
+      "rep": 0.6052631578947368,
+      "total": 1.2236842105263157,
+      "admissionAndDeath": 44,
+      "admissionNoObservedDeath": 50,
+      "diedNoAdmission": 8,
+      "neither": 50
+    },
+    "observedRD": -0.05921052631578949,
+    "differenceInTotalEventsPerPatient": -0.17763157894736836,
+    "differenceInSubsequentEventsPerPatient": -0.11842105263157893,
+    "firstShare": 0.33333333333333354
+  },
+  "principalLate": {
+    "exactTables": 17254,
+    "noSwitchBeyondNet": {
+      "a": 69,
+      "switched": 5,
+      "min": -0.14492753623188406,
+      "max": -0.07246376811594203,
+      "n": 6
+    },
+    "twoWitnesses": [
+      {
+        "a": 63,
+        "switched": 17,
+        "min": -0.25396825396825395,
+        "max": 0.015873015873015872,
+        "n": 84
+      },
+      {
+        "a": 64,
+        "switched": 15,
+        "min": -0.234375,
+        "max": 0,
+        "n": 66
+      },
+      {
+        "a": 65,
+        "switched": 13,
+        "min": -0.2153846153846154,
+        "max": -0.015384615384615385,
+        "n": 50
+      }
+    ],
+    "unrestricted": [
+      -1,
+      1
+    ]
+  }
+}

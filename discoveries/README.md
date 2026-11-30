@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Checking the one- and two-year COAPT subgroup results](coapt-subgroup-horizon-audit/): traces a follow-up label mismatch and a reversal of treatment and control numbers against original risk sets. The overall randomized result is unchanged.
+
 - [Checking the ten-year survival numbers reported for STICH](stich-rmst-horizon-audit/): uses complementary survival areas and the original trial’s at-risk counts to test a follow-up analysis’s ten-year interpretation. The original randomized result is unchanged.
 
 - [NordICC sex-interaction audit](nordicc-sex-interaction-audit/): Checks a reported subgroup comparison against published 13-year risk sets, without changing the trial’s overall results.
