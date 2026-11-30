@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Which blood-test cutoff defined the REWIND subgroup?](rewind-ptau217-threshold-audit/): checks three conflicting versions of a biomarker cutoff against the methods and participant counts. This reporting audit does not estimate a new treatment effect.
+
 - [A 1,000-fold mismatch in a catalogued photon-mass limit](frb-photon-mass-audit/): reconciles the conversion for the Review of Particle Physics’ CHANG 25 listing and tests the underlying lensing estimate against the radio signal’s propagation ceiling. The Review’s recommended bound is unchanged.
 
 - [Checking the one- and two-year COAPT subgroup results](coapt-subgroup-horizon-audit/): traces a follow-up label mismatch and a reversal of treatment and control numbers against original risk sets. The overall randomized result is unchanged.

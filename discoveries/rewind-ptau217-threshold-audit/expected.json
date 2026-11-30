@@ -1,0 +1,12 @@
+{
+  "cohort": 7368,
+  "highGroup": 2105,
+  "highGroupPercent": "28.569",
+  "ratiosToMethods": {
+    "abstract": "100",
+    "highlights": "10000000",
+    "figure2Low": "1/100"
+  },
+  "conservativeCapAboveQuartile": 1843,
+  "minimumCountMismatch": 262
+}
