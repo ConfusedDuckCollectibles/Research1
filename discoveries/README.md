@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Checking the archived covariance in Io’s magma-ocean calculation](io-magma-ocean-covariance-audit/): both public chains used an effectively diagonal likelihood despite three specified correlations. Restoring them changes the archived shallow-depth bound by about 3 km, not the broad conclusion.
+
 - [Checking the resurfacing rates reported for Venus’s coronae](venus-corona-resurfacing-rate-audit/): the research workbook resolves swapped area rates and reveals a tenfold volume-rate conversion discrepancy.
 
 - [Checking a headache claim in a hip-fracture sedation trial](hip-fracture-sedation-headache-audit/): the published counts do not support the stated significance of this secondary finding; the primary delirium comparison is unchanged.
