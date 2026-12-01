@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Checking the resurfacing rates reported for Venus’s coronae](venus-corona-resurfacing-rate-audit/): the research workbook resolves swapped area rates and reveals a tenfold volume-rate conversion discrepancy.
+
 - [Checking a headache claim in a hip-fracture sedation trial](hip-fracture-sedation-headache-audit/): the published counts do not support the stated significance of this secondary finding; the primary delirium comparison is unchanged.
 
 - [Checking ANTLER’s relapse-interview reliability](antler-relapse-reliability-audit/): the published paired counts give Cohen’s κ ≈ 0.74 rather than 0.84; this does not recalculate the randomized treatment effect.

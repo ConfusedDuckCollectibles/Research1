@@ -1,0 +1,38 @@
+[
+  {
+    "setting": "younger lobate plains",
+    "row": 2,
+    "ageMyr": 345,
+    "areaKm2": 124281167.60475072,
+    "nativeAreaRate": 0.3602352684195673,
+    "nativeVolumeRate": 0.03134046835250236,
+    "articleAreaRate": 0.15,
+    "derivedAreaRate": 0.3602352684195673,
+    "correctedVolumeRate": 0.31340468352502354,
+    "lowerAbstractScaleMultiple": 277.5963620628329
+  },
+  {
+    "setting": "older regional plains",
+    "row": 3,
+    "ageMyr": 832.5,
+    "areaKm2": 124281167.60475072,
+    "nativeAreaRate": 0.14928668781351434,
+    "nativeVolumeRate": 0.012987941839775748,
+    "articleAreaRate": 0.36,
+    "derivedAreaRate": 0.14928668781351437,
+    "correctedVolumeRate": 0.1298794183977575,
+    "lowerAbstractScaleMultiple": 669.8520910646621
+  },
+  {
+    "setting": "global",
+    "row": 6,
+    "ageMyr": 750,
+    "areaKm2": 219874302.42925435,
+    "nativeAreaRate": 0.29316573657233913,
+    "nativeVolumeRate": 0.025505419081793504,
+    "articleAreaRate": 0.29,
+    "derivedAreaRate": 0.29316573657233913,
+    "correctedVolumeRate": 0.25505419081793507,
+    "lowerAbstractScaleMultiple": 341.10398155387725
+  }
+]
