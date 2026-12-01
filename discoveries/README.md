@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [What the CHALLENGE colon cancer trial counted](challenge-recurrence-reporting-audit/): traces recurrence counts in two public summaries to their source and separates them from the combined outcome. The trial’s main finding is unchanged.
+
 - [Checking the DO-HEALTH aging-clock conversion](do-health-clock-unit-audit/): the published omega-3 clock-month summary does not match the reported between-group contrasts and clock-specific standard deviations. This is a unit check, not a clinical claim.
 
 - [Checking three contradictory results in the CLOVERS kidney-disease analysis](clovers-ckd-outcome-audit/): the published tables resolve a reversed direction for time without blood-pressure drugs and two conflicting descriptions of a kidney-injury rate. The primary trial outcome is unchanged.

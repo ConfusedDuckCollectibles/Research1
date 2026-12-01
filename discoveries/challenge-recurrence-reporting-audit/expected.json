@@ -1,0 +1,27 @@
+{
+  "denominators": [
+    445,
+    444
+  ],
+  "combined": {
+    "counts": [
+      93,
+      131
+    ],
+    "countGap": 38,
+    "controlMinusExercisePercentagePoints": 8.605628100010122
+  },
+  "recurrence": {
+    "counts": [
+      65,
+      81
+    ],
+    "countGap": 16,
+    "controlMinusExercisePercentagePoints": 3.6365016702095354
+  },
+  "extraPatientsWhenCombinedCountsUsed": [
+    28,
+    50
+  ],
+  "extraCountGap": 22
+}
