@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Checking a headache claim in a hip-fracture sedation trial](hip-fracture-sedation-headache-audit/): the published counts do not support the stated significance of this secondary finding; the primary delirium comparison is unchanged.
+
 - [Checking ANTLER’s relapse-interview reliability](antler-relapse-reliability-audit/): the published paired counts give Cohen’s κ ≈ 0.74 rather than 0.84; this does not recalculate the randomized treatment effect.
 
 - [Checking CORDIOPREV’s crude-rate confidence intervals](cordioprev-crude-rate-uncertainty-audit/): the printed intervals are much narrower than standard intervals reconstructed from the counts. The randomized time-to-event comparison is unchanged.
