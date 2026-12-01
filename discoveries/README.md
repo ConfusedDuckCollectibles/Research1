@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Checking CORDIOPREV’s crude-rate confidence intervals](cordioprev-crude-rate-uncertainty-audit/): the printed intervals are much narrower than standard intervals reconstructed from the counts. The randomized time-to-event comparison is unchanged.
+
 - [Checking the uncertainty on Uranus’s internal heat](uranus-heat-uncertainty-audit/): the normalized percentages are about ten times more precise than the orbit-mean energy budget supports. The positive absolute heat estimate is unchanged.
 
 - [What RESPECT-EPA reported for its main outcome](respect-epa-primary-reporting-audit/): checks the trial’s primary result, control design and count-based fragility against a later review abstract.
