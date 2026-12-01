@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [What RESPECT-EPA reported for its main outcome](respect-epa-primary-reporting-audit/): checks the trial’s primary result, control design and count-based fragility against a later review abstract.
+
 - [What the CHALLENGE colon cancer trial counted](challenge-recurrence-reporting-audit/): traces recurrence counts in two public summaries to their source and separates them from the combined outcome. The trial’s main finding is unchanged.
 
 - [Checking the DO-HEALTH aging-clock conversion](do-health-clock-unit-audit/): the published omega-3 clock-month summary does not match the reported between-group contrasts and clock-specific standard deviations. This is a unit check, not a clinical claim.
