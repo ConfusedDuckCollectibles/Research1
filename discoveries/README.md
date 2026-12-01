@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Checking the uncertainty on Uranus’s internal heat](uranus-heat-uncertainty-audit/): the normalized percentages are about ten times more precise than the orbit-mean energy budget supports. The positive absolute heat estimate is unchanged.
+
 - [What RESPECT-EPA reported for its main outcome](respect-epa-primary-reporting-audit/): checks the trial’s primary result, control design and count-based fragility against a later review abstract.
 
 - [What the CHALLENGE colon cancer trial counted](challenge-recurrence-reporting-audit/): traces recurrence counts in two public summaries to their source and separates them from the combined outcome. The trial’s main finding is unchanged.
