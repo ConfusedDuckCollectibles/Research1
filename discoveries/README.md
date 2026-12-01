@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Checking ANTLER’s relapse-interview reliability](antler-relapse-reliability-audit/): the published paired counts give Cohen’s κ ≈ 0.74 rather than 0.84; this does not recalculate the randomized treatment effect.
+
 - [Checking CORDIOPREV’s crude-rate confidence intervals](cordioprev-crude-rate-uncertainty-audit/): the printed intervals are much narrower than standard intervals reconstructed from the counts. The randomized time-to-event comparison is unchanged.
 
 - [Checking the uncertainty on Uranus’s internal heat](uranus-heat-uncertainty-audit/): the normalized percentages are about ten times more precise than the orbit-mean energy budget supports. The positive absolute heat estimate is unchanged.

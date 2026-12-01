@@ -1,0 +1,22 @@
+{
+  "counts": [
+    [
+      301,
+      18
+    ],
+    [
+      15,
+      62
+    ]
+  ],
+  "n": 396,
+  "observedAgreement": 0.9166666666666666,
+  "chanceAgreement": 0.6820987654320988,
+  "kappa": 0.7378640776699028,
+  "kappaExact": "76/103",
+  "discordant": 33,
+  "positiveAgreement": 0.7898089171974523,
+  "kappaRoundCandidates": [],
+  "overallCrudeDifference": 0.1759453781512605,
+  "minimumDiscontinuationLabelsToReverseIfOnlyFalsePositives": 43
+}
