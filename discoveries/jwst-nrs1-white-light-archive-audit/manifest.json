@@ -1,0 +1,201 @@
+{
+  "accessed_utc": "2026-12-01",
+  "visits": [
+    {
+      "target": "HAT-P-14",
+      "observation": "1118:5",
+      "white": {
+        "name": "jw01118-o005_t013_nirspec_f290lp-g395h-s1600a1-sub2048_whtlt.ecsv",
+        "size": 127130,
+        "sha256": "baa94fea71d0519d0c767baccce9298ab520033f0fecef710596a20b59cd4ad9"
+      },
+      "x1d": [
+        {
+          "name": "jw01118005001_04101_00001-seg001_nrs1_x1dints.fits",
+          "size": 69857280,
+          "sha256": "b7c5362d66392b760968a4d8f7edd13e2afca869db9115ada873845bd384fd65"
+        }
+      ]
+    },
+    {
+      "target": "WASP-107",
+      "observation": "1224:3",
+      "white": {
+        "name": "jw01224-o003_t003_nirspec_f290lp-g395h-s1600a1-sub2048_whtlt.ecsv",
+        "size": 136884,
+        "sha256": "6f0771b4ff2651202a9c2abee863da5dd6c067ff9ba70477a2185230b1cf5b0c"
+      },
+      "x1d": [
+        {
+          "name": "jw01224003001_04102_00001-seg001_nrs1_x1dints.fits",
+          "size": 73422720,
+          "sha256": "8478f7ee99ea175008c8a02bc68fc54f6e08fa598d014cb8fff105323b69c250"
+        }
+      ]
+    },
+    {
+      "target": "GJ 3090",
+      "observation": "4098:14",
+      "white": {
+        "name": "jw04098-o014_t007_nirspec_f290lp-g395h-s1600a1-sub2048_whtlt.ecsv",
+        "size": 312669,
+        "sha256": "9893c7da43476ccea41b3227117a9698b79edd51a7e2fba25ee7f7c9cf037787"
+      },
+      "x1d": [
+        {
+          "name": "jw04098014001_04102_00001-seg001_nrs1_x1dints.fits",
+          "size": 254108160,
+          "sha256": "20bc354f90260a86dab8f8e8af482742c53ba49f88ed7c06fd6d9d8cc1736b5b"
+        }
+      ]
+    },
+    {
+      "target": "TOI-270",
+      "observation": "4098:17",
+      "white": {
+        "name": "jw04098-o017_t009_nirspec_f290lp-g395h-s1600a1-sub2048_whtlt.ecsv",
+        "size": 195573,
+        "sha256": "b3128028cdcb38f1833be52021a71e8bfecf11ac6e0edfc06f665eac73dccb99"
+      },
+      "x1d": [
+        {
+          "name": "jw04098017001_04102_00001-seg001_nrs1_x1dints.fits",
+          "size": 161092800,
+          "sha256": "371d0206158edba37a6931cf9f42062de9b2cff3fcb33af89d439edcefdeb89c"
+        }
+      ]
+    },
+    {
+      "target": "HAT-P-1",
+      "observation": "5924:8",
+      "white": {
+        "name": "jw05924-o008_t008_nirspec_f290lp-g395h-s1600a1-sub2048_whtlt.ecsv",
+        "size": 148899,
+        "sha256": "03694f6d62bb672b490794667d56cfc987664fa37fa4a3d89cfbd1fc96d4f59f"
+      },
+      "x1d": [
+        {
+          "name": "jw05924008001_04101_00001-seg001_nrs1_x1dints.fits",
+          "size": 79597440,
+          "sha256": "cd073161a89b503a021ce4b3abb66ee8b24267ee3a95136b9cbff5702851920c"
+        }
+      ]
+    },
+    {
+      "target": "K2-18",
+      "observation": "2722:1",
+      "white": {
+        "name": "jw02722-o001_t001_nirspec_f290lp-g395h-s1600a1-sub2048_whtlt.ecsv",
+        "size": 180381,
+        "sha256": "14d07d808ad2b7f63c6008d4983e451cfa7e119a58c06757cb2874f29240e0da"
+      },
+      "x1d": [
+        {
+          "name": "jw02722001001_04102_00001-seg001_nrs1_x1dints.fits",
+          "size": 145411200,
+          "sha256": "cf892c508db2b6bb81a2cd12692baf1f92580e9d267cbc6f2c6970edc8c88a5d"
+        }
+      ]
+    },
+    {
+      "target": "K2-18",
+      "observation": "2372:4",
+      "white": {
+        "name": "jw02372-o004_t001_nirspec_f290lp-g395h-s1600a1-sub2048_whtlt.ecsv",
+        "size": 231680,
+        "sha256": "4d1589f2e294794cb29fed761a20fd15b9cecacb1b3b74ac0344e554c3a73f6d"
+      },
+      "x1d": [
+        {
+          "name": "jw02372004001_04102_00001-seg001_nrs1_x1dints.fits",
+          "size": 124384320,
+          "sha256": "34d4e380b6cb027c61f80bac66d96e519a0042858fc39cae5ed9439db7fb5560"
+        }
+      ]
+    },
+    {
+      "target": "K2-18",
+      "observation": "2372:5",
+      "white": {
+        "name": "jw02372-o005_t001_nirspec_f290lp-g395h-s1600a1-sub2048_whtlt.ecsv",
+        "size": 231735,
+        "sha256": "f636c220b72659f6cd671115592d3c62418234da0b57f6c358a2fec09e355902"
+      },
+      "x1d": [
+        {
+          "name": "jw02372005001_04102_00001-seg001_nrs1_x1dints.fits",
+          "size": 124384320,
+          "sha256": "1f70c0cea45d0052928507497fe9df49401c231dd72044cdf5fc7569ef7c6c3f"
+        },
+        {
+          "name": "jw02372005001_04102_00001-seg002_nrs1_x1dints.fits",
+          "size": 124205760,
+          "sha256": "6fffa713c6ca6fd9bf82b89da0a8eb2f226243b03533afd02d62913b6175dd5c"
+        },
+        {
+          "name": "jw02372005001_04102_00001-seg003_nrs1_x1dints.fits",
+          "size": 124205760,
+          "sha256": "f7de4d8782de74d62609adb0d6b8e27cef17e55365c9a0dd18423296a0a772cd"
+        }
+      ]
+    },
+    {
+      "target": "K2-18",
+      "observation": "2372:7",
+      "white": {
+        "name": "jw02372-o007_t001_nirspec_f290lp-g395h-s1600a1-sub2048_whtlt.ecsv",
+        "size": 231772,
+        "sha256": "f0eb51697ea7df2796dfd5d216622f8dc2b75d5a2d1c6edb51bbe41fb1dcbe37"
+      },
+      "x1d": [
+        {
+          "name": "jw02372007001_04102_00001-seg001_nrs1_x1dints.fits",
+          "size": 124286400,
+          "sha256": "f7483ed33a5e315a26d6e18e25bf7e43056bc5fdb4aab36656979025bce7319e"
+        }
+      ]
+    },
+    {
+      "target": "K2-18",
+      "observation": "2372:1",
+      "white": {
+        "name": "jw02372-o001_t001_nirspec_f170lp-g235h-s1600a1-sub2048_whtlt.ecsv",
+        "size": 390740,
+        "sha256": "0920db4696690250914fc01827df9cbe227727818f3d65f90c95acb1106b33e9"
+      },
+      "x1d": []
+    },
+    {
+      "target": "K2-18",
+      "observation": "2372:2",
+      "white": {
+        "name": "jw02372-o002_t001_nirspec_f170lp-g235h-s1600a1-sub2048_whtlt.ecsv",
+        "size": 390678,
+        "sha256": "22268f738fd75839bcdd695810260bef045fa82b3246587f403ae48600a110a9"
+      },
+      "x1d": []
+    }
+  ],
+  "upstream": {
+    "rateints": {
+      "name": "jw01118005001_04101_00001-seg001_nrs1_rateints.fits",
+      "size": 512596800,
+      "sha256": "5343c08a2501e8606e8adf46b87e85b47188c00fea1da151a1242324325b6f41"
+    },
+    "calints": {
+      "name": "jw01118005001_04101_00001-seg001_nrs1_calints.fits",
+      "size": 334667520,
+      "sha256": "96e86398706d0f4dda399ea25962e7a91405a20b72402ff39fb4082a6373e35c"
+    },
+    "crfints": {
+      "name": "jw01118005001_04101_00001-seg001_nrs1_o005_crfints.fits",
+      "size": 334676160,
+      "sha256": "a36f59b3245f1b1cbce1d1f18064e3c08c3b3e3ba496987be01462b6ba97ef9d"
+    },
+    "x1d": {
+      "name": "jw01118005001_04101_00001-seg001_nrs1_x1dints.fits",
+      "size": 69857280,
+      "sha256": "b7c5362d66392b760968a4d8f7edd13e2afca869db9115ada873845bd384fd65"
+    }
+  }
+}

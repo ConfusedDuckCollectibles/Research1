@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [An unflagged channel dominates nine archived JWST light curves](jwst-nrs1-white-light-archive-audit/): the 3.018 µm artifact is visible across six stars, and in one observation can be traced from a flagged calibrated detector pixel to the extracted spectrum and broadband sum. This does not change a published atmospheric result.
+
 - [Checking the archived covariance in Io’s magma-ocean calculation](io-magma-ocean-covariance-audit/): both public chains used an effectively diagonal likelihood despite three specified correlations. Restoring them changes the archived shallow-depth bound by about 3 km, not the broad conclusion.
 
 - [Checking the resurfacing rates reported for Venus’s coronae](venus-corona-resurfacing-rate-audit/): the research workbook resolves swapped area rates and reveals a tenfold volume-rate conversion discrepancy.

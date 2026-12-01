@@ -1,0 +1,547 @@
+{
+  "visits": [
+    {
+      "target": "HAT-P-14",
+      "observation": "1118:5",
+      "NRS1": {
+        "n": 1139,
+        "q05_q50_q95": [
+          -31289.31566127216,
+          -3092.6158985549146,
+          25166.561288941502
+        ],
+        "negative_fraction": 0.5987708516242318
+      },
+      "NRS2": {
+        "n": 1139,
+        "q05_q50_q95": [
+          111.80006499484354,
+          112.50609159542066,
+          112.55721654018012
+        ],
+        "negative_fraction": 0.0
+      },
+      "x1d": [
+        {
+          "file": "jw01118005001_04101_00001-seg001_nrs1_x1dints.fits",
+          "cal_ver": "3.0.0",
+          "crds_ctx": "jwst_1584.pmap",
+          "n": 391,
+          "channel": 231,
+          "max_reported_error_channel": 231,
+          "median_wavelength_um": 3.0180850161122685,
+          "dq_values": [
+            0
+          ],
+          "channel_span": 60631.70687074224,
+          "channel_span_to_median": 52911473.11220481,
+          "channel_error_to_median": 59381992.18871271,
+          "correlation_to_white": 0.9999999999990599,
+          "white_max_abs_reconstruction_gap": 0.09851950411029975,
+          "sum_without_channel_q": [
+            119.97393983849392,
+            120.00671207401109,
+            120.04205057563033
+          ]
+        }
+      ]
+    },
+    {
+      "target": "WASP-107",
+      "observation": "1224:3",
+      "NRS1": {
+        "n": 1230,
+        "q05_q50_q95": [
+          -31750.30651925575,
+          -3225.070577238889,
+          24616.489769916116
+        ],
+        "negative_fraction": 0.5983739837398374
+      },
+      "NRS2": {
+        "n": 1230,
+        "q05_q50_q95": [
+          138.1570768341286,
+          141.20118057866063,
+          141.2589922805597
+        ],
+        "negative_fraction": 0.0
+      },
+      "x1d": [
+        {
+          "file": "jw01224003001_04102_00001-seg001_nrs1_x1dints.fits",
+          "cal_ver": "3.0.0",
+          "crds_ctx": "jwst_1584.pmap",
+          "n": 411,
+          "channel": 231,
+          "max_reported_error_channel": 231,
+          "median_wavelength_um": 3.0183346521746897,
+          "dq_values": [
+            0
+          ],
+          "channel_span": 55239.17283571226,
+          "channel_span_to_median": 43332605.66622318,
+          "channel_error_to_median": 52500932.793201506,
+          "correlation_to_white": 0.9999999999984603,
+          "white_max_abs_reconstruction_gap": 0.21727283971995348,
+          "sum_without_channel_q": [
+            152.05381205256177,
+            152.0863334712975,
+            152.11953871494228
+          ]
+        }
+      ]
+    },
+    {
+      "target": "GJ 3090",
+      "observation": "4098:14",
+      "NRS1": {
+        "n": 2845,
+        "q05_q50_q95": [
+          -283693.05662494106,
+          12835.982231506678,
+          305571.77375816065
+        ],
+        "negative_fraction": 0.4421792618629174
+      },
+      "NRS2": {
+        "n": 2845,
+        "q05_q50_q95": [
+          550.8188986769904,
+          551.6092908767794,
+          551.8545758079058
+        ],
+        "negative_fraction": 0.0
+      },
+      "x1d": [
+        {
+          "file": "jw04098014001_04102_00001-seg001_nrs1_x1dints.fits",
+          "cal_ver": "3.0.0",
+          "crds_ctx": "jwst_1584.pmap",
+          "n": 1425,
+          "channel": 231,
+          "max_reported_error_channel": 231,
+          "median_wavelength_um": 3.018191505095357,
+          "dq_values": [
+            0
+          ],
+          "channel_span": 596141.028549946,
+          "channel_span_to_median": 96667641.14407285,
+          "channel_error_to_median": 130885165.93310663,
+          "correlation_to_white": 0.9999999999996592,
+          "white_max_abs_reconstruction_gap": 0.24386052644695155,
+          "sum_without_channel_q": [
+            531.895795780025,
+            532.1036886848551,
+            532.2682485964
+          ]
+        }
+      ]
+    },
+    {
+      "target": "TOI-270",
+      "observation": "4098:17",
+      "NRS1": {
+        "n": 1763,
+        "q05_q50_q95": [
+          -65230.1582844124,
+          -2615.5051758052273,
+          63899.291099470574
+        ],
+        "negative_fraction": 0.5360181508791833
+      },
+      "NRS2": {
+        "n": 1763,
+        "q05_q50_q95": [
+          248.20663806520264,
+          248.75500966128112,
+          249.05091806784986
+        ],
+        "negative_fraction": 0.0
+      },
+      "x1d": [
+        {
+          "file": "jw04098017001_04102_00001-seg001_nrs1_x1dints.fits",
+          "cal_ver": "3.0.0",
+          "crds_ctx": "jwst_1584.pmap",
+          "n": 903,
+          "channel": 231,
+          "max_reported_error_channel": 231,
+          "median_wavelength_um": 3.0183269835302697,
+          "dq_values": [
+            0
+          ],
+          "channel_span": 126176.9159700658,
+          "channel_span_to_median": 55467113.935694486,
+          "channel_error_to_median": 77638003.76283565,
+          "correlation_to_white": 0.9999999999775007,
+          "white_max_abs_reconstruction_gap": 0.1361033454813878,
+          "sum_without_channel_q": [
+            222.6606493039423,
+            223.253287181656,
+            223.50536477320614
+          ]
+        }
+      ]
+    },
+    {
+      "target": "HAT-P-1",
+      "observation": "5924:8",
+      "NRS1": {
+        "n": 1336,
+        "q05_q50_q95": [
+          -38043.7083144066,
+          -4723.259125575939,
+          24774.680835988656
+        ],
+        "negative_fraction": 0.6175149700598802
+      },
+      "NRS2": {
+        "n": 1336,
+        "q05_q50_q95": [
+          108.47891884949146,
+          109.98946214856821,
+          110.0443767530511
+        ],
+        "negative_fraction": 0.0
+      },
+      "x1d": [
+        {
+          "file": "jw05924008001_04101_00001-seg001_nrs1_x1dints.fits",
+          "cal_ver": "3.0.0",
+          "crds_ctx": "jwst_1584.pmap",
+          "n": 446,
+          "channel": 230,
+          "max_reported_error_channel": 230,
+          "median_wavelength_um": 3.0180216822570753,
+          "dq_values": [
+            0
+          ],
+          "channel_span": 60267.56421475753,
+          "channel_span_to_median": 52120780.417858675,
+          "channel_error_to_median": 63459931.181139,
+          "correlation_to_white": 0.9999999999993328,
+          "white_max_abs_reconstruction_gap": 0.12966416962262883,
+          "sum_without_channel_q": [
+            117.39867754951909,
+            117.42941392450314,
+            117.45620071735195
+          ]
+        }
+      ]
+    },
+    {
+      "target": "K2-18",
+      "observation": "2722:1",
+      "NRS1": {
+        "n": 1625,
+        "q05_q50_q95": [
+          -59095.586120160326,
+          -2928.444323306526,
+          58426.21228649876
+        ],
+        "negative_fraction": 0.5476923076923077
+      },
+      "NRS2": {
+        "n": 1625,
+        "q05_q50_q95": [
+          134.11503072306164,
+          134.48462743983566,
+          134.57057231213366
+        ],
+        "negative_fraction": 0.0
+      },
+      "x1d": [
+        {
+          "file": "jw02722001001_04102_00001-seg001_nrs1_x1dints.fits",
+          "cal_ver": "3.0.0",
+          "crds_ctx": "jwst_1584.pmap",
+          "n": 815,
+          "channel": 231,
+          "max_reported_error_channel": 231,
+          "median_wavelength_um": 3.0185108396919236,
+          "dq_values": [
+            0
+          ],
+          "channel_span": 113634.15290200256,
+          "channel_span_to_median": 70591547.60891214,
+          "channel_error_to_median": 98083131.95262086,
+          "correlation_to_white": 0.999999999990295,
+          "white_max_abs_reconstruction_gap": 0.17740378223606967,
+          "sum_without_channel_q": [
+            123.93191991973274,
+            124.29557526712314,
+            124.33803415670312
+          ]
+        }
+      ]
+    },
+    {
+      "target": "K2-18",
+      "observation": "2372:4",
+      "NRS1": {
+        "n": 2089,
+        "q05_q50_q95": [
+          -44255.12490570871,
+          -3264.3885281385724,
+          37915.90689575209
+        ],
+        "negative_fraction": 0.5744375299186214
+      },
+      "NRS2": {
+        "n": 2089,
+        "q05_q50_q95": [
+          133.9056709777358,
+          134.29202565921054,
+          134.34021407394286
+        ],
+        "negative_fraction": 0.0
+      },
+      "x1d": [
+        {
+          "file": "jw02372004001_04102_00001-seg001_nrs1_x1dints.fits",
+          "cal_ver": "3.0.0",
+          "crds_ctx": "jwst_1584.pmap",
+          "n": 697,
+          "channel": 231,
+          "max_reported_error_channel": 231,
+          "median_wavelength_um": 3.0186244029469127,
+          "dq_values": [
+            0
+          ],
+          "channel_span": 82019.22997175739,
+          "channel_span_to_median": 61673030.58560839,
+          "channel_error_to_median": 73080399.93642649,
+          "correlation_to_white": 0.9999999999996079,
+          "white_max_abs_reconstruction_gap": 0.19301975573034724,
+          "sum_without_channel_q": [
+            125.0106771129965,
+            125.04193896703453,
+            125.074165435894
+          ]
+        }
+      ]
+    },
+    {
+      "target": "K2-18",
+      "observation": "2372:5",
+      "NRS1": {
+        "n": 2089,
+        "q05_q50_q95": [
+          -44423.220486307735,
+          -3683.665872364475,
+          37264.869619072655
+        ],
+        "negative_fraction": 0.5706079463858306
+      },
+      "NRS2": {
+        "n": 2089,
+        "q05_q50_q95": [
+          133.504663853267,
+          133.9015497515764,
+          133.94913831961637
+        ],
+        "negative_fraction": 0.0
+      },
+      "x1d": [
+        {
+          "file": "jw02372005001_04102_00001-seg001_nrs1_x1dints.fits",
+          "cal_ver": "3.0.0",
+          "crds_ctx": "jwst_1584.pmap",
+          "n": 697,
+          "channel": 231,
+          "max_reported_error_channel": 231,
+          "median_wavelength_um": 3.018651897618436,
+          "dq_values": [
+            0
+          ],
+          "channel_span": 83867.79231948654,
+          "channel_span_to_median": 63021488.13844846,
+          "channel_error_to_median": 73054514.26306495,
+          "correlation_to_white": 0.9999999999991342,
+          "white_max_abs_reconstruction_gap": 0.049008203717676224,
+          "sum_without_channel_q": [
+            124.84248400111134,
+            124.87790890878945,
+            124.90733281001113
+          ]
+        },
+        {
+          "file": "jw02372005001_04102_00001-seg002_nrs1_x1dints.fits",
+          "cal_ver": "3.0.0",
+          "crds_ctx": "jwst_1584.pmap",
+          "n": 696,
+          "channel": 231,
+          "max_reported_error_channel": 231,
+          "median_wavelength_um": 3.018651897618436,
+          "dq_values": [
+            0
+          ],
+          "channel_span": 80905.1254105955,
+          "channel_span_to_median": 57968050.24750063,
+          "channel_error_to_median": 73438021.6016246,
+          "correlation_to_white": 0.999999999978392,
+          "white_max_abs_reconstruction_gap": 0.0838003018143354,
+          "sum_without_channel_q": [
+            124.44678399814538,
+            124.48856701102646,
+            124.871292967893
+          ]
+        },
+        {
+          "file": "jw02372005001_04102_00001-seg003_nrs1_x1dints.fits",
+          "cal_ver": "3.0.0",
+          "crds_ctx": "jwst_1584.pmap",
+          "n": 696,
+          "channel": 231,
+          "max_reported_error_channel": 231,
+          "median_wavelength_um": 3.018651897618436,
+          "dq_values": [
+            0
+          ],
+          "channel_span": 79091.51670370153,
+          "channel_span_to_median": 58693333.75421007,
+          "channel_error_to_median": 73087161.46002862,
+          "correlation_to_white": 0.9999999999946678,
+          "white_max_abs_reconstruction_gap": 0.12276092586762388,
+          "sum_without_channel_q": [
+            124.55759647677414,
+            124.8257581817926,
+            124.85574881814776
+          ]
+        }
+      ]
+    },
+    {
+      "target": "K2-18",
+      "observation": "2372:7",
+      "NRS1": {
+        "n": 2089,
+        "q05_q50_q95": [
+          -46437.527568250945,
+          -4095.7684946152785,
+          35016.71334164643
+        ],
+        "negative_fraction": 0.5873623743417903
+      },
+      "NRS2": {
+        "n": 2089,
+        "q05_q50_q95": [
+          133.78069435729515,
+          134.1702681324575,
+          134.21869468462782
+        ],
+        "negative_fraction": 0.0
+      },
+      "x1d": [
+        {
+          "file": "jw02372007001_04102_00001-seg001_nrs1_x1dints.fits",
+          "cal_ver": "3.0.0",
+          "crds_ctx": "jwst_1584.pmap",
+          "n": 697,
+          "channel": 230,
+          "max_reported_error_channel": 230,
+          "median_wavelength_um": 3.0180928044741093,
+          "dq_values": [
+            0
+          ],
+          "channel_span": 83010.06366403351,
+          "channel_span_to_median": 62634696.587494284,
+          "channel_error_to_median": 73245084.64010784,
+          "correlation_to_white": 0.9999999999995961,
+          "white_max_abs_reconstruction_gap": 0.07186119788093492,
+          "sum_without_channel_q": [
+            124.32710992604122,
+            124.35674737393859,
+            124.3871338242117
+          ]
+        }
+      ]
+    },
+    {
+      "target": "K2-18",
+      "observation": "2372:1",
+      "NRS1": {
+        "n": 3548,
+        "q05_q50_q95": [
+          249.15882547396205,
+          249.9095741422147,
+          250.0038319353588
+        ],
+        "negative_fraction": 0.0
+      },
+      "NRS2": {
+        "n": 3548,
+        "q05_q50_q95": [
+          267.6029031827995,
+          268.3943491943083,
+          268.5067887184629
+        ],
+        "negative_fraction": 0.0
+      }
+    },
+    {
+      "target": "K2-18",
+      "observation": "2372:2",
+      "NRS1": {
+        "n": 3548,
+        "q05_q50_q95": [
+          249.16632127611018,
+          249.94255259032713,
+          250.0511301448485
+        ],
+        "negative_fraction": 0.0
+      },
+      "NRS2": {
+        "n": 3548,
+        "q05_q50_q95": [
+          267.1499117419939,
+          267.9822544587687,
+          268.0762612442284
+        ],
+        "negative_fraction": 0.0
+      }
+    }
+  ],
+  "upstream": {
+    "cal_xy_zero_based": [
+      231,
+      17
+    ],
+    "detector_xy_zero_based": [
+      1007,
+      981
+    ],
+    "rate_units": "DN/s",
+    "cal_units": "MJy",
+    "rate_q": [
+      -0.8002262711524963,
+      -0.06549520045518875,
+      0.652227371931076
+    ],
+    "cal_q": [
+      -0.03452807292342186,
+      -0.0031192528549581766,
+      0.02610363345593214
+    ],
+    "cal_dq_values": [
+      33554432,
+      33554436
+    ],
+    "cal_flag_retained_after_outlier": true,
+    "x1d_dq_values": [
+      0
+    ],
+    "x1d_minus_converted_cal_pixel_q_jy": [
+      0.05527687068763498,
+      0.05573279548707433,
+      0.05621436462001839
+    ],
+    "x1d_to_pixel_correlation": 1.0,
+    "read_noise_variance_scale_dx_minus1_0_plus1": [
+      5.946036674966225e-22,
+      0.0022670237813144922,
+      5.919315873513599e-22
+    ]
+  }
+}
