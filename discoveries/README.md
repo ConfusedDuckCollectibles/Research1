@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Checking the DO-HEALTH aging-clock conversion](do-health-clock-unit-audit/): the published omega-3 clock-month summary does not match the reported between-group contrasts and clock-specific standard deviations. This is a unit check, not a clinical claim.
+
 - [Checking three contradictory results in the CLOVERS kidney-disease analysis](clovers-ckd-outcome-audit/): the published tables resolve a reversed direction for time without blood-pressure drugs and two conflicting descriptions of a kidney-injury rate. The primary trial outcome is unchanged.
 
 - [Which blood-test cutoff defined the REWIND subgroup?](rewind-ptau217-threshold-audit/): checks three conflicting versions of a biomarker cutoff against the methods and participant counts. This reporting audit does not estimate a new treatment effect.
