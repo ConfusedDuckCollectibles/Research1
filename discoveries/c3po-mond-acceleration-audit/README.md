@@ -15,6 +15,20 @@ For a radial map $F$, the Jacobian has tangential eigenvalue $\mu(x)$ and radial
 
 At zero external acceleration the printed formula reduces to $a_\mathrm{eff}=a_N\mu(a_N/a_0)$, so both choices give $a_\mathrm{eff}\sim a_N^2/a_0$ in the deep limit. In isolated spherical MOND the Newtonian acceleration instead obeys $a_N=\mu(g/a_0)g$, giving $g\sim\sqrt{a_Na_0}$ in that limit. For example, at $a_N=a_0$ and zero external field, the simple published prescription yields $a_\mathrm{eff}=0.5a_N$, while the isolated spherical MOND relation gives $g/a_N=(1+\sqrt{5})/2$. See [Milgrom’s original QUMOND paper](https://arxiv.org/abs/0911.5464) for the Newtonian-field interpolation convention, and [Banik and Zhao](https://doi.org/10.1093/mnras/sty2007) for wide-binary predictions. The isolated relation is a limiting check, not a replacement model for an external-field orbit.
 
+## Fixed-field benchmarks
+
+For the simple law, there is a sharper, exact bound at fixed input magnitudes. Put $u=|\mathbf u|$, $v=|\mathbf v|>0$. Its largest Jacobian eigenvalue is $1-(1+x)^{-2}$, an increasing function of $x$. Since $|\mathbf u+t\mathbf v|\le u+tv$, integrating the norm bound from $t=0$ to $1$ gives
+
+$
+\frac{a_\mathrm{eff}}{a_N}\le 1-\frac{1}{(1+u)(1+u+v)}.
+$
+
+The bound is attained for parallel, same-direction inputs. For a two-solar-mass binary at 10,000 AU, taking the original model's $a_\mathrm{ext}=2.1\times 10^{-10}\,\mathrm{m\,s^{-2}}$ and $a_0=1.2\times 10^{-10}\,\mathrm{m\,s^{-2}}$, its orbital speed is at most **0.95012** times Newtonian at fixed parameters.
+
+The [numerical study cited in §5.2](https://doi.org/10.1051/0004-6361/202555656) compares a numerical effective one-body calculation and a numerical complete two-body calculation. In its highlighted simple-law transition regime it finds an enhancement in both, with a relative acceleration around 1.2–1.3 times Newtonian in the complete calculation. That is a comparison between those two numerical calculations. It does not show that the literal C3PO equation, which never gives a simple-law enhancement, overestimates that enhancement. Nor can that comparison establish the direction of change in a fitted posterior.
+
+An additional limiting check for any replacement implementation: in [Banik and Zhao's external-field-dominated QUMOND point-mass solution](https://arxiv.org/abs/1509.08457), the radial acceleration ratio tends to $\nu_e(1+K_e\sin^2\theta/2)$, where $K_e=d\ln\nu_e/d\ln u_N$ and $u_N$ is the **Newtonian** external acceleration in units of $a_0$. For the simple law and $u_N=1.144$ this gives 1.354–1.560 across angles. The literal C3PO equation evaluated at the same input magnitude gives an acceleration ratio no higher than 0.78246 as $v\to 0$. Pflamm-Altenburg's corresponding **physical** field is $1.785a_0$, not $1.144a_0$. This is a limiting benchmark, not permission to use the point-mass asymptote as a two-body force throughout the transition region.
+
 ## Reproduce
 
 Run `python3 check.py` for a scalar/vector comparison, an exact rational example, and a sharpness witness. To also run the two acceleration functions taken directly from the pinned upstream Python file without importing its inference environment:
@@ -24,7 +38,9 @@ curl -fsSLo mond_analysis.py https://raw.githubusercontent.com/seratsaad/wb3d-mo
 python3 check.py --upstream mond_analysis.py
 ```
 
-The script checks the file checksum, extracts only the two equation functions, and evaluates them alongside an independently written vector calculation. No telescope data, third-party code or figures are redistributed here.
+Run `node benchmark.mjs` to replay the fixed-field checks.
+
+The Python script checks the file checksum, extracts only the two equation functions, and evaluates them alongside an independently written vector calculation. No telescope data, third-party code or figures are redistributed here.
 
 **Scope.** This does not identify the exact inputs or implementation from which the journal’s posterior was made, nor quantify what a refit with a physically valid force law would show. It does not decide whether MOND is true, invalidate other gravity tests, or revise the paper’s separate effective-gravity-factor test. The orbital-speed bound holds for the model’s **orbital** component at fixed parameters, not for every line-of-sight velocity after projection and systemic motion. It is separate from the [UVES measurement discrepancies](../uves-wide-binary-velocity-audit/). The next empirical check is a baseline-reproduced fit with a verified external-field prescription. The main equation result does not depend on that fit.
 
