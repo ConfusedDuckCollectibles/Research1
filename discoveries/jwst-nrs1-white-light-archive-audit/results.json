@@ -524,11 +524,28 @@
       -0.0031192528549581766,
       0.02610363345593214
     ],
+    "integration_number_first_last": [
+      1,
+      391
+    ],
+    "integration_count": 391,
+    "integration_max_abs_clock_gap_days": {
+      "rateints": 0.0,
+      "calints": 0.0,
+      "crfints": 0.0,
+      "x1dints": 0.0
+    },
     "cal_dq_values": [
       33554432,
       33554436
     ],
-    "cal_flag_retained_after_outlier": true,
+    "crf_dq_values": [
+      33554432,
+      33554436
+    ],
+    "cal_crf_dq_identical": true,
+    "cal_crf_science_identical": true,
+    "unreliable_flat_retained_in_crfints": true,
     "x1d_dq_values": [
       0
     ],

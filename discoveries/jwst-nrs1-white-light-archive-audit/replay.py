@@ -75,18 +75,36 @@ def trace(m,data,download):
         ximg=a['SCI'].data;yimg=b['SCI'].data
         _,y,x=map(int,np.unravel_index(np.nanargmax(abs(ximg)),ximg.shape))
         h=a['SCI'].header;rx=x+h['SLTSTRT1']-1;ry=y+h['SLTSTRT2']-1
-        if not np.array_equal(a['INT_TIMES'].data['integration_number'],r['INT_TIMES'].data['integration_number']):raise ValueError('Integration numbers differ')
+        X=f['EXTRACT1D'].data
+        ids=X['INT_NUM']; clock=X['TDB-MID']
+        clock_gaps={}
+        for key, product in [('rateints',r),('calints',a),('crfints',b),('x1dints',f)]:
+            timing=product['INT_TIMES'].data
+            if not np.array_equal(ids,timing['integration_number']):
+                raise ValueError('Integration numbers differ: '+key)
+            gap=float(np.max(abs(clock-timing['int_mid_BJD_TDB'])))
+            if not np.isfinite(gap) or gap>1e-8:
+                raise ValueError('Integration clocks differ: '+key)
+            clock_gaps[key]=gap
+        if len(np.unique(ids))!=len(ids) or any(len(ids)!=product['SCI'].shape[0] for product in (r,a,b)):
+            raise ValueError('Integration identifiers do not map one-to-one onto the images')
         a0=ximg[:,y,x]; raw=r['SCI'].data[:,ry,rx]
-        X=f['EXTRACT1D'].data; x1=X['FLUX'][:,x]; dq=a['DQ'].data[:,y,x]
+        x1=X['FLUX'][:,x]
+        cal_dq=a['DQ'].section[:,y,x]; crf_dq=b['DQ'].section[:,y,x]
+        flat_bit=1<<25
+        flat_retained=bool(np.all((cal_dq&flat_bit)!=0) and np.all((crf_dq&flat_bit)!=0))
         ratios=[]
         for dx in [-1,0,1]:
             ratios.append(float(np.nanmedian(a['VAR_RNOISE'].data[:,y,x+dx]/r['VAR_RNOISE'].data[:,ry,rx+dx])))
         same=bool(np.array_equal(a0,yimg[:,y,x],equal_nan=True))
         residual=quantile(x1-a0.astype(float)*1e6)
-        assert x==231 and y==17 and same and (dq&2**25!=0).all() and (X['DQ'][:,x]==0).all() and 0<residual[0]<residual[2]<.1
+        assert x==231 and y==17 and same and flat_retained and (X['DQ'][:,x]==0).all() and 0<residual[0]<residual[2]<.1
         return {'cal_xy_zero_based':[x,y],'detector_xy_zero_based':[rx+r[0].header['SUBSTRT1']-1,ry+r[0].header['SUBSTRT2']-1],
           'rate_units':r['SCI'].header['BUNIT'],'cal_units':a['SCI'].header['BUNIT'],'rate_q':quantile(raw),'cal_q':quantile(a0),
-          'cal_dq_values':np.unique(dq).astype(int).tolist(),'cal_flag_retained_after_outlier':same,
+          'integration_number_first_last':[int(ids[0]),int(ids[-1])],'integration_count':len(ids),
+          'integration_max_abs_clock_gap_days':clock_gaps,'cal_dq_values':np.unique(cal_dq).astype(int).tolist(),
+          'crf_dq_values':np.unique(crf_dq).astype(int).tolist(),'cal_crf_dq_identical':bool(np.array_equal(cal_dq,crf_dq)),
+          'cal_crf_science_identical':same,'unreliable_flat_retained_in_crfints':flat_retained,
           'x1d_dq_values':np.unique(X['DQ'][:,x]).astype(int).tolist(),'x1d_minus_converted_cal_pixel_q_jy':residual,
           'x1d_to_pixel_correlation':float(np.corrcoef(x1,a0)[0,1]),'read_noise_variance_scale_dx_minus1_0_plus1':ratios}
 
