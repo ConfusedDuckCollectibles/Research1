@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [A wide-binary gravity test whose main formula slows the stars down](c3po-mond-acceleration-audit/): the printed and released simple law cannot produce an orbital speed boost, and neither formula recovers the isolated deep-MOND limit. Exact bounds, not a refit.
+
 - [A factor-of-two check on the dust striking Saturn’s rings](saturn-ring-flux-normalization/): the published planar cross section and one-sided incident flux use different normalizations. Two independent calculations check the conversion; the result is not a new age for the rings.
 
 - [Two wide-binary speed discrepancies in original UVES observations](uves-wide-binary-velocity-audit/): eight observations across two nights per pair give differences of 0.24–0.31 km/s rather than the released 3.01 and 4.79 km/s. The lineage of the released numbers and implications for gravity are unresolved.
