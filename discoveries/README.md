@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [A factor-of-two check on the dust striking Saturn’s rings](saturn-ring-flux-normalization/): the published planar cross section and one-sided incident flux use different normalizations. Two independent calculations check the conversion; the result is not a new age for the rings.
+
 - [Two wide-binary speed discrepancies in original UVES observations](uves-wide-binary-velocity-audit/): eight observations across two nights per pair give differences of 0.24–0.31 km/s rather than the released 3.01 and 4.79 km/s. The lineage of the released numbers and implications for gravity are unresolved.
 
 - [An unflagged channel dominates nine archived JWST light curves](jwst-nrs1-white-light-archive-audit/): the 3.018 µm artifact is visible across six stars, and in one observation can be traced from a flagged calibrated detector pixel to the extracted spectrum and broadband sum. This does not change a published atmospheric result.

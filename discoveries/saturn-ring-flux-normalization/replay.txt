@@ -1,0 +1,47 @@
+r,v 1.24 1.0 first-hit 783.28581 all allowed crossings 783.28581 all no shadow 1016.12191 planet+disk derivative (plate norm) 783.28581 unshielded unique disk (spherical norm) 415.91038 RC planar expression (spherical norm per Eq. 6) 371.51794
+r,v 1.52 1.0 first-hit 704.75358 all allowed crossings 704.75358 all no shadow 829.12577 planet+disk derivative (plate norm) 704.75358 unshielded unique disk (spherical norm) 339.39997 RC planar expression (spherical norm per Eq. 6) 330.313
+r,v 1.8 1.0 first-hit 623.24064 all allowed crossings 623.67479 all no shadow 700.30621 planet+disk derivative (plate norm) 623.67479 unshielded unique disk (spherical norm) 286.69279 RC planar expression (spherical norm per Eq. 6) 285.05167
+r,v 1.95 1.0 first-hit 579.85918 all allowed crossings 585.18996 all no shadow 646.51342 planet+disk derivative (plate norm) 585.18996 unshielded unique disk (spherical norm) 264.68319 RC planar expression (spherical norm per Eq. 6) 264.18254
+r,v 2.27 1.0 first-hit 505.20907 all allowed crossings 515.03306 all no shadow 555.51593 planet+disk derivative (plate norm) 495.38654 unshielded unique disk (spherical norm) 227.4511 RC planar expression (spherical norm per Eq. 6) 227.66844
+r,v 1.24 4.3 first-hit 43.18723 all allowed crossings 43.18723 all no shadow 55.90113 planet+disk derivative (plate norm) 43.18723 unshielded unique disk (spherical norm) 23.02996 RC planar expression (spherical norm per Eq. 6) 20.51459
+r,v 1.52 4.3 first-hit 39.01274 all allowed crossings 39.01274 all no shadow 45.78776 planet+disk derivative (plate norm) 39.01274 unshielded unique disk (spherical norm) 18.89172 RC planar expression (spherical norm per Eq. 6) 18.32385
+r,v 1.8 4.3 first-hit 34.65523 all allowed crossings 34.65523 all no shadow 38.82078 planet+disk derivative (plate norm) 34.65523 unshielded unique disk (spherical norm) 16.04084 RC planar expression (spherical norm per Eq. 6) 15.88593
+r,v 1.95 4.3 first-hit 32.38082 all allowed crossings 32.58169 all no shadow 35.91149 planet+disk derivative (plate norm) 32.58169 unshielded unique disk (spherical norm) 14.85032 RC planar expression (spherical norm per Eq. 6) 14.75907
+r,v 2.27 4.3 first-hit 28.33137 all allowed crossings 28.79684 all no shadow 30.99005 planet+disk derivative (plate norm) 27.8657 unshielded unique disk (spherical norm) 12.83634 RC planar expression (spherical norm per Eq. 6) 12.78564
+r,v 1.24 6.8 first-hit 17.7918 all allowed crossings 17.7918 all no shadow 22.95333 planet+disk derivative (plate norm) 17.7918 unshielded unique disk (spherical norm) 9.5472 RC planar expression (spherical norm per Eq. 6) 8.4707
+r,v 1.52 6.8 first-hit 16.16861 all allowed crossings 16.16861 all no shadow 18.90929 planet+disk derivative (plate norm) 16.16861 unshielded unique disk (spherical norm) 7.89185 RC planar expression (spherical norm per Eq. 6) 7.61865
+r,v 1.8 6.8 first-hit 14.4436 all allowed crossings 14.4436 all no shadow 16.1234 planet+disk derivative (plate norm) 14.4436 unshielded unique disk (spherical norm) 6.75129 RC planar expression (spherical norm per Eq. 6) 6.65011
+r,v 1.95 6.8 first-hit 13.59168 all allowed crossings 13.61942 all no shadow 14.96007 planet+disk derivative (plate norm) 13.61942 unshielded unique disk (spherical norm) 6.27493 RC planar expression (spherical norm per Eq. 6) 6.20067
+r,v 2.27 6.8 first-hit 11.96503 all allowed crossings 12.11199 all no shadow 12.99213 planet+disk derivative (plate norm) 11.8174 unshielded unique disk (spherical norm) 5.46897 RC planar expression (spherical norm per Eq. 6) 5.41242
+r,v 1.24 14.4 first-hit 4.64134 all allowed crossings 4.64134 all no shadow 5.89546 planet+disk derivative (plate norm) 4.64134 unshielded unique disk (spherical norm) 2.55849 RC planar expression (spherical norm per Eq. 6) 2.23529
+r,v 1.52 14.4 first-hit 4.33862 all allowed crossings 4.33862 all no shadow 4.99366 planet+disk derivative (plate norm) 4.33862 unshielded unique disk (spherical norm) 2.18732 RC planar expression (spherical norm per Eq. 6) 2.07631
+r,v 1.8 14.4 first-hit 3.97648 all allowed crossings 3.97648 all no shadow 4.37243 planet+disk derivative (plate norm) 3.97648 unshielded unique disk (spherical norm) 1.93113 RC planar expression (spherical norm per Eq. 6) 1.86851
+r,v 1.95 14.4 first-hit 3.79919 all allowed crossings 3.79919 all no shadow 4.11301 planet+disk derivative (plate norm) 3.79919 unshielded unique disk (spherical norm) 1.82398 RC planar expression (spherical norm per Eq. 6) 1.76978
+r,v 2.27 14.4 first-hit 3.47098 all allowed crossings 3.47098 all no shadow 3.67417 planet+disk derivative (plate norm) 3.47098 unshielded unique disk (spherical norm) 1.64242 RC planar expression (spherical norm per Eq. 6) 1.59513
+r,v 1.24 300.0 first-hit 0.86203 all allowed crossings 0.86203 all no shadow 1.01128 planet+disk derivative (plate norm) 0.86203 unshielded unique disk (spherical norm) 0.50555 RC planar expression (spherical norm per Eq. 6) 0.44991
+r,v 1.52 300.0 first-hit 0.93713 all allowed crossings 0.93713 all no shadow 1.0092 planet+disk derivative (plate norm) 0.93713 unshielded unique disk (spherical norm) 0.50453 RC planar expression (spherical norm per Eq. 6) 0.48937
+r,v 1.8 300.0 first-hit 0.96659 all allowed crossings 0.96659 all no shadow 1.00777 planet+disk derivative (plate norm) 0.96659 unshielded unique disk (spherical norm) 0.50383 RC planar expression (spherical norm per Eq. 6) 0.49939
+r,v 1.95 300.0 first-hit 0.97534 all allowed crossings 0.97534 all no shadow 1.00717 planet+disk derivative (plate norm) 0.97534 unshielded unique disk (spherical norm) 0.50354 RC planar expression (spherical norm per Eq. 6) 0.50109
+r,v 2.27 300.0 first-hit 0.98648 all allowed crossings 0.98648 all no shadow 1.00616 planet+disk derivative (plate norm) 0.98648 unshielded unique disk (spherical norm) 0.50304 RC planar expression (spherical norm per Eq. 6) 0.50212
+r,v 1.24 100000.0 first-hit 0.85317 all allowed crossings 0.85317 all no shadow 1.0 planet+disk derivative (plate norm) 0.85317 unshielded unique disk (spherical norm) 0.5 RC planar expression (spherical norm per Eq. 6) 0.44579
+r,v 1.52 100000.0 first-hit 0.92916 all allowed crossings 0.92916 all no shadow 1.0 planet+disk derivative (plate norm) 0.92916 unshielded unique disk (spherical norm) 0.5 RC planar expression (spherical norm per Eq. 6) 0.48571
+r,v 1.8 100000.0 first-hit 0.95954 all allowed crossings 0.95954 all no shadow 1.0 planet+disk derivative (plate norm) 0.95954 unshielded unique disk (spherical norm) 0.5 RC planar expression (spherical norm per Eq. 6) 0.49623
+r,v 1.95 100000.0 first-hit 0.96874 all allowed crossings 0.96874 all no shadow 1.0 planet+disk derivative (plate norm) 0.96874 unshielded unique disk (spherical norm) 0.5 RC planar expression (spherical norm per Eq. 6) 0.49816
+r,v 2.27 100000.0 first-hit 0.98068 all allowed crossings 0.98068 all no shadow 1.0 planet+disk derivative (plate norm) 0.98068 unshielded unique disk (spherical norm) 0.5 RC planar expression (spherical norm per Eq. 6) 0.4996
+fixed opaque disk ring annulus 4.3 1.24 1.52 plane-normalized 41.148673 kg/s at high Cassini flux 195.94769
+fixed opaque disk ring annulus 4.3 1.52 1.95 plane-normalized 35.512612 kg/s at high Cassini flux 326.51094
+fixed opaque disk ring annulus 4.3 1.95 2.27 plane-normalized 30.210047 kg/s at high Cassini flux 251.38018
+fixed opaque disk ring annulus 4.3 1.24 2.27 plane-normalized 34.736733 kg/s at high Cassini flux 773.83881
+fixed opaque disk ring annulus 6.8 1.24 1.52 plane-normalized 17.00461 kg/s at high Cassini flux 80.97501
+fixed opaque disk ring annulus 6.8 1.52 1.95 plane-normalized 14.794031 kg/s at high Cassini flux 136.01965
+fixed opaque disk ring annulus 6.8 1.95 2.27 plane-normalized 12.719674 kg/s at high Cassini flux 105.84141
+fixed opaque disk ring annulus 6.8 1.24 2.27 plane-normalized 14.491739 kg/s at high Cassini flux 322.83606
+fixed opaque disk ring annulus 14.4 1.24 1.52 plane-normalized 4.501749 kg/s at high Cassini flux 21.43708
+fixed opaque disk ring annulus 14.4 1.52 1.95 plane-normalized 4.050432 kg/s at high Cassini flux 37.24058
+fixed opaque disk ring annulus 14.4 1.95 2.27 plane-normalized 3.625374 kg/s at high Cassini flux 30.16702
+fixed opaque disk ring annulus 14.4 1.24 2.27 plane-normalized 3.988135 kg/s at high Cassini flux 88.84468
+u 1.0 analytic [744.77569 639.02687 539.84221 622.9824 ] rays [743.42711 639.27206 540.0467  625.35791] relative err [0.00181 0.00038 0.00038 0.00381]
+u 4.3 analytic [41.14867 35.51261 30.21005 34.65292] rays [41.19383 35.46814 30.25542 34.79953] relative err [0.0011  0.00125 0.0015  0.00423]
+u 6.8 analytic [17.00461 14.79403 12.71967 14.4428 ] rays [17.03413 14.78966 12.71582 14.49387] relative err [0.00174 0.0003  0.0003  0.00354]
+u 14.4 analytic [4.50175 4.05043 3.62537 3.97628] rays [4.49721 4.04819 3.62277 3.98175] relative err [0.00101 0.00055 0.00072 0.00138]
+u 300.0 analytic [0.90745 0.96065 0.98168 0.96656] rays [0.90747 0.96067 0.98215 0.96465] relative err [2.00e-05 2.00e-05 4.70e-04 1.98e-03]
