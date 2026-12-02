@@ -27,6 +27,8 @@ If trial effects are integrated out of the conditional partial likelihood, fixin
 
 For the likelihood-ratio bound, hold nuisance parameters at their fitted values and integrate the curvature from the joint maximum, where the slope in β is zero. The log-likelihood drop to β = 0 is at most D β-hat²/8. Profiling nuisance parameters at the null only reduces the drop. This gives an upper bound on twice the drop of D β-hat²/4.
 
+[SAS implementation and ties follow-up](sas-and-ties.md): checks the documented default frailty covariance and both exact continuous and discrete tied-event methods.
+
 ## Limits and what would resolve it
 
 The audit applies to inference derived from an ordinary, unweighted Cox partial likelihood, including the exact nuisance-only mixing argument above. It does **not** constrain every number a sandwich estimator, small-cluster procedure, approximate fitting algorithm, informative treatment prior or nonstandard weighting scheme might return. It also does not identify what modeling, reporting, or programming choice produced the printed interval. The published Methods name a random-effects Cox model; the aggregate data do not expose enough of the variance implementation or patient-level risk sets to reproduce that specific fit. Clarification of the actual model, tie handling, event counts and variance calculation would settle the discrepancy. The paper also cautions against interpreting its secondary confidence intervals as multiplicity-adjusted tests.
