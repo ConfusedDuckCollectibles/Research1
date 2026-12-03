@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Thwaites Glacier: when the paper and its figures disagree](thwaites-ridge-source-data-audit/): the narrow-zone runs cross the ridge in the figure and source data despite the text ruling that out; a separate sea-level percentage uses the wrong comparison. No new forecast.
+
 - [A Hubble-constant figure and its archived data disagree](gw170817-desi-figure-data-audit/): the distance-offset test gives 71.115 in the figure and 63.442 in the linked data. The baseline matches the plot; Table 1 swaps its error bars. Not a new expansion-rate estimate.
 
 - [Star identifiers and gravitational redshift in a wide-binary gravity test](c3po-stellar-redshift-and-source-identity-audit/): three public fit rows reuse one sky configuration with inconsistent identifiers or velocities, and Gaia mass/radius values put the median stellar-redshift difference at 26 m/s. No gravity refit.
