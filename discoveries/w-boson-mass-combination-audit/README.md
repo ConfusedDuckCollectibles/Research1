@@ -24,3 +24,5 @@ The recommended **80,362.5 MeV** rounds from a mass between 80,362.45 and 80,362
 Run `python3 verify.py`; no external dependencies. The script checks the chi-square tail using both a closed form and numerical integration. It computes weighted masses and allows for rounding of every listed mass and every weight, imposing the normalized-weight constraint in the bound. In particular, the LEP mass printed with no decimal on page 2 is allowed ±0.5 MeV.
 
 Source: [LHC–Tevatron W-Mass Working Group, May 7, 2026](https://twiki.cern.ch/twiki/pub/LHCPhysics/LHC-TEV-MWWG/update_May2026.pdf), pp. 2–3. Audited PDF SHA-256: `d6bd356b8ab7a8139024a96d7a0c432cdf307bd02701b9d052d40846a411fad3`. This is an independent document audit; the collaboration fit and its physical interpretation were not reanalyzed.
+
+Prepared with AI assistance and independently checked with two numerical implementations. No external peer review has been obtained.
