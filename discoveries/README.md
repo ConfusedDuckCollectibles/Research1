@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Which trial favored semaglutide on everyday function at week 130?](evoke-semaglutide-week130-audit/): the late reanalysis names evoke, but the plotted comparison that favors semaglutide is in evoke+. Both trials’ primary results remain negative.
+
 - [What uncertainty does the X17 mass figure actually use?](x17-padme-mass-figure-audit/): the first preprint matches the stated PADME error; the revised figure and journal version use an effective input about 10% wider. The particle is not confirmed.
 
 - [What drove the five-year benefit in the CHALLENGE exercise trial?](challenge-exercise-cancer-endpoint-audit/): the same combined benefit and published event totals can fit a five-year gap driven mainly by recurrences or mainly by new cancers.
