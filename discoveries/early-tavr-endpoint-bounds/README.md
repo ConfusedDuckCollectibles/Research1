@@ -4,6 +4,8 @@
 
 The bounds concern recorded events over available follow-up, not the effect on a future patient's risk. They do not say that the remaining difference was unimportant or merely a bookkeeping artifact.
 
+**[Dec. 3 follow-up: removing events counted only because of procedure timing](removal-audit.md).** Exact bounds using the FDA’s separate acute-admission row leave a 0.77–12.42-point gap in recorded events, rather than 18.48 points. This is not a fixed-time risk estimate.
+
 ## Three ways to count outcomes
 
 All differences below are surveillance minus early valve replacement, as a fraction of those randomized (446 and 455, respectively).
