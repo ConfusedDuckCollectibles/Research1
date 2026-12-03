@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Can evolving dark energy beat a survey offset on unseen supernova fields?](des-dark-energy-field-holdout/): a constant model with one nearby-survey brightness offset predicted withheld fields about as well as an evolving model. This does not settle dark energy.
+
 - [How much of the 20 GeV gamma-ray excess could dwarf-compatible dark matter produce?](fermi-20gev-dwarf-flux-ceiling/): maximizing over particle mass bounds three standard channels at 39.5%, 48.2%, and 65.5% of central flux in the most permissive included foreground fit, conditional on the adopted densities and dwarf limits.
 
 - [Does the thrombectomy benefit grow after 90 days?](stroke-thrombectomy-one-year-bounds/): across three large-core stroke trials, the one-year independence advantage survives every missing-outcome assignment, but the change from 90 days can go either way. A survival-only explanation needs substantial offsetting effects.
