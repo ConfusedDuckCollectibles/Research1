@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [NAPOLI 3: time without recorded worsening and time alive are different](napoli3-function-survival-audit/): published death counts give hard limits on how many patients could have remained alive, which the separate functioning curves exceed. The survival benefit is unchanged.
+
 - [CROWN lung cancer trial: two first-event estimates total more than 100%](crown-first-event-probability-audit/): the published one-year estimates for brain-first and elsewhere-first progression in one subgroup cannot be interpreted together as probabilities; the main treatment result is not reassessed.
 
 - [Reading the Thwaites projection from its published probability figure](thwaites-posterior-projection-audit/): the displayed calibration and model grid put the average near 19 mm; the 30 mm figure is a higher-melt scenario, not the centre of that model's distribution.
