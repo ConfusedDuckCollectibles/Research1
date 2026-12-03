@@ -1,0 +1,8 @@
+table_3      cv_death_or_hf_admission   33/344 events; rounded width <= 0.40261; min width 1.36474; requires >= 380 events; asymptotic LR p >= 0.4641
+table_3      hf_admission               22/344 events; rounded width <= 0.32498; min width 1.67146; requires >= 582 events; asymptotic LR p >= 0.5702
+table_3      cv_death                   11/344 events; rounded width <= 0.52348; min width 2.36381; requires >= 225 events; asymptotic LR p >= 0.9673
+table_3      all_cause_death            15/344 events; rounded width <= 0.66117; min width 2.02424; requires >= 141 events; asymptotic LR p >= 0.9923
+supplement_4 cv_death_or_hf_admission   50/536 events; rounded width <= 0.42665; min width 1.10872; requires >= 338 events; asymptotic LR p >= 0.3204
+supplement_4 hf_admission               33/536 events; rounded width <= 0.34587; min width 1.36474; requires >= 514 events; asymptotic LR p >= 0.4416
+supplement_4 cv_death                   17/536 events; rounded width <= 0.66006; min width 1.90144; requires >= 142 events; asymptotic LR p >= 0.9755
+supplement_4 all_cause_death            21/536 events; rounded width <= 0.60324; min width 1.71080; requires >= 169 events; asymptotic LR p >= 0.9728
