@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [What uncertainty does the X17 mass figure actually use?](x17-padme-mass-figure-audit/): the first preprint matches the stated PADME error; the revised figure and journal version use an effective input about 10% wider. The particle is not confirmed.
+
 - [What drove the five-year benefit in the CHALLENGE exercise trial?](challenge-exercise-cancer-endpoint-audit/): the same combined benefit and published event totals can fit a five-year gap driven mainly by recurrences or mainly by new cancers.
 
 - [How sensitive is the ACT axion comparison to a shared angle error?](act-birefringence-calibration-stress-test/): a hypothetical 0.08° shared uncertainty largely erases the spectral fit gap for two benchmark masses; this does not establish an ACT calibration error.
