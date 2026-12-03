@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Can GW250114 distinguish two similar ringdown tones?](gw250114-overtone-order-audit/): real-strain replay shows the preference for the first overtone is much smaller when the second is allowed as an alternative.
+
 - [Which trial favored semaglutide on everyday function at week 130?](evoke-semaglutide-week130-audit/): the late reanalysis names evoke, but the plotted comparison that favors semaglutide is in evoke+. Both trials’ primary results remain negative.
 
 - [What uncertainty does the X17 mass figure actually use?](x17-padme-mass-figure-audit/): the first preprint matches the stated PADME error; the revised figure and journal version use an effective input about 10% wider. The particle is not confirmed.
