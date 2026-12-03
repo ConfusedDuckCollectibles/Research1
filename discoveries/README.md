@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Two checks on the May 2026 W-boson mass combination](w-boson-mass-combination-audit/): the printed fit statistic implies 0.105%, not 0.06%; the figure inputs reproduce the world average, unlike the text inputs. The CDF disagreement remains.
+
 - [NAPOLI 3: time without recorded worsening and time alive are different](napoli3-function-survival-audit/): published death counts give hard limits on how many patients could have remained alive, which the separate functioning curves exceed. The survival benefit is unchanged.
 
 - [CROWN lung cancer trial: two first-event estimates total more than 100%](crown-first-event-probability-audit/): the published one-year estimates for brain-first and elsewhere-first progression in one subgroup cannot be interpreted together as probabilities; the main treatment result is not reassessed.
