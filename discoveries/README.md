@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [What drove the five-year benefit in the CHALLENGE exercise trial?](challenge-exercise-cancer-endpoint-audit/): the same combined benefit and published event totals can fit a five-year gap driven mainly by recurrences or mainly by new cancers.
+
 - [How sensitive is the ACT axion comparison to a shared angle error?](act-birefringence-calibration-stress-test/): a hypothetical 0.08° shared uncertainty largely erases the spectral fit gap for two benchmark masses; this does not establish an ACT calibration error.
 
 - [What do the five-year lecanemab percentages count?](clarity-ad-five-year-denominator-audit/): the reported rise in improvement can occur without anyone changing categories; the 18-month subgroup improvement direction survives every missing-outcome assignment.
