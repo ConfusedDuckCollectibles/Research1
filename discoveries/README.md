@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [A Hubble-constant figure and its archived data disagree](gw170817-desi-figure-data-audit/): the distance-offset test gives 71.115 in the figure and 63.442 in the linked data. The baseline matches the plot; Table 1 swaps its error bars. Not a new expansion-rate estimate.
+
 - [Star identifiers and gravitational redshift in a wide-binary gravity test](c3po-stellar-redshift-and-source-identity-audit/): three public fit rows reuse one sky configuration with inconsistent identifiers or velocities, and Gaia mass/radius values put the median stellar-redshift difference at 26 m/s. No gravity refit.
 
 - [A wide-binary gravity test whose main formula slows the stars down](c3po-mond-acceleration-audit/): the printed and released simple law cannot produce an orbital speed boost, and neither formula recovers the isolated deep-MOND limit. Exact bounds, not a refit.
