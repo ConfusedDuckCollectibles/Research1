@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Can TroFuse-005’s carcinosarcoma finding be carried over to central pathology?](trofuse-carcinosarcoma-pathology-audit/): the local group’s 12-month mortality difference survives every censoring completion, but the published pathology counts allow either direction under central review.
+
 - [Can TREEBEARD’s event counts support its reported precision?](treebeard-cox-precision-audit/): the pacemaker study’s published intervals are too narrow for its reported first-event counts under standard Cox inference, including in its expanded analysis.
 
 - [What does the LAIS stroke trial tell us about how patients recovered?](lais-recovery-threshold-audit/): the published recovery benefit stands, but the group totals do not identify individual transitions. An exact replay quantifies the tradeoff.
