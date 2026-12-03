@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Pregnancy blood-pressure trial: 18% relative, not 18 percentage points](chap-absolute-relative-risk-audit/): the original CHAP data show a 6.8-point absolute reduction, not the 18 points stated in a national guideline and a later review.
+
 - [Thwaites Glacier: when the paper and its figures disagree](thwaites-ridge-source-data-audit/): the narrow-zone runs cross the ridge in the figure and source data despite the text ruling that out; a separate sea-level percentage uses the wrong comparison. No new forecast.
 
 - [A Hubble-constant figure and its archived data disagree](gw170817-desi-figure-data-audit/): the distance-offset test gives 71.115 in the figure and 63.442 in the linked data. The baseline matches the plot; Table 1 swaps its error bars. Not a new expansion-rate estimate.
