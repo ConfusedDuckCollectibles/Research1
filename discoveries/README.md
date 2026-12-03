@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Archival X-rays test a compact hot-gas bubble around J1549B](j1549b-xmm-compact-gas-test/): a weakly absorbed sphere of cooler gas would produce too many X-rays to account for the reported millimeter signal under the tested assumptions. Hotter, more extended, or more heavily absorbed gas remains possible.
+
 - [Pancreatic cancer trial: the survival gap after more follow-up](rasolute302-survival-followup-audit/): the one-year gap narrowed from 35.9 to about 24.4 percentage points; six- and nine-month survival still favored daraxonrasib under every completion of missing follow-up.
 
 - [Same galaxies, different estimates of central dark matter](promise-dynpop-aperture-audit/): changing the halo model shifted inferred dark-matter fractions substantially in 18 galaxies, even when estimated total mass changed little. This is not a refit or a verdict on cosmological simulations.
