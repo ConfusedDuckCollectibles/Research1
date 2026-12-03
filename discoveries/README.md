@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Reading the Thwaites projection from its published probability figure](thwaites-posterior-projection-audit/): the displayed calibration and model grid put the average near 19 mm; the 30 mm figure is a higher-melt scenario, not the centre of that model's distribution.
+
 - [Rechecking a prediction for a slow radio transient](j1832-radio-rebrightening-audit/): public observations put the critical gap at 37.6 days, not 73. Correcting it changes the predicted recurrence window; the sparse telescope visits cannot settle the orbital explanation.
 
 - [Archival X-rays test a compact hot-gas bubble around J1549B](j1549b-xmm-compact-gas-test/): a weakly absorbed sphere of cooler gas would produce too many X-rays to account for the reported millimeter signal under the tested assumptions. Hotter, more extended, or more heavily absorbed gas remains possible.
