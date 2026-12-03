@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Star identifiers and gravitational redshift in a wide-binary gravity test](c3po-stellar-redshift-and-source-identity-audit/): three public fit rows reuse one sky configuration with inconsistent identifiers or velocities, and Gaia mass/radius values put the median stellar-redshift difference at 26 m/s. No gravity refit.
+
 - [A wide-binary gravity test whose main formula slows the stars down](c3po-mond-acceleration-audit/): the printed and released simple law cannot produce an orbital speed boost, and neither formula recovers the isolated deep-MOND limit. Exact bounds, not a refit.
 
 - [A factor-of-two check on the dust striking Saturn’s rings](saturn-ring-flux-normalization/): the published planar cross section and one-sided incident flux use different normalizations. Two independent calculations check the conversion; the result is not a new age for the rings.
