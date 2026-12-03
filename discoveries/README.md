@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [What does the LAIS stroke trial tell us about how patients recovered?](lais-recovery-threshold-audit/): the published recovery benefit stands, but the group totals do not identify individual transitions. An exact replay quantifies the tradeoff.
+
 - [Can GW250114 distinguish two similar ringdown tones?](gw250114-overtone-order-audit/): real-strain replay shows the preference for the first overtone is much smaller when the second is allowed as an alternative.
 
 - [Which trial favored semaglutide on everyday function at week 130?](evoke-semaglutide-week130-audit/): the late reanalysis names evoke, but the plotted comparison that favors semaglutide is in evoke+. Both trials’ primary results remain negative.
