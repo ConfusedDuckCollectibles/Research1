@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Same galaxies, different estimates of central dark matter](promise-dynpop-aperture-audit/): changing the halo model shifted inferred dark-matter fractions substantially in 18 galaxies, even when estimated total mass changed little. This is not a refit or a verdict on cosmological simulations.
+
 - [Pregnancy blood-pressure trial: 18% relative, not 18 percentage points](chap-absolute-relative-risk-audit/): the original CHAP data show a 6.8-point absolute reduction, not the 18 points stated in a national guideline and a later review.
 
 - [Thwaites Glacier: when the paper and its figures disagree](thwaites-ridge-source-data-audit/): the narrow-zone runs cross the ridge in the figure and source data despite the text ruling that out; a separate sea-level percentage uses the wrong comparison. No new forecast.
