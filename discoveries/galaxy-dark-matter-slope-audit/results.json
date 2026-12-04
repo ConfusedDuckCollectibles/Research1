@@ -1,0 +1,139 @@
+{
+  "all_136": {
+    "TNG100 p16": {
+      "central_mass_in_range": 136,
+      "full_mass_interval_in_range": 136,
+      "central_below": 89,
+      "still_below_after_interval_stress": 62
+    },
+    "SIMBA100 p16": {
+      "central_mass_in_range": 136,
+      "full_mass_interval_in_range": 136,
+      "central_below": 130,
+      "still_below_after_interval_stress": 122
+    },
+    "EAGLE p16": {
+      "central_mass_in_range": 131,
+      "full_mass_interval_in_range": 129,
+      "central_below": 77,
+      "still_below_after_interval_stress": 49
+    },
+    "AIDA CDM p16": {
+      "central_mass_in_range": 91,
+      "full_mass_interval_in_range": 85,
+      "central_below": 61,
+      "still_below_after_interval_stress": 37
+    },
+    "AIDA SIDM1 p16": {
+      "central_mass_in_range": 94,
+      "full_mass_interval_in_range": 88,
+      "central_below": 52,
+      "still_below_after_interval_stress": 22
+    },
+    "AIDA vSIDM p16": {
+      "central_mass_in_range": 94,
+      "full_mass_interval_in_range": 88,
+      "central_below": 52,
+      "still_below_after_interval_stress": 20
+    },
+    "TNG100 median": {
+      "central_mass_in_range": 136,
+      "full_mass_interval_in_range": 136,
+      "central_below": 101,
+      "still_below_after_interval_stress": 73
+    },
+    "TNG100-dark median": {
+      "central_mass_in_range": 136,
+      "full_mass_interval_in_range": 136,
+      "central_below": 80,
+      "still_below_after_interval_stress": 50
+    },
+    "all four CDM lower edges": {
+      "central_mass_in_range": 86,
+      "full_mass_interval_in_range": 78,
+      "central_below": 45,
+      "still_below_after_interval_stress": 20
+    },
+    "all six lower edges": {
+      "central_mass_in_range": 86,
+      "full_mass_interval_in_range": 78,
+      "central_below": 44,
+      "still_below_after_interval_stress": 19
+    }
+  },
+  "rounded_stellar_mass_strictly_above_10_5": {
+    "TNG100 p16": {
+      "central_mass_in_range": 86,
+      "full_mass_interval_in_range": 86,
+      "central_below": 53,
+      "still_below_after_interval_stress": 32
+    },
+    "SIMBA100 p16": {
+      "central_mass_in_range": 86,
+      "full_mass_interval_in_range": 86,
+      "central_below": 80,
+      "still_below_after_interval_stress": 73
+    },
+    "EAGLE p16": {
+      "central_mass_in_range": 81,
+      "full_mass_interval_in_range": 79,
+      "central_below": 42,
+      "still_below_after_interval_stress": 20
+    },
+    "AIDA CDM p16": {
+      "central_mass_in_range": 86,
+      "full_mass_interval_in_range": 84,
+      "central_below": 57,
+      "still_below_after_interval_stress": 36
+    },
+    "AIDA SIDM1 p16": {
+      "central_mass_in_range": 86,
+      "full_mass_interval_in_range": 85,
+      "central_below": 46,
+      "still_below_after_interval_stress": 21
+    },
+    "AIDA vSIDM p16": {
+      "central_mass_in_range": 86,
+      "full_mass_interval_in_range": 85,
+      "central_below": 47,
+      "still_below_after_interval_stress": 20
+    },
+    "TNG100 median": {
+      "central_mass_in_range": 86,
+      "full_mass_interval_in_range": 86,
+      "central_below": 61,
+      "still_below_after_interval_stress": 39
+    },
+    "TNG100-dark median": {
+      "central_mass_in_range": 86,
+      "full_mass_interval_in_range": 86,
+      "central_below": 44,
+      "still_below_after_interval_stress": 21
+    },
+    "all four CDM lower edges": {
+      "central_mass_in_range": 81,
+      "full_mass_interval_in_range": 77,
+      "central_below": 42,
+      "still_below_after_interval_stress": 20
+    },
+    "all six lower edges": {
+      "central_mass_in_range": 81,
+      "full_mass_interval_in_range": 77,
+      "central_below": 41,
+      "still_below_after_interval_stress": 19
+    }
+  },
+  "extra_uniform_slope_shift": {
+    "still_below_counts": {
+      "0": 62,
+      "0.05": 57,
+      "0.07": 55,
+      "0.1": 51,
+      "0.2": 40,
+      "0.3": 28,
+      "0.4": 16
+    },
+    "first_shift_leaving_at_most_21_below": 0.35271783261134027,
+    "median_minimum_inner_outer_mass_ratio_multiplier_among_still_below": 1.4517394856830441
+  }
+}
