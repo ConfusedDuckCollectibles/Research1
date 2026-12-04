@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Are the two Fermi gravitational-wave limits directly comparable?](fermi-gpta-amplitude-prior-audit/): changing only the prior in the archived 2022 likelihood shifts its upper bound from about 10.5 to 3.15 × 10⁻¹⁵. The headline limits do not isolate the sensitivity gain.
+
 - [Two reproducibility checks on a fast-radio-burst cosmology analysis](frb-dispersion-scale-audit/): the printed log-normal uses the mean scale as its median, a difference of 18.3% at the fitted scatter. Nine bursts pass both stated sample rules; the authors’ actual fit is unverified.
 
 - [Which HOST-EXAM numbers can be used to reconstruct the late outcomes?](host-exam-landmark-audit/): a supplemental table undercounts aspirin events by 100, reversing a crude comparison if read literally. Two graphic inconsistencies also limit reuse. The main trial result stands.
