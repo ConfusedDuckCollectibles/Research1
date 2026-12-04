@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Did later rescue procedures explain the BASIS stroke difference?](basis-rescue-stroke-timing/): the ten control strokes shared with later procedures were the reason for those procedures, and at least six late strokes occurred with no recorded revascularization.
+
 - [Can the published DESI quasar velocity fit be replayed?](desi-qso-dipole-shell-replay/): the reported 856,831-object sample and written objective give 1.33 km/s with fixed measured-redshift shells, and a known injected signal nearly disappears on rebinning. Not a new velocity measurement.
 
 - [Does the SIMPLAAFY comparison really differ at age 75?](simplaafy-age-interaction/): an exact joint age test is sensitive to one incomplete outcome, while the older aspirin-versus-DAPT point ordering survives every completion of the reported counts.
