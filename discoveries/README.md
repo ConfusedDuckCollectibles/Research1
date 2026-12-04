@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Can one CASTOR target test asteroid-mass black hole dark matter?](castor-pbh-transit-rate-audit/): the preprint's projected limit needs 6.58 yearly passages, but the stated single-source model allows fewer than 0.073 even with perfect recovery.
+
 - [Are the two Fermi gravitational-wave limits directly comparable?](fermi-gpta-amplitude-prior-audit/): changing only the prior in the archived 2022 likelihood shifts its upper bound from about 10.5 to 3.15 × 10⁻¹⁵. The headline limits do not isolate the sensitivity gain.
 
 - [Two reproducibility checks on a fast-radio-burst cosmology analysis](frb-dispersion-scale-audit/): the printed log-normal uses the mean scale as its median, a difference of 18.3% at the fitted scatter. Nine bursts pass both stated sample rules; the authors’ actual fit is unverified.
