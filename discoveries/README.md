@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Can the published DESI quasar velocity fit be replayed?](desi-qso-dipole-shell-replay/): the reported 856,831-object sample and written objective give 1.33 km/s with fixed measured-redshift shells, and a known injected signal nearly disappears on rebinning. Not a new velocity measurement.
+
 - [Does the SIMPLAAFY comparison really differ at age 75?](simplaafy-age-interaction/): an exact joint age test is sensitive to one incomplete outcome, while the older aspirin-versus-DAPT point ordering survives every completion of the reported counts.
 
 - [Does the acoustic ruler change this dark-energy comparison?](buchert-desi-ruler-transport/): carrying an initially isotropic ruler preserves the compressed DESI fit and restores the curved-universe limit; forcing isotropy at emission worsens the constant-ruler fit.
