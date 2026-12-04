@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Does the acoustic ruler change this dark-energy comparison?](buchert-desi-ruler-transport/): carrying an initially isotropic ruler preserves the compressed DESI fit and restores the curved-universe limit; forcing isotropy at emission worsens the constant-ruler fit.
+
 - [Does the Krascendo 1 lung-cancer result depend on pooling two control drugs?](krascendo-sotorasib-deletion-bounds/): the 12-month survival and progression-free point estimates still favor divarasib after any permitted removal of the smaller comparator stratum from both arms. Not a subgroup significance test.
 
 - [What does the empty region around the LZ recoil tell us?](lz-electron-tail-search-cut/): restricting a published electron-background model to the released search cut reduces its predicted intermediate events ninefold for the heaviest tested tail. The event’s origin remains open.
