@@ -4,6 +4,8 @@
 
 The event is **GaiaDR4-ULENS-0826**, whose proposed lens is named Izanamisia. As the unseen object passed in front of a star, its gravity brightened the star and shifted its apparent position. Fitting both changes together, including Earth's motion during the event, gives a mass estimate without directly seeing the lens.
 
+**Figure audit:** The right-hand trajectory panels in Figures 2 and 5 show the along-scan position residuals with reversed signs for all 321 plotted markers. The replay above uses the left-hand measurements and is unaffected. [See the check and run it yourself](FIGURE-CHECK.md).
+
 ## What the checks add
 
 | Check | Result |
