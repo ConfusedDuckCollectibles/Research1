@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Two reproducibility checks on a fast-radio-burst cosmology analysis](frb-dispersion-scale-audit/): the printed log-normal uses the mean scale as its median, a difference of 18.3% at the fitted scatter. Nine bursts pass both stated sample rules; the authors’ actual fit is unverified.
+
 - [Which HOST-EXAM numbers can be used to reconstruct the late outcomes?](host-exam-landmark-audit/): a supplemental table undercounts aspirin events by 100, reversing a crude comparison if read literally. Two graphic inconsistencies also limit reuse. The main trial result stands.
 
 - [Can TroFuse-005’s carcinosarcoma finding be carried over to central pathology?](trofuse-carcinosarcoma-pathology-audit/): the local group’s 12-month mortality difference survives every censoring completion, but the published pathology counts allow either direction under central review.
