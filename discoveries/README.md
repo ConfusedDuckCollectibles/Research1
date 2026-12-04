@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Does the SIMPLAAFY comparison really differ at age 75?](simplaafy-age-interaction/): an exact joint age test is sensitive to one incomplete outcome, while the older aspirin-versus-DAPT point ordering survives every completion of the reported counts.
+
 - [Does the acoustic ruler change this dark-energy comparison?](buchert-desi-ruler-transport/): carrying an initially isotropic ruler preserves the compressed DESI fit and restores the curved-universe limit; forcing isotropy at emission worsens the constant-ruler fit.
 
 - [Does the Krascendo 1 lung-cancer result depend on pooling two control drugs?](krascendo-sotorasib-deletion-bounds/): the 12-month survival and progression-free point estimates still favor divarasib after any permitted removal of the smaller comparator stratum from both arms. Not a subgroup significance test.
