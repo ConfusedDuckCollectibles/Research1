@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Could a symmetric survey bias explain the AllWISE cosmic dipole?](allwise-symmetric-bias-mask/): the published mask and fit require a larger antipodally symmetric bias than the measured latitude trend; asymmetric errors and astrophysical causes remain open.
+
 - [Can a dark-matter mass calibration fix the galaxy-profile discrepancy?](galaxy-dark-matter-slope-audit/): 62 of 136 published profiles stay flatter than TNG100’s lower edge even with favorable slope and stellar-mass choices within the reported ranges. A uniform mass adjustment cannot alter this shape test.
 
 - [Does the Abell 2744 dark-matter plot support its 95% headline?](a2744-dark-matter-figure-audit/): two PDF replays give a 5.31% plotted collisionless tail versus the 4.7% label. The raw-sample result is unverified.

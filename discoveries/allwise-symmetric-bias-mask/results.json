@@ -1,0 +1,132 @@
+{
+  "HEALPix": {
+    "support_fraction": 0.4737955729166667,
+    "retained": 23288,
+    "published_latitude_trend_rescaled_max_deviation": 0.046717495264914755,
+    "fitted_raw_amplitude_for_CMB_plus_published_trend": 0.00878856669313709,
+    "raw_then_corrected": [
+      {
+        "fixed_CMB_minimum": 0.1469884545171482,
+        "vary_CMB_and_mask_minimum": {
+          "0": 0.13261452814547559,
+          "25": 0.1259398044615709,
+          "50": 0.11984233432054096,
+          "100": 0.10910270203276967,
+          "200": 0.09204367842993659,
+          "400": 0.06891171486533457
+        }
+      },
+      {
+        "fixed_CMB_minimum": 0.12790565887189395,
+        "vary_CMB_and_mask_minimum": {
+          "0": 0.11162497826105584,
+          "25": 0.10600820856498319,
+          "50": 0.10087718743031379,
+          "100": 0.09183976552334158,
+          "200": 0.07748458755520471,
+          "400": 0.05801890300074042
+        }
+      }
+    ]
+  },
+  "HEALPix offset +1": {
+    "support_fraction": 0.47406005859375,
+    "retained": 23301,
+    "published_latitude_trend_rescaled_max_deviation": 0.046719500789445534,
+    "fitted_raw_amplitude_for_CMB_plus_published_trend": 0.008789245389080344,
+    "raw_then_corrected": [
+      {
+        "fixed_CMB_minimum": 0.14740322186008936,
+        "vary_CMB_and_mask_minimum": {
+          "0": 0.1316569377484973
+        }
+      },
+      {
+        "fixed_CMB_minimum": 0.1282665789894073,
+        "vary_CMB_and_mask_minimum": {
+          "0": 0.11081895037903948
+        }
+      }
+    ]
+  },
+  "HEALPix offset -1": {
+    "support_fraction": 0.4736531575520833,
+    "retained": 23281,
+    "published_latitude_trend_rescaled_max_deviation": 0.04671701359442504,
+    "fitted_raw_amplitude_for_CMB_plus_published_trend": 0.008795471253543593,
+    "raw_then_corrected": [
+      {
+        "fixed_CMB_minimum": 0.14652415042096692,
+        "vary_CMB_and_mask_minimum": {
+          "0": 0.13212012674190368
+        }
+      },
+      {
+        "fixed_CMB_minimum": 0.12750163311671428,
+        "vary_CMB_and_mask_minimum": {
+          "0": 0.11120882818536122
+        }
+      }
+    ]
+  },
+  "product quadrature n=160": {
+    "support_fraction": 0.4758642578125,
+    "retained": 97457,
+    "published_latitude_trend_rescaled_max_deviation": 0.04681681572208052,
+    "fitted_raw_amplitude_for_CMB_plus_published_trend": 0.00879161156624667,
+    "raw_then_corrected": [
+      {
+        "fixed_CMB_minimum": 0.13946109364024198,
+        "vary_CMB_and_mask_minimum": {
+          "0": 0.12653439309006012
+        }
+      },
+      {
+        "fixed_CMB_minimum": 0.12135553862136172,
+        "vary_CMB_and_mask_minimum": {
+          "0": 0.10650717591408734
+        }
+      }
+    ]
+  },
+  "product quadrature n=280": {
+    "support_fraction": 0.47366230867346937,
+    "retained": 297081,
+    "published_latitude_trend_rescaled_max_deviation": 0.04673747062495093,
+    "fitted_raw_amplitude_for_CMB_plus_published_trend": 0.008803940305902919,
+    "raw_then_corrected": [
+      {
+        "fixed_CMB_minimum": 0.1417782932875778,
+        "vary_CMB_and_mask_minimum": {
+          "0": 0.12803382115625503
+        }
+      },
+      {
+        "fixed_CMB_minimum": 0.12337190751648221,
+        "vary_CMB_and_mask_minimum": {
+          "0": 0.1077692821677055
+        }
+      }
+    ]
+  },
+  "product quadrature n=420": {
+    "support_fraction": 0.47413194444444445,
+    "retained": 669095,
+    "published_latitude_trend_rescaled_max_deviation": 0.04685102164480803,
+    "fitted_raw_amplitude_for_CMB_plus_published_trend": 0.008792943195870663,
+    "raw_then_corrected": [
+      {
+        "fixed_CMB_minimum": 0.13992164009030666,
+        "vary_CMB_and_mask_minimum": {
+          "0": 0.1264407598424943
+        }
+      },
+      {
+        "fixed_CMB_minimum": 0.12175629456733135,
+        "vary_CMB_and_mask_minimum": {
+          "0": 0.10642836245850142
+        }
+      }
+    ]
+  }
+}
