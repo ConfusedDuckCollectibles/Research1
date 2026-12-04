@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Does the new Gaia black hole mass hold up in an independent fit?](gaia-izanamisia-replay/): the public figure gives 5.41 solar masses in an independently implemented fit, and 41 observing-window omissions give 5.15–5.71. This is a replay of the same Gaia data.
+
 - [Does the original nitrogen estimate for Jupiter’s comet impact balance?](jupiter-comet-nitrogen-audit/): a published fivefold-growth scenario implies more than 100% initial comet nitrogen across its stated isotope input ranges under equal later retention. The ALMA measurement itself is unchanged.
 
 - [Does an assumed expansion rate enter the neutrino distance ladder?](neutrino-hubble-reference-audit/): the published velocity corrections use three additional direct distances and an assumed expansion rate. Changing only that reference moves the reconstructed median by about 4 km/s/Mpc in one specified replay.
