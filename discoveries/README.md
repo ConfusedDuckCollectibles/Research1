@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Could changing supernova colors hide Roman's dust signal?](roman-supernova-dust-color-audit/): a linear color trend lowers the largest-dust forecast from 3.63 to 0.71 sigma in the published color statistic. This is a simulation sensitivity check, not new telescope data.
+
 - [Can one CASTOR target test asteroid-mass black hole dark matter?](castor-pbh-transit-rate-audit/): the preprint's projected limit needs 6.58 yearly passages, but the stated single-source model allows fewer than 0.073 even with perfect recovery.
 
 - [Are the two Fermi gravitational-wave limits directly comparable?](fermi-gpta-amplitude-prior-audit/): changing only the prior in the archived 2022 likelihood shifts its upper bound from about 10.5 to 3.15 × 10⁻¹⁵. The headline limits do not isolate the sensitivity gain.
