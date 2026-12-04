@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Does the Krascendo 1 lung-cancer result depend on pooling two control drugs?](krascendo-sotorasib-deletion-bounds/): the 12-month survival and progression-free point estimates still favor divarasib after any permitted removal of the smaller comparator stratum from both arms. Not a subgroup significance test.
+
 - [What does the empty region around the LZ recoil tell us?](lz-electron-tail-search-cut/): restricting a published electron-background model to the released search cut reduces its predicted intermediate events ninefold for the heaviest tested tail. The event’s origin remains open.
 
 - [Does ACASA-TAVI rule out a 35% relative increase in safety events?](acasa-tavi-relative-safety/): an exact test of the reported counts does not, even with all missing safety outcomes assumed event-free. The prespecified absolute-margin result stands.
