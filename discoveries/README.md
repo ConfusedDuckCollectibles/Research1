@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Do a lecanemab regulatory figure and its event table agree?](clarity-ad-global-cdr-figure-audit/): the German submission’s plotted risk sets and curves require at least 153 and 223 progression events; the corresponding table lists 123 and 173. The trial’s main result uses a different measure.
+
 - [Which PEPPER participants could receive any of the three treatments?](pepper-common-eligibility/): the published tables recover a shared group of 10,431; clot and safety counts still do not identify which arm had fewer people with either outcome.
 
 - [Does each JWST transit support sulfur dioxide on L 98-59 b?](l9859b-sulfur-transit-replay/): the public archive replay depends strongly on one visit, unlike a replay of the published visit plot. Neither confirms a volcanic atmosphere.
