@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Which PEPPER participants could receive any of the three treatments?](pepper-common-eligibility/): the published tables recover a shared group of 10,431; clot and safety counts still do not identify which arm had fewer people with either outcome.
+
 - [Does each JWST transit support sulfur dioxide on L 98-59 b?](l9859b-sulfur-transit-replay/): the public archive replay depends strongly on one visit, unlike a replay of the published visit plot. Neither confirms a volcanic atmosphere.
 
 - [Did later rescue procedures explain the BASIS stroke difference?](basis-rescue-stroke-timing/): the ten control strokes shared with later procedures were the reason for those procedures, and at least six late strokes occurred with no recorded revascularization.
