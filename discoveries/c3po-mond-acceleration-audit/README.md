@@ -29,6 +29,33 @@ The [numerical study cited in §5.2](https://doi.org/10.1051/0004-6361/202555656
 
 An additional limiting check for any replacement implementation: in [Banik and Zhao's external-field-dominated QUMOND point-mass solution](https://arxiv.org/abs/1509.08457), the radial acceleration ratio tends to $\nu_e(1+K_e\sin^2\theta/2)$, where $K_e=d\ln\nu_e/d\ln u_N$ and $u_N$ is the **Newtonian** external acceleration in units of $a_0$. For the simple law and $u_N=1.144$ this gives 1.354–1.560 across angles. The literal C3PO equation evaluated at the same input magnitude gives an acceleration ratio no higher than 0.78246 as $v\to 0$. Pflamm-Altenburg's corresponding **physical** field is $1.785a_0$, not $1.144a_0$. This is a limiting benchmark, not permission to use the point-mass asymptote as a two-body force throughout the transition region.
 
+## Follow-up: the projected-separation likelihood is far wider than its 5% floor
+
+The same pinned release makes a separate, measurable error in both the main and supplementary gravity fits. It uses uncertainty in the distance **from Earth to the pair** as uncertainty in the distance **across the pair on the sky**. It does not multiply that uncertainty by the pair's angular separation.
+
+In [the released data preparation](https://github.com/seratsaad/wb3d-mond/blob/677a87b522ea9ff2319b1ee195c74625bcc3dd90/mond_analysis.py), the measured projected separation is approximately \(s=\theta\bar d\), with \(\theta\) in radians and \(\bar d\) the arithmetic mean of the two inverse-parallax distances. Thus the first-order parallax contribution to the uncertainty of \(s\) is \(\theta\sigma_{\bar d}\), not \(\sigma_{\bar d}\). The exact pinned [data-prep lines 130–156](https://github.com/seratsaad/wb3d-mond/blob/677a87b522ea9ff2319b1ee195c74625bcc3dd90/mond_analysis.py#L130-L156) instead set `r_err` to the greater of \(0.05s\) and \(\sigma_{\bar d}\). That value enters the projected-separation likelihood in [the main](https://github.com/seratsaad/wb3d-mond/blob/677a87b522ea9ff2319b1ee195c74625bcc3dd90/mond_analysis.py#L411-L416) and [supplementary](https://github.com/seratsaad/wb3d-mond/blob/677a87b522ea9ff2319b1ee195c74625bcc3dd90/mond_analysis.py#L592-L600) fits. [The paper describes the observable and floor in Table 1](https://arxiv.org/html/2512.19652v3#S4.T1).
+
+| Across 57 retained input rows | Minimum | Median | Maximum |
+|---|---:|---:|---:|
+| Released separation standard deviation ÷ measured separation | 1.67 | 17.85 | 221.61 |
+| Released standard deviation ÷ standard deviation after propagating the angle and keeping the floor | 33.38 | 356.98 | 4,432.20 |
+
+On these rows, the properly propagated parallax-only uncertainty is at most **0.36%** of the projected separation. Even adding all the first-order standard-error contributions from parallax and [Gaia's angular errors](https://gea.esac.esa.int/archive/documentation/GDR3/Gaia_archive/chap_datamodel/sec_dm_main_source_catalogue/ssec_dm_gaia_source.html) in absolute value, so the bound does not require them to be uncorrelated, gives at most **0.51%**. The retained 5% floor therefore controls every row in this check. The exact spherical angle and the released small-angle separation agree to better than 0.000006% here. The 57 are fit-input **rows**, not a claim of 57 independent systems.
+
+For scale: holding all else fixed, predicting twice the measured separation loses a median **0.00157** log-likelihood units in the released separation term. It would lose **200** units at the 5% width. This calculation isolates one likelihood term. The code still uses the measured separation when centering its prior on orbital size, so the measured separation has **not** vanished from the model. We did not fit the posterior, verify which software produced the published chains, or infer whether the corrections favor either gravity model.
+
+### Replay the separation check
+
+```sh
+base=https://raw.githubusercontent.com/seratsaad/wb3d-mond/677a87b522ea9ff2319b1ee195c74625bcc3dd90
+curl -fsSLo mond_analysis.py "$base/mond_analysis.py"
+curl -fsSLo c3po_wide_binaries.csv "$base/data/c3po_wide_binaries.csv"
+python3 check-separation.py mond_analysis.py c3po_wide_binaries.csv
+node benchmark-separation.mjs c3po_wide_binaries.csv
+```
+
+The Python replay uses NumPy and pandas, verifies both upstream hashes, and executes only the pinned data-preparation functions. It checks an independent spherical-angle propagation. The dependency-free Node replay predicts the same ratios from scratch with a haversine angle, numerical derivatives, and a separate implementation of the published sample cut. No upstream code or data are redistributed.
+
 ## Reproduce
 
 Run `python3 check.py` for a scalar/vector comparison, an exact rational example, and a sharpness witness. To also run the two acceleration functions taken directly from the pinned upstream Python file without importing its inference environment:
