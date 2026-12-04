@@ -1,0 +1,73 @@
+{
+  "2017_comet_nitrogen_fraction": 0.36902240460667834,
+  "2017_exact_fraction": "44603/120868",
+  "2017_corner_range_not_a_confidence_interval": [
+    0.21421200856145095,
+    0.529754997845042
+  ],
+  "largest_early_total_growth_at_central_inputs": 2.709862565298298,
+  "largest_early_total_growth_in_reported_input_box": 4.668272365846989,
+  "early_total_growth_cases": [
+    {
+      "n_total": 3.0,
+      "central_initial_fraction_if_equal_retention": 1.107067213820035,
+      "one_error_input_box_implied_fractions": [
+        0.6426360256843529,
+        1.5892649935351257
+      ],
+      "one_error_input_box_has_physical_solution": true,
+      "physical_initial_interval_in_box": [
+        0.6426360256843529,
+        1.0
+      ],
+      "minimum_2017_ratio_for_physical_central_endmembers": 255.8172192811368,
+      "minimum_comet_to_jovian_survival_ratio_given_central_post_fraction": 1.1696846521995672,
+      "minimum_comet_fraction_of_new_HCN_given_equal_later_survival": 0.05353360691001754,
+      "original_jovian_pool_growth_if_n_applies_to_it": {
+        "implied_initial_fraction": 0.6369612612698382,
+        "one_error_input_box_fractions": [
+          0.44989164140402454,
+          0.7716714154633699
+        ],
+        "equivalent_total_growth_for_central_f": 1.7260774774603236
+      }
+    },
+    {
+      "n_total": 5.0,
+      "central_initial_fraction_if_equal_retention": 1.8451120230333917,
+      "one_error_input_box_implied_fractions": [
+        1.0710600428072548,
+        2.6487749892252097
+      ],
+      "one_error_input_box_has_physical_solution": false,
+      "physical_initial_interval_in_box": null,
+      "minimum_2017_ratio_for_physical_central_endmembers": 306.3004600920184,
+      "minimum_comet_to_jovian_survival_ratio_given_central_post_fraction": 2.3393693043991344,
+      "minimum_comet_fraction_of_new_HCN_given_equal_later_survival": 0.21127800575834796,
+      "original_jovian_pool_growth_if_n_applies_to_it": {
+        "implied_initial_fraction": 0.7451717455225876,
+        "one_error_input_box_fractions": [
+          0.5768162084638699,
+          0.8492330913381307
+        ],
+        "equivalent_total_growth_for_central_f": 2.0193130179096497
+      }
+    }
+  ],
+  "illustrative_differential_retention_same_2017_ratio": [
+    {
+      "n": 3.0,
+      "initial_comet_fraction": 0.4,
+      "2017_total_fraction_of_early_peak": 0.2,
+      "comet_retention": 0.5535336069100175,
+      "jovian_retention": 0.14561021432153576
+    },
+    {
+      "n": 3.0,
+      "initial_comet_fraction": 0.8,
+      "2017_total_fraction_of_early_peak": 0.2,
+      "comet_retention": 0.27676680345500876,
+      "jovian_retention": 0.17208479874363317
+    }
+  ]
+}

@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Does the original nitrogen estimate for Jupiter’s comet impact balance?](jupiter-comet-nitrogen-audit/): a published fivefold-growth scenario implies more than 100% initial comet nitrogen across its stated isotope input ranges under equal later retention. The ALMA measurement itself is unchanged.
+
 - [Does an assumed expansion rate enter the neutrino distance ladder?](neutrino-hubble-reference-audit/): the published velocity corrections use three additional direct distances and an assumed expansion rate. Changing only that reference moves the reconstructed median by about 4 km/s/Mpc in one specified replay.
 
 - [Does a published GW170817 curve follow its printed equation?](gw170817-fourth-order-chirp-audit/): the plot climbs through 275–350 Hz while the printed approximation predicts a falling frequency in that band for the labeled benchmark. This does not re-estimate the observational mass bound.
