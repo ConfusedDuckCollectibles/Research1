@@ -1,0 +1,20 @@
+{
+  "figure_4_tail_fractions": {
+    "BAHAMAS": 0.05539645403657599,
+    "DARKSKIES": 0.06836180233711861,
+    "FLAMINGO": 0.06187305963596088,
+    "TNG": 0.026433294172220227,
+    "marginal": 0.05313749403978899,
+    "filled_tail_divided_by_marginal_area": 0.05267753013067771
+  },
+  "equal_suite_mixture_fraction": 0.05301615254546893,
+  "leave_one_suite_out_tail_fractions": {
+    "BAHAMAS": 0.052222718715099904,
+    "DARKSKIES": 0.04790093594825237,
+    "FLAMINGO": 0.05006385018197162,
+    "TNG": 0.06187710533655183
+  },
+  "figure_4_marginal_one_sided_normal_equivalent": 1.6151649063845315,
+  "figure_8_fraction_of_displayed_log_density_above_maximum_simulation": 0.6388426245725055,
+  "max_pdf_engine_difference": 1.128917667750362e-07
+}

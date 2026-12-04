@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Does the Abell 2744 dark-matter plot support its 95% headline?](a2744-dark-matter-figure-audit/): two PDF replays give a 5.31% plotted collisionless tail versus the 4.7% label. The raw-sample result is unverified.
+
 - [Does the new Gaia black hole mass hold up in an independent fit?](gaia-izanamisia-replay/): the public figure gives 5.41 solar masses in an independently implemented fit, and 41 observing-window omissions give 5.15–5.71. This is a replay of the same Gaia data.
 
 - [Does the original nitrogen estimate for Jupiter’s comet impact balance?](jupiter-comet-nitrogen-audit/): a published fivefold-growth scenario implies more than 100% initial comet nitrogen across its stated isotope input ranges under equal later retention. The ALMA measurement itself is unchanged.
