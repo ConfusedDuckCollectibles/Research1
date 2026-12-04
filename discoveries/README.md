@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [What does the empty region around the LZ recoil tell us?](lz-electron-tail-search-cut/): restricting a published electron-background model to the released search cut reduces its predicted intermediate events ninefold for the heaviest tested tail. The event’s origin remains open.
+
 - [Does ACASA-TAVI rule out a 35% relative increase in safety events?](acasa-tavi-relative-safety/): an exact test of the reported counts does not, even with all missing safety outcomes assumed event-free. The prespecified absolute-margin result stands.
 
 - [Could a symmetric survey bias explain the AllWISE cosmic dipole?](allwise-symmetric-bias-mask/): the published mask and fit require a larger antipodally symmetric bias than the measured latitude trend; asymmetric errors and astrophysical causes remain open.

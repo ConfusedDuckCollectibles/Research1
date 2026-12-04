@@ -1,0 +1,83 @@
+{
+  "data_file_hashes": {
+    "Science": "d4327c9967e87d23c47a735ff095dd3f6f2756aac8905196ee1a0eff414f58f7",
+    "PromptVeto": "69809c35bde0522e6f886abe7317797f617897a7ab99838585e1857923077331",
+    "DelayedVeto": "f4fe7bcbc71ecbfe842581a4db04851aaa042a7ccf3c45d27c8ccb41f8814fd4"
+  },
+  "samples": {
+    "Science": {
+      "count": 1710,
+      "maximum_log_S2c": 4.149956
+    },
+    "PromptVeto": {
+      "count": 66,
+      "maximum_log_S2c": 4.1427116
+    },
+    "DelayedVeto": {
+      "count": 55,
+      "maximum_log_S2c": 4.144634
+    }
+  },
+  "candidate": {
+    "S1c": 540.07916,
+    "log10_S2c": 3.966964,
+    "S2c": 9267.529988002434
+  },
+  "strict_intermediate_rows": 0,
+  "rows": [
+    {
+      "kappa": 2.0,
+      "figure_gap_expected": 0.021436863211068066,
+      "accepted_gap_expected": 0.0001413990585904373,
+      "independent_figure": 0.021412967633079306,
+      "independent_accepted": 0.00014102120420986721,
+      "P0_at_4x_accepted": 0.999434563685037,
+      "exposure_multiplier_for_P0_05": 21186.36646818941
+    },
+    {
+      "kappa": 1.8,
+      "figure_gap_expected": 0.08087476707694242,
+      "accepted_gap_expected": 0.0019185654398276963,
+      "independent_figure": 0.08080361964026055,
+      "independent_accepted": 0.0019151704924635317,
+      "P0_at_4x_accepted": 0.9923551102033945,
+      "exposure_multiplier_for_P0_05": 1561.4438847720687
+    },
+    {
+      "kappa": 1.7,
+      "figure_gap_expected": 0.14500139252740216,
+      "accepted_gap_expected": 0.005606937143061875,
+      "independent_figure": 0.14488940351619067,
+      "independent_accepted": 0.005598789421539171,
+      "P0_at_4x_accepted": 0.977821883668334,
+      "exposure_multiplier_for_P0_05": 534.2903259154535
+    },
+    {
+      "kappa": 1.6,
+      "figure_gap_expected": 0.25042650445037534,
+      "accepted_gap_expected": 0.014614559814012254,
+      "independent_figure": 0.25025822301823747,
+      "independent_accepted": 0.01459708291363198,
+      "P0_at_4x_accepted": 0.9432176290471079,
+      "exposure_multiplier_for_P0_05": 204.98272350849192
+    },
+    {
+      "kappa": 1.5,
+      "figure_gap_expected": 0.4203799859549268,
+      "accepted_gap_expected": 0.03472810325438029,
+      "independent_figure": 0.4201378087440821,
+      "independent_accepted": 0.034694088798989796,
+      "P0_at_4x_accepted": 0.8703042524433985,
+      "exposure_multiplier_for_P0_05": 86.26247888087974
+    },
+    {
+      "kappa": 1.4,
+      "figure_gap_expected": 0.6885726032171177,
+      "accepted_gap_expected": 0.07622174944050776,
+      "independent_figure": 0.6882415154826231,
+      "independent_accepted": 0.07616160974228531,
+      "P0_at_4x_accepted": 0.7372066756891211,
+      "exposure_multiplier_for_P0_05": 39.302853785745306
+    }
+  ]
+}
