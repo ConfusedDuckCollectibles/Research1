@@ -1,0 +1,54 @@
+{
+  "paper.pdf": {
+    "url": "https://egusphere.copernicus.org/preprints/2026/egusphere-2026-7447/egusphere-2026-7447.pdf",
+    "sha256": "af98ba0a35f272eda6843b81ffcd2c079ab9457439ee80f7bb7f49f11eadd268"
+  },
+  "aws/3hr-dc2202201q3h.txt": {
+    "url": "https://amrdcdata.ssec.wisc.edu/dataset/f5215ce8-0aaa-4bba-a4b7-dfed2d6faf85/resource/5f465a1e-afcd-4c88-a24b-9e55cedd5d70/download/3hr-dc2202201q3h.txt",
+    "sha256": "856033adf3838a49deb20ca8ea6d4a2ebcd79c23c98a599888b5e21c420b92d4"
+  },
+  "aws/3hr-dc2202202q3h.txt": {
+    "url": "https://amrdcdata.ssec.wisc.edu/dataset/f5215ce8-0aaa-4bba-a4b7-dfed2d6faf85/resource/ce6ab0c4-281f-4e4b-9f28-fc2bd1155f0a/download/3hr-dc2202202q3h.txt",
+    "sha256": "e25cabb1822c6d8ba2be57c7f7cd85e7008746325576f8effa859503de03c6ba"
+  },
+  "aws/3hr-dc2202203q3h.txt": {
+    "url": "https://amrdcdata.ssec.wisc.edu/dataset/f5215ce8-0aaa-4bba-a4b7-dfed2d6faf85/resource/e5caa7fc-f509-4fbb-a77f-f58e18919161/download/3hr-dc2202203q3h.txt",
+    "sha256": "c4294cc32f198994bfe350d30bdce65ce44ec3a42f928c29bdc6d1eafbed7db6"
+  },
+  "aws/3hr-dc2202204q3h.txt": {
+    "url": "https://amrdcdata.ssec.wisc.edu/dataset/f5215ce8-0aaa-4bba-a4b7-dfed2d6faf85/resource/adc7476f-fb6f-4a89-9269-d444a1d4053f/download/3hr-dc2202204q3h.txt",
+    "sha256": "3acc72614f2d9e4ba0a0a5d995b4cc1fded6436a6755df3b5e7355f3b2b59e44"
+  },
+  "aws/3hr-dc2202205q3h.txt": {
+    "url": "https://amrdcdata.ssec.wisc.edu/dataset/f5215ce8-0aaa-4bba-a4b7-dfed2d6faf85/resource/af96ba0e-d335-4f8b-9974-09298aa9df70/download/3hr-dc2202205q3h.txt",
+    "sha256": "8bde1f46aa9c1c7801083c2ccb3e8057c5b65502bc8c872b0ac6e13cbd0e55fa"
+  },
+  "aws/3hr-dc2202206q3h.txt": {
+    "url": "https://amrdcdata.ssec.wisc.edu/dataset/f5215ce8-0aaa-4bba-a4b7-dfed2d6faf85/resource/7cc69d33-9eb1-4b8b-90e1-d20c1f42a684/download/3hr-dc2202206q3h.txt",
+    "sha256": "0b401868db1055e118eec7b24122b77163f41f3f4d4ddc5a7530c21c7739e4e3"
+  },
+  "aws/3hr-dc2202207q3h.txt": {
+    "url": "https://amrdcdata.ssec.wisc.edu/dataset/f5215ce8-0aaa-4bba-a4b7-dfed2d6faf85/resource/df58116f-7587-46b1-9b4c-24c361cbb7ac/download/3hr-dc2202207q3h.txt",
+    "sha256": "1757574cb9051e3b339d0e9f98fec89308d4cb92b2df13ca88d2716657d83ebf"
+  },
+  "aws/3hr-dc2202208q3h.txt": {
+    "url": "https://amrdcdata.ssec.wisc.edu/dataset/f5215ce8-0aaa-4bba-a4b7-dfed2d6faf85/resource/4309c0bf-9528-478d-819d-478a4d2d0fb7/download/3hr-dc2202208q3h.txt",
+    "sha256": "59bff3333c9db4da6b92e018045ee756b8baab7d224ef2bf570ba2bd2384653f"
+  },
+  "aws/3hr-dc2202209q3h.txt": {
+    "url": "https://amrdcdata.ssec.wisc.edu/dataset/f5215ce8-0aaa-4bba-a4b7-dfed2d6faf85/resource/3ca95ea3-93e2-4ce9-ba7d-354d05d6267c/download/3hr-dc2202209q3h.txt",
+    "sha256": "ed020a19201dbc6a99e41d464b9841ccdb6bf57b891b9b62a384dc0cb168337c"
+  },
+  "aws/3hr-dc2202210q3h.txt": {
+    "url": "https://amrdcdata.ssec.wisc.edu/dataset/f5215ce8-0aaa-4bba-a4b7-dfed2d6faf85/resource/96ea6d84-44b6-44b4-979b-7c0781f8b46f/download/3hr-dc2202210q3h.txt",
+    "sha256": "54a1c7ae1fe776bea96b6fe812c2c2c967d225a8cdec26ba1a64f9bb466fb582"
+  },
+  "aws/3hr-dc2202211q3h.txt": {
+    "url": "https://amrdcdata.ssec.wisc.edu/dataset/f5215ce8-0aaa-4bba-a4b7-dfed2d6faf85/resource/c11d2a7f-9f20-419f-afbe-44c38c1a87e9/download/3hr-dc2202211q3h.txt",
+    "sha256": "245c3f9b15c11c267fc89138a2c67cb7a1c9d5d8ec9f49427cd4832ec862b140"
+  },
+  "aws/3hr-dc2202212q3h.txt": {
+    "url": "https://amrdcdata.ssec.wisc.edu/dataset/f5215ce8-0aaa-4bba-a4b7-dfed2d6faf85/resource/c28d1228-ae91-41f5-b8c6-6daf77610038/download/3hr-dc2202212q3h.txt",
+    "sha256": "d3b848298c997b18188b07856cf4b128c3d079f26cdbe7a5ec20ce50e6b06c8a"
+  }
+}
