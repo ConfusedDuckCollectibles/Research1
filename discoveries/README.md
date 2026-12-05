@@ -2,6 +2,7 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Which signals repeat across the new early quasar’s JWST exposures?](euclid-j1504-slit-audit/): the magnesium absorber wavelength repeats, but the two line depths reverse order between slit averages. The ultraviolet brightness is consistent after correcting the grating attribution.
 - [What determines the 3.4-year tofersen estimate?](tofersen-late-median-audit/): in the faster-progressing subgroup, one event among three people still at risk sets the early-treatment median. Three display counts also do not reconcile.
 - [Can the 3I/ATLAS carbon-isotope fit be re-extracted?](atlas-isotope-cube-coverage/): the released JWST cube lacks 74 wavelengths supplied for the fit; uncertainty and quality planes also need alignment. The published ratio is not re-estimated.
 - [Can the full Europa water-line window be replayed?](europa-keck-window-audit/): the released reduced Keck spectrum cuts off one of the seven candidate lines near its peak, before the figure's published high-wavenumber window.

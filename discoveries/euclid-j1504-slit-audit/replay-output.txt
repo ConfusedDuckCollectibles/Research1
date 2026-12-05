@@ -1,0 +1,17 @@
+S200A2 1 jw12761001001_03106_00001_nrs2_x1d.fits
+S200A2 2 jw12761001001_03106_00002_nrs2_x1d.fits
+S200A1 1 jw12761001001_03108_00001_nrs2_x1d.fits
+S200A1 2 jw12761001001_03108_00002_nrs2_x1d.fits
+(25430, 25640) continuum order 2 Δχ²=14.759 z_abs=8.1182915 dv_km_s=-351.7 depths A2 blue/red,A1 blue/red: [0.41  0.717 0.775 0.214]
+direct rest equivalent widths Å, four rows: [[0.443, 0.872], [0.225, 0.297], [0.601, 0.072], [0.696, 0.329]]
+(25430, 25640) continuum order 3 Δχ²=9.930 z_abs=8.1182701 dv_km_s=-352.4 depths A2 blue/red,A1 blue/red: [0.467 0.684 0.76  0.247]
+direct rest equivalent widths Å, four rows: [[0.513, 0.811], [0.271, 0.244], [0.598, 0.011], [0.632, 0.464]]
+(25370, 25680) continuum order 3 Δχ²=14.926 z_abs=8.1182919 dv_km_s=-351.6 depths A2 blue/red,A1 blue/red: [0.402 0.704 0.786 0.217]
+direct rest equivalent widths Å, four rows: [[0.416, 0.84], [0.258, 0.336], [0.629, 0.079], [0.707, 0.343]]
+(25455, 25620) continuum order 2 Δχ²=11.787 z_abs=8.1182772 dv_km_s=-352.1 depths A2 blue/red,A1 blue/red: [0.45  0.714 0.753 0.246]
+direct rest equivalent widths Å, four rows: [[0.489, 0.871], [0.269, 0.312], [0.578, 0.093], [0.647, 0.377]]
+UV observed window in micrometers: 1.3008825 1.3465274999999999
+G140H F100LP range 0.9667797–1.8646126 192 valid UV window points
+UV archived fit f_lambda=3.28729e-19, M1450=-24.0224, N=188
+G235H F170LP range 1.6547747–3.1273367 0 valid UV window points
+Figure 3 vector intercepts 3.46674e-19, 3.46222e-19
