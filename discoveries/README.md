@@ -2,6 +2,7 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Which depths did the published abyssal warming code integrate?](abyssal-warming-depth-boundary/): the acceleration includes an extra 500 dbar above the stated layer; the corrected global rate is not yet known.
 - [Does the Dome C Rayleigh number hold up at local air pressure?](dome-c-rayleigh-density/): measured pressure and modeled layer temperatures reduce the preprint’s plotted peak from about 7.3 to 4.3; rebuilding the printed equation gives 4.6. This does not rule out convection.
 - [Does the published Little Red Dots visibility cutoff survive a matched AB calculation?](lrd-uv-visibility/): Figure 4 reproduces the printed conversion without a redshift term; correcting it makes the model source brighter than the stated limit at redshift 8. This does not establish actual survey completeness.
 - [Can the DESI scalar example roll from its printed starting point?](desi-hilltop-initial-displacement/): an exact growth bound rules out the stated starting displacement for the stated best-fit trajectory; the observational posterior was not recalculated.

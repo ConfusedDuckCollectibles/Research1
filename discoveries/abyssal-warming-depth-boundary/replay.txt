@@ -1,0 +1,10 @@
+hc_trend_natural_abyssal (61, 4000, 6000)
+hc_accel_natural_abyssal (67, 3500, 6000)
+hc_accel_nofill_abyssal (70, 4000, 6000)
+global_hc_accel_unc_4000_6000 (88, 4000, 6000)
+output link 85 global_hc_accel_4000_6000 hc_accel_natural_abyssal
+output link 583 g_hc_4000_6000 global_hc_accel_4000_6000
+synthetic shelf-only integral 3500 49.5
+synthetic shelf-only integral 4000 0.0
+published slope 0.493333 TW/year; two rounded slope half-widths 0.265684, 0.261991
+conditional extra-layer slope for lower end to reach zero: about 0.229 TW/year

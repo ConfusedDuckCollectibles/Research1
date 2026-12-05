@@ -1,0 +1,13 @@
+bar colors 63
+[[0.         0.         0.498     ]
+ [0.02       0.         0.56099999]
+ [0.039      0.         0.62400001]] [[0.68599999 0.         0.        ]
+ [0.62400001 0.         0.        ]
+ [0.56099999 0.         0.        ]]
+assigned/k/other 9617 8369 107 Counter({1: 7121, 2: 1248})
+pos coverage 17857 28305
+Figure 3b example bin 16823 56.25 -49.849624060150404 1.5 2.706766917293233 0.7391104776892696
+bin16822_etopo1.nc count 14833 deepest 3887.0 4000 dbar approx depth 3926.51395531049 at least as deep 0
+bin16822_etopo2022.nc count 14580 deepest 3950.375 4000 dbar approx depth 3926.51395531049 at least as deep 1
+raster map color, median 0.7400594414306987
+A0 24092396078.872707 sum values 669.0567665661677 TW/year est 0.508682654313578
