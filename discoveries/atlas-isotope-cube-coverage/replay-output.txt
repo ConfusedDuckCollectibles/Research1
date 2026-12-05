@@ -1,0 +1,18 @@
+On-disk wavelength planes: {'SCI': 2182, 'ERR': 3610, 'DQ': 3610, 'WMAP': 3610}
+SCI wavelength centers: 3.549962385121 to 5.000327384187 microns
+Original ASDF start 2.870332385559, recovered error index offset: 1022
+Mask mismatches with error offset 0: 492,944
+Mask mismatches with error offset 1021: 6,611
+Mask mismatches with error offset 1022: 0
+Mask mismatches with error offset 1023: 6,611
+13CO_JWST-Extract-0.00-arcsecInnerRadius-0.20-arcsecOuterRadius-4.71um-to-5.05um.m.ret.cfg: 74/507 outside SCI; 5.000992384186–5.049537384155 microns
+13CO_JWST-Extract-0.20-arcsecInnerRadius-0.40-arcsecOuterRadius-4.71um-to-5.05um.m.ret.cfg: 74/507 outside SCI; 5.000992384186–5.049537384155 microns
+13CO_JWST-Extract-0.40-arcsecInnerRadius-0.60-arcsecOuterRadius-4.71um-to-5.05um.m.ret.cfg: 74/507 outside SCI; 5.000992384186–5.049537384155 microns
+13CO_JWST-Extract-0.60-arcsecInnerRadius-0.80-arcsecOuterRadius-4.71um-to-5.05um.m.ret.cfg: 74/507 outside SCI; 5.000992384186–5.049537384155 microns
+13CO_JWST-Extract-0.80-arcsecInnerRadius-1.00-arcsecOuterRadius-4.71um-to-5.05um.m.ret.cfg: 74/507 outside SCI; 5.000992384186–5.049537384155 microns
+13CO_JWST-Extract-1.00-arcsecInnerRadius-1.20-arcsecOuterRadius-4.71um-to-5.05um.m.ret.cfg: 74/507 outside SCI; 5.000992384186–5.049537384155 microns
+13CO_JWST-Extract-1.20-arcsecInnerRadius-1.40-arcsecOuterRadius-4.71um-to-5.05um.m.ret.cfg: 74/507 outside SCI; 5.000992384186–5.049537384155 microns
+13CO_JWST-Extract-1.40-arcsecInnerRadius-1.60-arcsecOuterRadius-4.71um-to-5.05um.m.ret.cfg: 74/507 outside SCI; 5.000992384186–5.049537384155 microns
+13CO_JWST-Extract-1.60-arcsecInnerRadius-1.80-arcsecOuterRadius-4.71um-to-5.05um.m.ret.cfg: 74/507 outside SCI; 5.000992384186–5.049537384155 microns
+{'SCI': (59, 49, 2182), 'ERR': (59, 49, 3610), 'DQ': (59, 49, 3610), 'WMAP': (59, 49, 3610)}
+3.549962385121 5.000327384187

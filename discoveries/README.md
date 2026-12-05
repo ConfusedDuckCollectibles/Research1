@@ -2,6 +2,7 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Can the 3I/ATLAS carbon-isotope fit be re-extracted?](atlas-isotope-cube-coverage/): the released JWST cube lacks 74 wavelengths supplied for the fit; uncertainty and quality planes also need alignment. The published ratio is not re-estimated.
 - [Can the full Europa water-line window be replayed?](europa-keck-window-audit/): the released reduced Keck spectrum cuts off one of the seven candidate lines near its peak, before the figure's published high-wavenumber window.
 - [GW231123 lensing background audit](gw231123-background-audit/): five simulations exceeded the documented network cutoff, including four of the nine largest background values; released scripts also used a different threshold than the paper.
 
