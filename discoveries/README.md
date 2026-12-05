@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [GW231123 lensing background audit](gw231123-background-audit/): five simulations exceeded the documented network cutoff, including four of the nine largest background values; released scripts also used a different threshold than the paper.
+
 - [Does the energy budget close in these solar-core models?](solar-screening-energy-budget/): four screening-off runs fall about 3.5–4.0% short of their reported brightness in a steady-burning check. Not a new estimate of the Sun’s composition.
 
 - [Does the late semaglutide result in Alzheimer’s reproduce?](evoke-week130-replay/): the reanalysis abstract names a different trial from its figure and the printed standard errors do not reproduce its test. The planned trial results are unchanged.
