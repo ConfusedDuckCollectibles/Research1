@@ -2,6 +2,7 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [What does AZUR-1 document two years after enrollment?](azur1-rectal-followup/): independent readings of its follow-up figure find at least 51 of 154 with a documented complete clinical response at 24 months. This is a minimum observed count, not a cure or survival estimate.
 - [Can the published DF2 Hubble curve reproduce its stated smoothing?](df2-hubble-smoothing/): the plotted star counts rule out the stated 0.4-magnitude Gaussian; this is not a new distance measurement.
 - [How much ice loss would explain the faint Mars south-polar radar echo?](mars-radar-round-trip/): using the measured round-trip time halves the published loss-tangent requirement for a high-permittivity bed. It does not establish liquid water.
 - [How much did Amazon water storage move global sea level in 2024–2026?](amazon-sea-level-swing/): the basin’s drought and recovery produced a roughly 3.4–4.1 mm swing between annual contributions, but its water loss was too small to explain the July–August 2026 rise.
