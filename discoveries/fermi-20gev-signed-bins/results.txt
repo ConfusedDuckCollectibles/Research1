@@ -1,0 +1,11 @@
+Two rows marked full/comparable although negative bins are absent from the fit:
+fig6/ours: omitted [0], standardized magnitudes 10.402035 ; extra signed-bin chi^2 >= 108.202332
+  bb: archived positive-only chi^2 83.075131; compatible-summary lower bound 191.277463
+  WW: archived positive-only chi^2 82.305269; compatible-summary lower bound 190.507601
+fig6/cholis_44c35636: omitted [0, 12], standardized magnitudes 4.131218, 0.025467 ; extra signed-bin chi^2 >= 17.067614
+  bb: archived positive-only chi^2 17.889741; compatible-summary lower bound 34.957355
+  WW: archived positive-only chi^2 15.637297; compatible-summary lower bound 32.704912
+
+Likelihood-gain rank among each set of 50 foreground-only realisations:
+fig6_chz|ours: data 927.25; 2/50 mock scores >= data; add-one rank 0.058824
+giem|chz: data 136.5; 25/50 mock scores >= data; add-one rank 0.509804
