@@ -2,6 +2,7 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Do the Thwaites projections match the released figure data?](thwaites-ridge-projection/): the 3 km scenario is 28% above the previous-model average, not 130%, and the released 1 km runs show nonzero ridge crossing. The 5 km doubling scenario is unchanged.
 - [What would reconcile Omega Centauri’s fast stars with a 6,000-solar-mass black hole?](omega-centauri-escape-budget/): the nominal observations require a background escape speed of 73.44 km/s in the projected binding check, rather than 68.2 km/s. Measurement uncertainty can close the gap.
 - [What does AZUR-1 document two years after enrollment?](azur1-rectal-followup/): independent readings of its follow-up figure find at least 51 of 154 with a documented complete clinical response at 24 months. This is a minimum observed count, not a cure or survival estimate.
 - [Can the published DF2 Hubble curve reproduce its stated smoothing?](df2-hubble-smoothing/): the plotted star counts rule out the stated 0.4-magnitude Gaussian; this is not a new distance measurement.

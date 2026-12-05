@@ -1,0 +1,15 @@
+# What the Thwaites source data say about retreat and sea-level rise
+
+Two comparisons in [Poinelli et al., Nature Communications (2026)](https://doi.org/10.1038/s41467-026-77976-1) do not match the accompanying source data. The differences affect the interpretation of the model, **not the measured retreat of Thwaites Glacier**.
+
+1. **The 3 km scenario is 28% above the previous-model average, not 130%.** The source data for Figure 4b put the model at 19.426 mm of global sea-level contribution by 2100 and the ISMIP6 comparison mean at 15.199 mm. The increase is 27.8%. The paper's 130% figure is closer to comparing against its own 0 km simulation, 8.263 mm (+135.1%). The 5 km scenario still gives almost exactly twice the ISMIP6 comparison mean: 30.154 mm (+98.4%). The audit does not overturn that headline scenario.
+2. **The 1 km runs are not all pinned at the ridge through 2100 in the released data.** The article text says the 0 and 1 km cases do not cross Mouginot Ridge by 2100, regardless of melt rate. The Figure 5 source sheet agrees for 0 km, but the 1 km series first records a crossing in 2032 and ends at 6/15 in 2099 and 7/15 in 2100. The published curve for 1 km, identified by matching its color to the panel-a legend, also ends well above zero (about 0.425 as drawn rather than the raw 7/15). We did not trace the cause of the difference between the plotted endpoint and the source sheet. A differently selected set of runs might give a different result; the audit is about the stated all-melt-rates comparison.
+
+## A separate check using the observed pinned state
+
+The glacier was reported as still pinned at Mouginot Ridge in the historical reconstruction. The Figure 5 source data count some crossings before the end of that reconstruction. For the 4, 5 and 6 km cases, the released all-rate ensemble counts 9 of 15 crossings by 2100 in each case. It already counts 5, 3 and 5 by 2023, respectively. Keeping only runs not recorded as having crossed by 2023 changes those **within-grid fractions** to 4/10, 6/12 and 4/10 (40%, 50%, 40%). This simple filter does not use the study's Bayesian weights or other historical constraints. Neither fraction is a revised real-world probability, and there is no new estimate of when the glacier will unpin.
+
+## Replay and sources
+
+- Figure 4b and Figure 5 sheets of the paper's Source Data workbook, `41467_2026_77976_MOESM3_ESM.xlsx`. Obtain it from the [paper's source-data section](https://www.nature.com/articles/s41467-026-77976-1) or the [Europe PMC supplementary archive](https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13658800/supplementaryFiles). Workbook SHA-256: `6ce679fd254b49c95103ef334b6dee4275129b29253c4506bc27a39b602fe75e`.
+- Run `python replay.py path/to/workbook.xlsx`. It reads the underlying spreadsheet XML with Python's standard library and checks the counts and ratios. A separate OpenPyXL extraction produced the same values. The visible curve was checked separately using the [published PDF](https://www.nature.com/articles/s41467-026-77976-1.pdf), Figure 5.
