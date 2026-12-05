@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Can the published Rosetta isotope table be rebuilt from its supplement?](rosina-67p-isotope-replay/): the 442 released rows reproduce the reported errors of the means, but not the three isotope-ratio means. Not a new measurement of comet 67P.
+
 - [Do a lecanemab regulatory figure and its event table agree?](clarity-ad-global-cdr-figure-audit/): the German submission’s plotted risk sets and curves require at least 153 and 223 progression events; the corresponding table lists 123 and 173. The trial’s main result uses a different measure.
 
 - [Which PEPPER participants could receive any of the three treatments?](pepper-common-eligibility/): the published tables recover a shared group of 10,431; clot and safety counts still do not identify which arm had fewer people with either outcome.
