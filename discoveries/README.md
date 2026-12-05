@@ -2,6 +2,7 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Can the full Europa water-line window be replayed?](europa-keck-window-audit/): the released reduced Keck spectrum cuts off one of the seven candidate lines near its peak, before the figure's published high-wavenumber window.
 - [GW231123 lensing background audit](gw231123-background-audit/): five simulations exceeded the documented network cutoff, including four of the nine largest background values; released scripts also used a different threshold than the paper.
 
 - [Does the energy budget close in these solar-core models?](solar-screening-energy-budget/): four screening-off runs fall about 3.5–4.0% short of their reported brightness in a steady-burning check. Not a new estimate of the Sun’s composition.
