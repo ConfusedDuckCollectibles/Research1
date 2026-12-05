@@ -1,0 +1,6 @@
+axis 2264.8992470686803 3848.9400991838784 -0.0010481391058016645 2.969677768045171
+plateau_x week=253.621 S(before)=0.513888 S(after)=0.343041 ratio=0.667541
+plateau_y week=253.621 S(before)=0.514412 S(after)=0.343041 ratio=0.666861
+S(192 weeks): early 0.51389, delayed 0.29465; descriptive difference 0.21924
+Non-additive rows (arm, week, printed overall, slow, fast, subgroup sum): [('delayed', 26, 36, 19, 13, 32), ('delayed', 156, 9, 11, 3, 14), ('early', 78, 47, 31, 23, 54)]
+Median without 253.6-week final event, holding preceding curve and all other observations fixed: not reached.
