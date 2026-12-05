@@ -2,6 +2,7 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Can the DESI scalar example roll from its printed starting point?](desi-hilltop-initial-displacement/): an exact growth bound rules out the stated starting displacement for the stated best-fit trajectory; the observational posterior was not recalculated.
 - [Two viable clocks for the white dwarf HS 0209+0832](hs0209-tess-period-aliases/): four public TESS sectors reproduce 4.399 days but also support a separate 4.374-day alias in the nominal one-unit fit set. This is a timing ambiguity, not a verdict on the planet candidate.
 - [Do the Thwaites projections match the released figure data?](thwaites-ridge-projection/): the 3 km scenario is 28% above the previous-model average, not 130%, and the released 1 km runs show nonzero ridge crossing. The 5 km doubling scenario is unchanged.
 - [What would reconcile Omega Centauri’s fast stars with a 6,000-solar-mass black hole?](omega-centauri-escape-budget/): the nominal observations require a background escape speed of 73.44 km/s in the projected binding check, rather than 68.2 km/s. Measurement uncertainty can close the gap.
