@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Does the energy budget close in these solar-core models?](solar-screening-energy-budget/): four screening-off runs fall about 3.5–4.0% short of their reported brightness in a steady-burning check. Not a new estimate of the Sun’s composition.
+
 - [Does the late semaglutide result in Alzheimer’s reproduce?](evoke-week130-replay/): the reanalysis abstract names a different trial from its figure and the printed standard errors do not reproduce its test. The planned trial results are unchanged.
 
 - [Can the published Rosetta isotope table be rebuilt from its supplement?](rosina-67p-isotope-replay/): the 442 released rows reproduce the reported errors of the means, but not the three isotope-ratio means. Not a new measurement of comet 67P.
