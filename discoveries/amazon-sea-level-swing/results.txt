@@ -1,0 +1,30 @@
+input basins.json 6d7f997cfdcf8c9ef93fff58839549f51f68829330fe0e7e65d39a8b4bca105f
+input TWS_COSTG_0200_leakage_rivbas_Amazonas_0001.csv 2fc42154aabb99daccbaf1d65d0d644efcf08e361e7af6af1150956cc46819a2
+input TWS_COSTG_0200_tws_rivbas_Amazonas_0001.csv ece2e29b98241a78d4a328949e18d4e0f6d0b63156be1b4893c76c62ff2c87ac
+input TWS_GFZOP_0600_leakage_rivbas_Amazonas_0006.csv 69241ebdeb6f96732f53fe92c268c128e11c5443661889c4644770b0c1ab47dc
+input TWS_GFZOP_0600_tws_rivbas_Amazonas_0006.csv 70ed44495b1dc8a9269404bf8cd70c49727d229e94b84e7a31743587db6c771f
+input aviso_raw.txt 936bf5941b20eca93ba9328ca49cfe1cf6d4ba72c0ac5e2f909df0a401261193
+input nasa_mirror.txt 3b763937ee01094bd71fccea8f500bfd48bbbdfa79eec21c46d30ff1a2c29204
+Area km² 5891583.769 5891869.542
+COST-G raw annual cm -3.311 -12.524 0.69 baseline cm -0.087 sea level terms 2024, 2025 and slowdown, mm 1.504 -2.157 3.66 raw formal sigma upper 0.3
+2026 minus 2025 months [1, 2, 3, 4, 5, 6] sea level term mm -0.012
+2026 minus 2025 months [7] sea level term mm 0.461
+COST-G less leakage annual cm -5.481 -15.543 -0.595 baseline cm -0.256 sea level terms 2024, 2025 and slowdown, mm 1.642 -2.44 4.082 raw formal sigma upper 0.3
+2026 minus 2025 months [1, 2, 3, 4, 5, 6] sea level term mm -0.178
+2026 minus 2025 months [7] sea level term mm 0.397
+GFZ raw annual cm -2.371 -11.72 -0.023 baseline cm 0.204 sea level terms 2024, 2025 and slowdown, mm 1.526 -1.909 3.435 raw formal sigma upper 0.588
+2026 minus 2025 months [1, 2, 3, 4, 5, 6] sea level term mm 0.088
+2026 minus 2025 months [7] sea level term mm 0.359
+2026 minus 2025 months [7, 8] sea level term mm 0.281
+GFZ less leakage annual cm -5.053 -16.302 -2.436 baseline cm -0.112 sea level terms 2024, 2025 and slowdown, mm 1.836 -2.263 4.099 raw formal sigma upper 0.588
+2026 minus 2025 months [1, 2, 3, 4, 5, 6] sea level term mm -0.173
+2026 minus 2025 months [7] sea level term mm -0.109
+2026 minus 2025 months [7, 8] sea level term mm 0.023
+AVISO global 2024, 2025 and slowdown, mm 3.319 0.61 2.709
+AVISO 2026 minus 2025 months [1, 2, 3, 4, 5, 6] 3.051
+AVISO 2026 minus 2025 months [7] 8.134
+AVISO 2026 minus 2025 months [7, 8] 7.989
+NASA global 2024, 2025 and slowdown, mm 3.627 0.314 3.313
+NASA 2026 minus 2025 months [1, 2, 3, 4, 5, 6] 3.363
+NASA 2026 minus 2025 months [7] 6.888
+NASA 2026 minus 2025 months [7, 8] 7.505
