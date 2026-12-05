@@ -2,6 +2,7 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [How much ice loss would explain the faint Mars south-polar radar echo?](mars-radar-round-trip/): using the measured round-trip time halves the published loss-tangent requirement for a high-permittivity bed. It does not establish liquid water.
 - [How much did Amazon water storage move global sea level in 2024–2026?](amazon-sea-level-swing/): the basin’s drought and recovery produced a roughly 3.4–4.1 mm swing between annual contributions, but its water loss was too small to explain the July–August 2026 rise.
 - [Which bins went into the 20 GeV dark-matter spectrum fit?](fermi-20gev-signed-bins/): retaining negative halo coefficients substantially worsens the full-spectrum fit; the high-energy feature itself is unchanged.
 - [Which signals repeat across the new early quasar’s JWST exposures?](euclid-j1504-slit-audit/): the magnesium absorber wavelength repeats, but the two line depths reverse order between slit averages. The ultraviolet brightness is consistent after correcting the grating attribution.
