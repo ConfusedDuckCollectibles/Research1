@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Antarctic ice-loss calibration quotes a two-sigma satellite interval](antarctic-ice-loss-calibration-width/): independently read back the source tables and quantified the difference in the likelihood as written, without changing the projection.
+
 - [Most of the plotted fast-radio-burst dark-energy posterior is outside its emulator’s training box](frb-emulator-training-range/): two independent figure readbacks establish a conservative 58.37% lower bound without refitting the cosmology.
 
 - [Gaia’s Proxima wobble does not favor the 2020 imaging candidate](gaia-dr4-proxima-imaging-readback/): a direct position comparison and a signed fit to reconstructed DR4 plots test the old identification without ruling out another companion.

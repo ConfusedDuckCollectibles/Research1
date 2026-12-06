@@ -1,0 +1,9 @@
+King supplementary pages: [4, 5, 6]
+Two PDF readers agree. Raw central, raw 2 sigma, adjusted central, adjusted 2 sigma, in Gt/year:
+1 -158.2 13.6 -90.3 32.3
+2 -158.2 13.6 -60.9 33.5
+3 -158.2 13.6 -158.2 6.7
+Lin printed Equation 11 interpretation sigma=0.04000000 mm/yr; relative likelihood at 0.08 mm/yr off its own center: 0.135335283
+King Table 1 raw, converted 1 sigma sigma=0.01873278 mm/yr; relative likelihood at 0.08 mm/yr off its own center: 0.000109568357
+King Table 3 adjusted, converted 1 sigma sigma=0.00922865 mm/yr; relative likelihood at 0.08 mm/yr off its own center: 4.81214027e-17
+King Table 1 remove index trends, converted 1 sigma sigma=0.04449036 mm/yr; relative likelihood at 0.08 mm/yr off its own center: 0.198561169
