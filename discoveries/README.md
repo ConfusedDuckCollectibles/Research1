@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [How much of KELT-20b’s iron-line shift can rotation explain?](kelt20b-rotational-span/): opposite-limb weighting can nearly account for the same-element shift, but requires extreme separation at the central values.
+
 - [A sharper Lorenz-96 forecast can have a worse causal response](lorenz96-sparse-intervention/): paired perturbations recover the mean response in a coarse surrogate, at a measured cost to ordinary one-step prediction.
 
 - [When do aerosol plumes double modeled cloud cooling?](aerosol-plume-cooling-overlap/): Figure 3 and Equation 2 replay the near-coast scenario and expose the unmeasured overlap behind the estimate.
