@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [What drives Gaia’s dormant-black-hole origin inference?](gaia-bh-formation-odds/): recovered 24 individual likelihood ratios from the published figures; both channels survive single deletions, but two influential omissions weaken the evidence.
+
 - [Rechecking the Antarctic sea-ice and ocean-salinity breakpoints](aaiw-pettitt-breakpoint/): the published change-point routine used the wrong statistic. An independent sea-ice series still shows a break around early 2016.
 
 - [Antarctic ice-loss calibration quotes a two-sigma satellite interval](antarctic-ice-loss-calibration-width/): independently read back the source tables and quantified the difference in the likelihood as written, without changing the projection.
