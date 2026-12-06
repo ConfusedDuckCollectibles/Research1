@@ -1,0 +1,16 @@
+Plot, data, background, background from data/ratio, stacked extra, B vs printed
+fig_04        32786.26  29328.66  29328.42  3916.19  +541.76
+fig_02        32775.29  27689.08  27687.93  3914.65 -1097.82
+figaux_06f    32786.66  27549.27  27548.42  3915.94 -1237.63
+figaux_06a    32784.39  27477.50  27476.55  3914.11 -1309.40
+figaux_06b    32779.21  27491.48  27490.47  3916.62 -1295.42
+figaux_06c    32788.54  27478.38  27477.30  3916.39 -1308.52
+figaux_06d    32788.25  27488.96  27487.87  3916.51 -1297.94
+figaux_06e    32783.88  27580.68  27579.02  3915.32 -1206.22
+Sphericity-D shape comparisons after separately scaling each shape to unit area
+fig_02 data fraction D>=0.5 0.1520848934175866 fraction D>=0.7 0.04606561986226046
+fig_02 bkg fraction D>=0.5 0.13768218769113974 fraction D>=0.7 0.03917727260458596
+fig_02 sig fraction D>=0.5 0.260122484298521 fraction D>=0.7 0.09336540919857704
+figaux_06f data fraction D>=0.5 0.15207158161781803 fraction D>=0.7 0.04605976967719062
+figaux_06f bkg fraction D>=0.5 0.13885038425848542 fraction D>=0.7 0.039507254589244784
+figaux_06f sig fraction D>=0.5 0.26011889318536147 fraction D>=0.7 0.09334828746477998

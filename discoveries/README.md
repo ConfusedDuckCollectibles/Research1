@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [ATLAS instanton-search background totals differ across public plots](atlas-instanton-background-readback/): independent vector readbacks quantify the gap between the classifier and event-shape plots. The likelihood was not refit.
+
 - [Gaia DR4 detects unexpected motion in a wide-binary gravity test](gaia-dr4-wide-binary-acceleration/): one of the two pairs driving a reported gravity anomaly has a star with sky acceleration about 13,100 times the visible wide companion’s Newtonian ceiling. No revised gravity fit.
 - [The exact genus-4 point maximum over F₁₉](genus4-f19-maximum/): rules out 49 and 50, closing the published 48–50 range. Includes the proof, exact enumerations and separate replay implementations; not externally peer reviewed.
 - [Is Abell 2744 simulated shear scaled in the right order?](a2744-reduced-shear-redshift/): the public code rescales after a nonlinear division; a fixed-input replay finds a 75% difference in one example. The dark-matter inference was not recomputed.
