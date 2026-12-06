@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Rechecking the Antarctic sea-ice and ocean-salinity breakpoints](aaiw-pettitt-breakpoint/): the published change-point routine used the wrong statistic. An independent sea-ice series still shows a break around early 2016.
+
 - [Antarctic ice-loss calibration quotes a two-sigma satellite interval](antarctic-ice-loss-calibration-width/): independently read back the source tables and quantified the difference in the likelihood as written, without changing the projection.
 
 - [Most of the plotted fast-radio-burst dark-energy posterior is outside its emulator’s training box](frb-emulator-training-range/): two independent figure readbacks establish a conservative 58.37% lower bound without refitting the cosmology.
