@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [When do aerosol plumes double modeled cloud cooling?](aerosol-plume-cooling-overlap/): Figure 3 and Equation 2 replay the near-coast scenario and expose the unmeasured overlap behind the estimate.
+
 - [Rechecking a millennial solar-irradiance estimate with JPL Horizons](solar-irradiance-horizons/): actual annual orbital-only flux changes by −0.01505 W/m² from 1700 to 2700, not +7 W/m².
 
 - [What drives Gaia’s dormant-black-hole origin inference?](gaia-bh-formation-odds/): recovered 24 individual likelihood ratios from the published figures; both channels survive single deletions, but two influential omissions weaken the evidence.
