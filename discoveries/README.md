@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Does extra pressure always favor ferric iron in a deep magma ocean?](rocky-mantle-redox-pressure/): two published fits disagree on the direction of the isolated pressure effect at sub-Neptune model depths.
+
 - [How much of KELT-20b’s iron-line shift can rotation explain?](kelt20b-rotational-span/): opposite-limb weighting can nearly account for the same-element shift, but requires extreme separation at the central values.
 
 - [A sharper Lorenz-96 forecast can have a worse causal response](lorenz96-sparse-intervention/): paired perturbations recover the mean response in a coarse surrogate, at a measured cost to ordinary one-step prediction.
