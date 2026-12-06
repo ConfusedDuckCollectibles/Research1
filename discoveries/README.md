@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [How much of the BAO reciprocity bound comes from interpolation?](bao-reciprocity-interval/): a calibration-free interval test separates assumptions about expansion between observed redshifts from the DESI measurements.
+
 - [Does extra pressure always favor ferric iron in a deep magma ocean?](rocky-mantle-redox-pressure/): two published fits disagree on the direction of the isolated pressure effect at sub-Neptune model depths.
 
 - [How much of KELT-20b’s iron-line shift can rotation explain?](kelt20b-rotational-span/): opposite-limb weighting can nearly account for the same-element shift, but requires extreme separation at the central values.
