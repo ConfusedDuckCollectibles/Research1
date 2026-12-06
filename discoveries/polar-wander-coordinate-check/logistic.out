@@ -1,0 +1,12 @@
+logistic 20 1622 272.97 153.869 released grid (273, np.float64(153.8694074074583))
+holdout 0 [(0, np.int64(70), np.float64(-21.69)), (1, np.int64(210), np.float64(10.32)), (2, np.int64(210), np.float64(24.01)), (3, np.int64(578), np.float64(36.21)), (4, np.int64(323), np.float64(8.84)), (5, np.int64(231), np.float64(9.43))] sum 67.12
+holdout 30 [(0, np.int64(130), np.float64(9.44)), (1, np.int64(81), np.float64(-15.49)), (2, np.int64(293), np.float64(27.73)), (3, np.int64(292), np.float64(43.58)), (4, np.int64(495), np.float64(0.27)), (5, np.int64(331), np.float64(9.98))] sum 75.51
+logistic 90 2329 57.3 311.245 released grid (57, np.float64(311.23820889881245))
+holdout 0 [(0, np.int64(33), np.float64(5.5)), (1, np.int64(322), np.float64(50.23)), (2, np.int64(663), np.float64(97.83)), (3, np.int64(798), np.float64(0.85)), (4, np.int64(368), np.float64(-21.78)), (5, np.int64(145), np.float64(-25.06))] sum 107.57
+holdout 30 [(0, np.int64(64), np.float64(1.78)), (1, np.int64(70), np.float64(0.18)), (2, np.int64(702), np.float64(81.43)), (3, np.int64(668), np.float64(11.54)), (4, np.int64(555), np.float64(-26.56)), (5, np.int64(270), np.float64(-55.27))] sum 13.1
+logistic 140 2724 237.83 578.634 released grid (238, np.float64(578.6276172034768))
+holdout 0 [(2, np.int64(790), np.float64(22.67)), (3, np.int64(1065), np.float64(153.74)), (4, np.int64(462), np.float64(-15.39)), (5, np.int64(407), np.float64(103.57))] sum 264.59
+holdout 30 [(0, np.int64(34), np.float64(16.22)), (2, np.int64(269), np.float64(-28.13)), (3, np.int64(932), np.float64(124.37)), (4, np.int64(897), np.float64(-49.16)), (5, np.int64(592), np.float64(75.92))] sum 139.22
+logistic 190 1506 110.82 144.351 released grid (111, np.float64(144.35029937607624))
+holdout 0 [(0, np.int64(22), np.float64(-10.02)), (1, np.int64(89), np.float64(-35.1)), (2, np.int64(222), np.float64(7.3)), (3, np.int64(826), np.float64(-16.59)), (4, np.int64(239), np.float64(14.7)), (5, np.int64(108), np.float64(-29.16))] sum -68.87
+holdout 30 [(0, np.int64(32), np.float64(7.33)), (1, np.int64(73), np.float64(-36.79)), (2, np.int64(139), np.float64(-11.75)), (3, np.int64(416), np.float64(29.27)), (4, np.int64(690), np.float64(-17.91)), (5, np.int64(156), np.float64(-43.63))] sum -73.48

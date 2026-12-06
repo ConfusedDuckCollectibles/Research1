@@ -1,0 +1,2 @@
+190 2 False DBSCAN 45 effective 12.62 max 329 stat 144.351 p 0.04417866731754943 exceed 180
+190 2 True DBSCAN 44 effective 12.04 max 329 stat 162.122 p 0.031974615572370024 exceed 130
