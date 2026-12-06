@@ -1,0 +1,270 @@
+[
+  {
+    "product": "ceffyl_data/30f_fs{hd}_ceffyl",
+    "dropped": [],
+    "released": {
+      "smbhb_pl": 0.0,
+      "smbhb_pl_free": 5.712180207970803,
+      "smbhb_env": 3.872877520490249,
+      "cosmic_strings": 0.4000880693445623,
+      "phase_transition": 4.91406614890866
+    },
+    "fixed": null
+  },
+  {
+    "product": "ceffyl_data/30f_fs{hd}_ceffyl",
+    "dropped": [
+      0
+    ],
+    "released": {
+      "smbhb_pl": 0.0,
+      "smbhb_pl_free": 3.6365733821858583,
+      "smbhb_env": 1.0563616003737053,
+      "cosmic_strings": -0.18904018002703538,
+      "phase_transition": 2.1275232582204353
+    },
+    "fixed": {
+      "smbhb_pl": 0.0,
+      "smbhb_pl_free": 2.4735609051625147,
+      "smbhb_env": 1.0532671497844603,
+      "cosmic_strings": -0.18981730308760802,
+      "phase_transition": 2.125482606278183
+    }
+  },
+  {
+    "product": "ceffyl_data/30f_fs{hd}_ceffyl",
+    "dropped": [
+      1
+    ],
+    "released": {
+      "smbhb_pl": 0.0,
+      "smbhb_pl_free": 6.1170858633734895,
+      "smbhb_env": 3.9073483182736624,
+      "cosmic_strings": 0.37025178762685584,
+      "phase_transition": 6.803717401347029
+    },
+    "fixed": null
+  },
+  {
+    "product": "ceffyl_data/30f_fs{hd}_ceffyl",
+    "dropped": [
+      0,
+      1
+    ],
+    "released": {
+      "smbhb_pl": 0.0,
+      "smbhb_pl_free": 4.046596761007592,
+      "smbhb_env": 0.8048220517926126,
+      "cosmic_strings": -0.08205655936060907,
+      "phase_transition": 3.784824788969189
+    },
+    "fixed": {
+      "smbhb_pl": 0.0,
+      "smbhb_pl_free": 2.261741640220535,
+      "smbhb_env": 0.8030134309275496,
+      "cosmic_strings": -0.08219637252278744,
+      "phase_transition": 3.7812770993698166
+    }
+  },
+  {
+    "product": "ceffyl_data/30f_fs{hd+mp+dp+cp}_ceffyl_hd-only",
+    "dropped": [],
+    "released": {
+      "smbhb_pl": 0.0,
+      "smbhb_pl_free": 2.1260008018117844,
+      "smbhb_env": 1.7229012233865575,
+      "cosmic_strings": -0.11388060469903394,
+      "phase_transition": 0.8919515785902234
+    },
+    "fixed": null
+  },
+  {
+    "product": "ceffyl_data/30f_fs{hd+mp+dp+cp}_ceffyl_hd-only",
+    "dropped": [
+      0
+    ],
+    "released": {
+      "smbhb_pl": 0.0,
+      "smbhb_pl_free": 0.7044223893618948,
+      "smbhb_env": 0.45802642345638844,
+      "cosmic_strings": -0.18153387450469438,
+      "phase_transition": -0.4656153655240445
+    },
+    "fixed": {
+      "smbhb_pl": 0.0,
+      "smbhb_pl_free": 0.43478615045714264,
+      "smbhb_env": 0.4573173402656323,
+      "cosmic_strings": -0.18154375909520581,
+      "phase_transition": -0.4672217235610674
+    }
+  },
+  {
+    "product": "ceffyl_data/30f_fs{hd+mp+dp+cp}_ceffyl_hd-only",
+    "dropped": [
+      1
+    ],
+    "released": {
+      "smbhb_pl": 0.0,
+      "smbhb_pl_free": 2.198582167934646,
+      "smbhb_env": 1.7585928934797153,
+      "cosmic_strings": -0.10533796207256785,
+      "phase_transition": 1.5560410103301336
+    },
+    "fixed": null
+  },
+  {
+    "product": "ceffyl_data/30f_fs{hd+mp+dp+cp}_ceffyl_hd-only",
+    "dropped": [
+      0,
+      1
+    ],
+    "released": {
+      "smbhb_pl": 0.0,
+      "smbhb_pl_free": 0.5912434273514435,
+      "smbhb_env": 0.24429066190008086,
+      "cosmic_strings": -0.09509400509963939,
+      "phase_transition": -0.003665052916261402
+    },
+    "fixed": {
+      "smbhb_pl": 0.0,
+      "smbhb_pl_free": 0.17286239220602795,
+      "smbhb_env": 0.24417269777005401,
+      "cosmic_strings": -0.09511559171276929,
+      "phase_transition": -0.0034015292843321276
+    }
+  },
+  {
+    "product": "v2/ceffyl_data/30f_fs{hd}_ceffyl",
+    "dropped": [],
+    "released": {
+      "smbhb_pl": 0.0,
+      "smbhb_pl_free": 50.41242642525556,
+      "smbhb_env": 48.08029528346349,
+      "cosmic_strings": 39.63649803164408,
+      "phase_transition": 46.08892504379824
+    },
+    "fixed": null
+  },
+  {
+    "product": "v2/ceffyl_data/30f_fs{hd}_ceffyl",
+    "dropped": [
+      0
+    ],
+    "released": {
+      "smbhb_pl": 0.0,
+      "smbhb_pl_free": 14.84726784775346,
+      "smbhb_env": 12.32335834365606,
+      "cosmic_strings": 8.965045822778727,
+      "phase_transition": 10.885499393912387
+    },
+    "fixed": {
+      "smbhb_pl": 0.0,
+      "smbhb_pl_free": 14.665723105998708,
+      "smbhb_env": 12.32700643734966,
+      "cosmic_strings": 8.981263240476604,
+      "phase_transition": 10.885028877994088
+    }
+  },
+  {
+    "product": "v2/ceffyl_data/30f_fs{hd}_ceffyl",
+    "dropped": [
+      1
+    ],
+    "released": {
+      "smbhb_pl": 0.0,
+      "smbhb_pl_free": 42.79881404129505,
+      "smbhb_env": 40.16148166296929,
+      "cosmic_strings": 33.49732042343095,
+      "phase_transition": 40.55777691560088
+    },
+    "fixed": null
+  },
+  {
+    "product": "v2/ceffyl_data/30f_fs{hd}_ceffyl",
+    "dropped": [
+      0,
+      1
+    ],
+    "released": {
+      "smbhb_pl": 0.0,
+      "smbhb_pl_free": 7.362560496894954,
+      "smbhb_env": 4.85229726957078,
+      "cosmic_strings": 3.3376180892260017,
+      "phase_transition": 5.969587519465058
+    },
+    "fixed": {
+      "smbhb_pl": 0.0,
+      "smbhb_pl_free": 7.055761433109712,
+      "smbhb_env": 4.8507014949337535,
+      "cosmic_strings": 3.348272792173013,
+      "phase_transition": 5.969452791375884
+    }
+  },
+  {
+    "product": "v2/ceffyl_data/30f_fs{hd+mp+dp+cp}_ceffyl_hd-only",
+    "dropped": [],
+    "released": {
+      "smbhb_pl": 0.0,
+      "smbhb_pl_free": 26.559894326078485,
+      "smbhb_env": 23.138210646693445,
+      "cosmic_strings": 15.104714452113917,
+      "phase_transition": 23.78080834237222
+    },
+    "fixed": null
+  },
+  {
+    "product": "v2/ceffyl_data/30f_fs{hd+mp+dp+cp}_ceffyl_hd-only",
+    "dropped": [
+      0
+    ],
+    "released": {
+      "smbhb_pl": 0.0,
+      "smbhb_pl_free": 17.079598926975667,
+      "smbhb_env": 13.835864341795176,
+      "cosmic_strings": 8.85603272690842,
+      "phase_transition": 14.912941253015381
+    },
+    "fixed": {
+      "smbhb_pl": 0.0,
+      "smbhb_pl_free": 17.036748753789116,
+      "smbhb_env": 13.838642264908676,
+      "cosmic_strings": 8.860913709302991,
+      "phase_transition": 14.911542196545565
+    }
+  },
+  {
+    "product": "v2/ceffyl_data/30f_fs{hd+mp+dp+cp}_ceffyl_hd-only",
+    "dropped": [
+      1
+    ],
+    "released": {
+      "smbhb_pl": 0.0,
+      "smbhb_pl_free": 17.54363917456415,
+      "smbhb_env": 14.088879183681257,
+      "cosmic_strings": 9.23828338153066,
+      "phase_transition": 15.623655119654739
+    },
+    "fixed": null
+  },
+  {
+    "product": "v2/ceffyl_data/30f_fs{hd+mp+dp+cp}_ceffyl_hd-only",
+    "dropped": [
+      0,
+      1
+    ],
+    "released": {
+      "smbhb_pl": 0.0,
+      "smbhb_pl_free": 8.138066180762607,
+      "smbhb_env": 4.702262087111247,
+      "cosmic_strings": 3.2928872807500866,
+      "phase_transition": 6.7198993652014245
+    },
+    "fixed": {
+      "smbhb_pl": 0.0,
+      "smbhb_pl_free": 8.093619710010769,
+      "smbhb_env": 4.702024733532985,
+      "cosmic_strings": 3.294608318380824,
+      "phase_transition": 6.717865964432658
+    }
+  }
+]

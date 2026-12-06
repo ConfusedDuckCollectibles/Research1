@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [What the corrected NANOGrav spectrum does to a phase-transition claim](nanograv-spectrum-version-check/): the tested phase-transition Bayes factor falls from about 136 to 2.64 under a matched comparison, and below 1 in the nuisance-component fit.
+
 - [A coordinate check for the early Jurassic polar-wander signal](polar-wander-coordinate-check/): correcting the released harmonic helper weakens one robustness check without undoing the separate logistic fit.
 
 - [How much of the BAO reciprocity bound comes from interpolation?](bao-reciprocity-interval/): a calibration-free interval test separates assumptions about expansion between observed redshifts from the DESI measurements.

@@ -1,0 +1,90 @@
+[
+  {
+    "prefix": "v2/ceffyl_data",
+    "product": "30f_fs{hd}_ceffyl",
+    "drop": [],
+    "n": 100,
+    "log_bayes_factors": [
+      0.0,
+      2.57729,
+      2.5883,
+      0.15607,
+      0.97142
+    ]
+  },
+  {
+    "prefix": "v2/ceffyl_data",
+    "product": "30f_fs{hd}_ceffyl",
+    "drop": [
+      0
+    ],
+    "n": 100,
+    "log_bayes_factors": [
+      0.0,
+      0.08808,
+      0.4915,
+      -0.20675,
+      -1.68574
+    ]
+  },
+  {
+    "prefix": "v2/ceffyl_data",
+    "product": "30f_fs{hd}_ceffyl",
+    "drop": [
+      0,
+      1
+    ],
+    "n": 100,
+    "log_bayes_factors": [
+      0.0,
+      -0.0489,
+      0.32285,
+      -0.18234,
+      -0.47268
+    ]
+  },
+  {
+    "prefix": "v2/ceffyl_data",
+    "product": "30f_fs{hd+mp+dp+cp}_ceffyl_hd-only",
+    "drop": [],
+    "n": 100,
+    "log_bayes_factors": [
+      0.0,
+      -0.64347,
+      0.41865,
+      -0.18497,
+      -0.8779
+    ]
+  },
+  {
+    "prefix": "v2/ceffyl_data",
+    "product": "30f_fs{hd+mp+dp+cp}_ceffyl_hd-only",
+    "drop": [
+      0
+    ],
+    "n": 100,
+    "log_bayes_factors": [
+      0.0,
+      -0.77375,
+      0.11132,
+      -0.10617,
+      -1.07465
+    ]
+  },
+  {
+    "prefix": "v2/ceffyl_data",
+    "product": "30f_fs{hd+mp+dp+cp}_ceffyl_hd-only",
+    "drop": [
+      0,
+      1
+    ],
+    "n": 100,
+    "log_bayes_factors": [
+      0.0,
+      -0.45957,
+      0.02476,
+      -0.04482,
+      -0.68999
+    ]
+  }
+]

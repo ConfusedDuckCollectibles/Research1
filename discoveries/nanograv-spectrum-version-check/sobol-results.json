@@ -1,0 +1,814 @@
+[
+  {
+    "version": "ceffyl_data",
+    "product": "30f_fs{hd}_ceffyl",
+    "drop": [],
+    "factors": {
+      "smbhb_pl": [
+        0.0,
+        0.0
+      ],
+      "smbhb_pl_free": [
+        5.712341826212622,
+        5.712180207970803
+      ],
+      "smbhb_env": [
+        3.8727910019330096,
+        3.872877520490249
+      ],
+      "cosmic_strings": [
+        0.40057000242497054,
+        0.4000880693445623
+      ],
+      "phase_transition": [
+        4.914184508532699,
+        4.91406614890866
+      ]
+    },
+    "off_grid": {
+      "smbhb_pl": {
+        "prior_fraction_below_some_bin": 0.0,
+        "posterior_mass_below_some_bin": 0.0
+      },
+      "smbhb_pl_free": {
+        "prior_fraction_below_some_bin": 0.0,
+        "posterior_mass_below_some_bin": 0.0
+      },
+      "smbhb_env": {
+        "prior_fraction_below_some_bin": 0.0,
+        "posterior_mass_below_some_bin": 0.0
+      },
+      "cosmic_strings": {
+        "prior_fraction_below_some_bin": 0.0,
+        "posterior_mass_below_some_bin": 0.0
+      },
+      "phase_transition": {
+        "prior_fraction_below_some_bin": 0.0,
+        "posterior_mass_below_some_bin": 0.0
+      }
+    }
+  },
+  {
+    "version": "ceffyl_data",
+    "product": "30f_fs{hd}_ceffyl",
+    "drop": [
+      0
+    ],
+    "factors": {
+      "smbhb_pl": [
+        0.0,
+        0.0
+      ],
+      "smbhb_pl_free": [
+        2.473867735913913,
+        2.4735609051625147
+      ],
+      "smbhb_env": [
+        1.0531401193576784,
+        1.0532671497844603
+      ],
+      "cosmic_strings": [
+        -0.1894977147285175,
+        -0.18981730308760802
+      ],
+      "phase_transition": [
+        2.125713071702478,
+        2.125482606278183
+      ]
+    },
+    "off_grid": {
+      "smbhb_pl": {
+        "prior_fraction_below_some_bin": 0.0,
+        "posterior_mass_below_some_bin": 0.0
+      },
+      "smbhb_pl_free": {
+        "prior_fraction_below_some_bin": 0.0,
+        "posterior_mass_below_some_bin": 0.0
+      },
+      "smbhb_env": {
+        "prior_fraction_below_some_bin": 0.0,
+        "posterior_mass_below_some_bin": 0.0
+      },
+      "cosmic_strings": {
+        "prior_fraction_below_some_bin": 0.0,
+        "posterior_mass_below_some_bin": 0.0
+      },
+      "phase_transition": {
+        "prior_fraction_below_some_bin": 0.0,
+        "posterior_mass_below_some_bin": 0.0
+      }
+    }
+  },
+  {
+    "version": "ceffyl_data",
+    "product": "30f_fs{hd}_ceffyl",
+    "drop": [
+      1
+    ],
+    "factors": {
+      "smbhb_pl": [
+        0.0,
+        0.0
+      ],
+      "smbhb_pl_free": [
+        6.117148551984755,
+        6.1170858633734895
+      ],
+      "smbhb_env": [
+        3.9072677732137606,
+        3.9073483182736624
+      ],
+      "cosmic_strings": [
+        0.3707112523353828,
+        0.37025178762685584
+      ],
+      "phase_transition": [
+        6.803801542927772,
+        6.803717401347029
+      ]
+    },
+    "off_grid": {
+      "smbhb_pl": {
+        "prior_fraction_below_some_bin": 0.0,
+        "posterior_mass_below_some_bin": 0.0
+      },
+      "smbhb_pl_free": {
+        "prior_fraction_below_some_bin": 0.0,
+        "posterior_mass_below_some_bin": 0.0
+      },
+      "smbhb_env": {
+        "prior_fraction_below_some_bin": 0.0,
+        "posterior_mass_below_some_bin": 0.0
+      },
+      "cosmic_strings": {
+        "prior_fraction_below_some_bin": 0.0,
+        "posterior_mass_below_some_bin": 0.0
+      },
+      "phase_transition": {
+        "prior_fraction_below_some_bin": 0.0,
+        "posterior_mass_below_some_bin": 0.0
+      }
+    }
+  },
+  {
+    "version": "ceffyl_data",
+    "product": "30f_fs{hd}_ceffyl",
+    "drop": [
+      0,
+      1
+    ],
+    "factors": {
+      "smbhb_pl": [
+        0.0,
+        0.0
+      ],
+      "smbhb_pl_free": [
+        2.262017810228812,
+        2.261741640220535
+      ],
+      "smbhb_env": [
+        0.8029654448677945,
+        0.8030134309275496
+      ],
+      "cosmic_strings": [
+        -0.08213067819956166,
+        -0.08219637252278744
+      ],
+      "phase_transition": [
+        3.7815271329090194,
+        3.7812770993698166
+      ]
+    },
+    "off_grid": {
+      "smbhb_pl": {
+        "prior_fraction_below_some_bin": 0.0,
+        "posterior_mass_below_some_bin": 0.0
+      },
+      "smbhb_pl_free": {
+        "prior_fraction_below_some_bin": 0.0,
+        "posterior_mass_below_some_bin": 0.0
+      },
+      "smbhb_env": {
+        "prior_fraction_below_some_bin": 0.0,
+        "posterior_mass_below_some_bin": 0.0
+      },
+      "cosmic_strings": {
+        "prior_fraction_below_some_bin": 0.0,
+        "posterior_mass_below_some_bin": 0.0
+      },
+      "phase_transition": {
+        "prior_fraction_below_some_bin": 0.0,
+        "posterior_mass_below_some_bin": 0.0
+      }
+    }
+  },
+  {
+    "version": "ceffyl_data",
+    "product": "30f_fs{hd+mp+dp+cp}_ceffyl_hd-only",
+    "drop": [],
+    "factors": {
+      "smbhb_pl": [
+        0.0,
+        0.0
+      ],
+      "smbhb_pl_free": [
+        2.126162012036474,
+        2.1260008018117844
+      ],
+      "smbhb_env": [
+        1.7228667406414786,
+        1.7229012233865575
+      ],
+      "cosmic_strings": [
+        -0.11385947429425869,
+        -0.11388060469903394
+      ],
+      "phase_transition": [
+        0.8921205933213088,
+        0.8919515785902234
+      ]
+    },
+    "off_grid": {
+      "smbhb_pl": {
+        "prior_fraction_below_some_bin": 0.0,
+        "posterior_mass_below_some_bin": 0.0
+      },
+      "smbhb_pl_free": {
+        "prior_fraction_below_some_bin": 0.0,
+        "posterior_mass_below_some_bin": 0.0
+      },
+      "smbhb_env": {
+        "prior_fraction_below_some_bin": 0.0,
+        "posterior_mass_below_some_bin": 0.0
+      },
+      "cosmic_strings": {
+        "prior_fraction_below_some_bin": 0.0,
+        "posterior_mass_below_some_bin": 0.0
+      },
+      "phase_transition": {
+        "prior_fraction_below_some_bin": 0.0,
+        "posterior_mass_below_some_bin": 0.0
+      }
+    }
+  },
+  {
+    "version": "ceffyl_data",
+    "product": "30f_fs{hd+mp+dp+cp}_ceffyl_hd-only",
+    "drop": [
+      0
+    ],
+    "factors": {
+      "smbhb_pl": [
+        0.0,
+        0.0
+      ],
+      "smbhb_pl_free": [
+        0.43491162490840907,
+        0.43478615045714264
+      ],
+      "smbhb_env": [
+        0.4573264870890199,
+        0.4573173402656323
+      ],
+      "cosmic_strings": [
+        -0.18143749889763683,
+        -0.18154375909520581
+      ],
+      "phase_transition": [
+        -0.4669879131145507,
+        -0.4672217235610674
+      ]
+    },
+    "off_grid": {
+      "smbhb_pl": {
+        "prior_fraction_below_some_bin": 0.0,
+        "posterior_mass_below_some_bin": 0.0
+      },
+      "smbhb_pl_free": {
+        "prior_fraction_below_some_bin": 0.0,
+        "posterior_mass_below_some_bin": 0.0
+      },
+      "smbhb_env": {
+        "prior_fraction_below_some_bin": 0.0,
+        "posterior_mass_below_some_bin": 0.0
+      },
+      "cosmic_strings": {
+        "prior_fraction_below_some_bin": 0.0,
+        "posterior_mass_below_some_bin": 0.0
+      },
+      "phase_transition": {
+        "prior_fraction_below_some_bin": 0.0,
+        "posterior_mass_below_some_bin": 0.0
+      }
+    }
+  },
+  {
+    "version": "ceffyl_data",
+    "product": "30f_fs{hd+mp+dp+cp}_ceffyl_hd-only",
+    "drop": [
+      1
+    ],
+    "factors": {
+      "smbhb_pl": [
+        0.0,
+        0.0
+      ],
+      "smbhb_pl_free": [
+        2.198693895296074,
+        2.198582167934646
+      ],
+      "smbhb_env": [
+        1.7585172176543153,
+        1.7585928934797153
+      ],
+      "cosmic_strings": [
+        -0.1053235225516147,
+        -0.10533796207256785
+      ],
+      "phase_transition": [
+        1.5561095755086143,
+        1.5560410103301336
+      ]
+    },
+    "off_grid": {
+      "smbhb_pl": {
+        "prior_fraction_below_some_bin": 0.0,
+        "posterior_mass_below_some_bin": 0.0
+      },
+      "smbhb_pl_free": {
+        "prior_fraction_below_some_bin": 0.0,
+        "posterior_mass_below_some_bin": 0.0
+      },
+      "smbhb_env": {
+        "prior_fraction_below_some_bin": 0.0,
+        "posterior_mass_below_some_bin": 0.0
+      },
+      "cosmic_strings": {
+        "prior_fraction_below_some_bin": 0.0,
+        "posterior_mass_below_some_bin": 0.0
+      },
+      "phase_transition": {
+        "prior_fraction_below_some_bin": 0.0,
+        "posterior_mass_below_some_bin": 0.0
+      }
+    }
+  },
+  {
+    "version": "ceffyl_data",
+    "product": "30f_fs{hd+mp+dp+cp}_ceffyl_hd-only",
+    "drop": [
+      0,
+      1
+    ],
+    "factors": {
+      "smbhb_pl": [
+        0.0,
+        0.0
+      ],
+      "smbhb_pl_free": [
+        0.17294515804482558,
+        0.17286239220602795
+      ],
+      "smbhb_env": [
+        0.24414241402342896,
+        0.24417269777005401
+      ],
+      "cosmic_strings": [
+        -0.09507152918881445,
+        -0.09511559171276929
+      ],
+      "phase_transition": [
+        -0.003338343878724004,
+        -0.0034015292843321276
+      ]
+    },
+    "off_grid": {
+      "smbhb_pl": {
+        "prior_fraction_below_some_bin": 0.0,
+        "posterior_mass_below_some_bin": 0.0
+      },
+      "smbhb_pl_free": {
+        "prior_fraction_below_some_bin": 0.0,
+        "posterior_mass_below_some_bin": 0.0
+      },
+      "smbhb_env": {
+        "prior_fraction_below_some_bin": 0.0,
+        "posterior_mass_below_some_bin": 0.0
+      },
+      "cosmic_strings": {
+        "prior_fraction_below_some_bin": 0.0,
+        "posterior_mass_below_some_bin": 0.0
+      },
+      "phase_transition": {
+        "prior_fraction_below_some_bin": 0.0,
+        "posterior_mass_below_some_bin": 0.0
+      }
+    }
+  },
+  {
+    "version": "v2/ceffyl_data",
+    "product": "30f_fs{hd}_ceffyl",
+    "drop": [],
+    "factors": {
+      "smbhb_pl": [
+        0.0,
+        0.0
+      ],
+      "smbhb_pl_free": [
+        2.5771743974780428,
+        2.577247080796221
+      ],
+      "smbhb_env": [
+        2.588609339664231,
+        2.5886011565239375
+      ],
+      "cosmic_strings": [
+        0.15581261618009634,
+        0.15582577538010156
+      ],
+      "phase_transition": [
+        0.9702999138801367,
+        0.9702211693521505
+      ]
+    },
+    "off_grid": {
+      "smbhb_pl": {
+        "prior_fraction_below_some_bin": 0.9099502563476562,
+        "posterior_mass_below_some_bin": 1.0000000000000018
+      },
+      "smbhb_pl_free": {
+        "prior_fraction_below_some_bin": 0.8706512451171875,
+        "posterior_mass_below_some_bin": 0.07020739267469465
+      },
+      "smbhb_env": {
+        "prior_fraction_below_some_bin": 0.9146804809570312,
+        "posterior_mass_below_some_bin": 0.9107434066029588
+      },
+      "cosmic_strings": {
+        "prior_fraction_below_some_bin": 0.9175262451171875,
+        "posterior_mass_below_some_bin": 0.9997808049939698
+      },
+      "phase_transition": {
+        "prior_fraction_below_some_bin": 0.8904342651367188,
+        "posterior_mass_below_some_bin": 0.9385341399585332
+      }
+    }
+  },
+  {
+    "version": "v2/ceffyl_data",
+    "product": "30f_fs{hd}_ceffyl",
+    "drop": [
+      0
+    ],
+    "factors": {
+      "smbhb_pl": [
+        0.0,
+        0.0
+      ],
+      "smbhb_pl_free": [
+        0.08794126765154076,
+        0.08799466147183388
+      ],
+      "smbhb_env": [
+        0.49186545715054564,
+        0.4918800015822118
+      ],
+      "cosmic_strings": [
+        -0.2068421711067856,
+        -0.20684384898471642
+      ],
+      "phase_transition": [
+        -1.6868636127393408,
+        -1.6869273781402168
+      ]
+    },
+    "off_grid": {
+      "smbhb_pl": {
+        "prior_fraction_below_some_bin": 0.9099502563476562,
+        "posterior_mass_below_some_bin": 0.9999996301285732
+      },
+      "smbhb_pl_free": {
+        "prior_fraction_below_some_bin": 0.8706512451171875,
+        "posterior_mass_below_some_bin": 0.20735979952402436
+      },
+      "smbhb_env": {
+        "prior_fraction_below_some_bin": 0.9146804809570312,
+        "posterior_mass_below_some_bin": 0.948948083017201
+      },
+      "cosmic_strings": {
+        "prior_fraction_below_some_bin": 0.9175262451171875,
+        "posterior_mass_below_some_bin": 0.9963791083016528
+      },
+      "phase_transition": {
+        "prior_fraction_below_some_bin": 0.8904342651367188,
+        "posterior_mass_below_some_bin": 0.8933476465864719
+      }
+    }
+  },
+  {
+    "version": "v2/ceffyl_data",
+    "product": "30f_fs{hd}_ceffyl",
+    "drop": [
+      1
+    ],
+    "factors": {
+      "smbhb_pl": [
+        0.0,
+        0.0
+      ],
+      "smbhb_pl_free": [
+        2.9137496816130852,
+        2.913801298745639
+      ],
+      "smbhb_env": [
+        2.6418386244488676,
+        2.6418291948174435
+      ],
+      "cosmic_strings": [
+        0.1504721595940186,
+        0.1504737923556263
+      ],
+      "phase_transition": [
+        2.005656417831444,
+        2.0056230434283204
+      ]
+    },
+    "off_grid": {
+      "smbhb_pl": {
+        "prior_fraction_below_some_bin": 0.9099502563476562,
+        "posterior_mass_below_some_bin": 1.0
+      },
+      "smbhb_pl_free": {
+        "prior_fraction_below_some_bin": 0.8706512451171875,
+        "posterior_mass_below_some_bin": 0.05786258615005457
+      },
+      "smbhb_env": {
+        "prior_fraction_below_some_bin": 0.9146804809570312,
+        "posterior_mass_below_some_bin": 0.9115122625035972
+      },
+      "cosmic_strings": {
+        "prior_fraction_below_some_bin": 0.9175262451171875,
+        "posterior_mass_below_some_bin": 0.9986356749223688
+      },
+      "phase_transition": {
+        "prior_fraction_below_some_bin": 0.8904342651367188,
+        "posterior_mass_below_some_bin": 0.7515384012564746
+      }
+    }
+  },
+  {
+    "version": "v2/ceffyl_data",
+    "product": "30f_fs{hd}_ceffyl",
+    "drop": [
+      0,
+      1
+    ],
+    "factors": {
+      "smbhb_pl": [
+        0.0,
+        0.0
+      ],
+      "smbhb_pl_free": [
+        -0.04908507918637994,
+        -0.04904723497801555
+      ],
+      "smbhb_env": [
+        0.3228653685101506,
+        0.32286889091740356
+      ],
+      "cosmic_strings": [
+        -0.1824496363117234,
+        -0.18245914635685168
+      ],
+      "phase_transition": [
+        -0.4724029518596762,
+        -0.47240819294985137
+      ]
+    },
+    "off_grid": {
+      "smbhb_pl": {
+        "prior_fraction_below_some_bin": 0.9099502563476562,
+        "posterior_mass_below_some_bin": 0.999354491491585
+      },
+      "smbhb_pl_free": {
+        "prior_fraction_below_some_bin": 0.8706512451171875,
+        "posterior_mass_below_some_bin": 0.2138904095184584
+      },
+      "smbhb_env": {
+        "prior_fraction_below_some_bin": 0.9146804809570312,
+        "posterior_mass_below_some_bin": 0.9402507080648612
+      },
+      "cosmic_strings": {
+        "prior_fraction_below_some_bin": 0.9175262451171875,
+        "posterior_mass_below_some_bin": 0.9779516629568
+      },
+      "phase_transition": {
+        "prior_fraction_below_some_bin": 0.8904342651367188,
+        "posterior_mass_below_some_bin": 0.5949054773382227
+      }
+    }
+  },
+  {
+    "version": "v2/ceffyl_data",
+    "product": "30f_fs{hd+mp+dp+cp}_ceffyl_hd-only",
+    "drop": [],
+    "factors": {
+      "smbhb_pl": [
+        0.0,
+        0.0
+      ],
+      "smbhb_pl_free": [
+        -0.6435054683494918,
+        -0.6435178873905478
+      ],
+      "smbhb_env": [
+        0.41823431686217916,
+        0.41823720091477945
+      ],
+      "cosmic_strings": [
+        -0.18498600062357795,
+        -0.18497564221349272
+      ],
+      "phase_transition": [
+        -0.8780822314214909,
+        -0.8780661004409058
+      ]
+    },
+    "off_grid": {
+      "smbhb_pl": {
+        "prior_fraction_below_some_bin": 0.9098052978515625,
+        "posterior_mass_below_some_bin": 0.999999999999373
+      },
+      "smbhb_pl_free": {
+        "prior_fraction_below_some_bin": 0.8705978393554688,
+        "posterior_mass_below_some_bin": 0.5904923833602121
+      },
+      "smbhb_env": {
+        "prior_fraction_below_some_bin": 0.9145889282226562,
+        "posterior_mass_below_some_bin": 0.9953743116491948
+      },
+      "cosmic_strings": {
+        "prior_fraction_below_some_bin": 0.9174118041992188,
+        "posterior_mass_below_some_bin": 0.9999972576755699
+      },
+      "phase_transition": {
+        "prior_fraction_below_some_bin": 0.890289306640625,
+        "posterior_mass_below_some_bin": 0.9678495097989677
+      }
+    }
+  },
+  {
+    "version": "v2/ceffyl_data",
+    "product": "30f_fs{hd+mp+dp+cp}_ceffyl_hd-only",
+    "drop": [
+      0
+    ],
+    "factors": {
+      "smbhb_pl": [
+        0.0,
+        0.0
+      ],
+      "smbhb_pl_free": [
+        -0.7738092830128345,
+        -0.7738114806952829
+      ],
+      "smbhb_env": [
+        0.11085714094618737,
+        0.11085177254156875
+      ],
+      "cosmic_strings": [
+        -0.10619960628881486,
+        -0.106193048608894
+      ],
+      "phase_transition": [
+        -1.0748036288225222,
+        -1.0747949881614538
+      ]
+    },
+    "off_grid": {
+      "smbhb_pl": {
+        "prior_fraction_below_some_bin": 0.9098052978515625,
+        "posterior_mass_below_some_bin": 0.9999999948898655
+      },
+      "smbhb_pl_free": {
+        "prior_fraction_below_some_bin": 0.8705978393554688,
+        "posterior_mass_below_some_bin": 0.7223855908666902
+      },
+      "smbhb_env": {
+        "prior_fraction_below_some_bin": 0.9145889282226562,
+        "posterior_mass_below_some_bin": 0.9953188581710605
+      },
+      "cosmic_strings": {
+        "prior_fraction_below_some_bin": 0.9174118041992188,
+        "posterior_mass_below_some_bin": 0.999959930396979
+      },
+      "phase_transition": {
+        "prior_fraction_below_some_bin": 0.890289306640625,
+        "posterior_mass_below_some_bin": 0.9552085817066517
+      }
+    }
+  },
+  {
+    "version": "v2/ceffyl_data",
+    "product": "30f_fs{hd+mp+dp+cp}_ceffyl_hd-only",
+    "drop": [
+      1
+    ],
+    "factors": {
+      "smbhb_pl": [
+        0.0,
+        0.0
+      ],
+      "smbhb_pl_free": [
+        -0.47919852034204524,
+        -0.4792028983781762
+      ],
+      "smbhb_env": [
+        0.35165510661095034,
+        0.3516600596854005
+      ],
+      "cosmic_strings": [
+        -0.15660970143944475,
+        -0.15660352798042787
+      ],
+      "phase_transition": [
+        -0.6209432501791934,
+        -0.6209333701784399
+      ]
+    },
+    "off_grid": {
+      "smbhb_pl": {
+        "prior_fraction_below_some_bin": 0.9098052978515625,
+        "posterior_mass_below_some_bin": 0.9999999952088849
+      },
+      "smbhb_pl_free": {
+        "prior_fraction_below_some_bin": 0.8705978393554688,
+        "posterior_mass_below_some_bin": 0.678138591687781
+      },
+      "smbhb_env": {
+        "prior_fraction_below_some_bin": 0.9145889282226562,
+        "posterior_mass_below_some_bin": 0.9955688646395621
+      },
+      "cosmic_strings": {
+        "prior_fraction_below_some_bin": 0.9174118041992188,
+        "posterior_mass_below_some_bin": 0.9999423942790134
+      },
+      "phase_transition": {
+        "prior_fraction_below_some_bin": 0.890289306640625,
+        "posterior_mass_below_some_bin": 0.9456259203841547
+      }
+    }
+  },
+  {
+    "version": "v2/ceffyl_data",
+    "product": "30f_fs{hd+mp+dp+cp}_ceffyl_hd-only",
+    "drop": [
+      0,
+      1
+    ],
+    "factors": {
+      "smbhb_pl": [
+        0.0,
+        0.0
+      ],
+      "smbhb_pl_free": [
+        -0.45960635750511436,
+        -0.4596009156891725
+      ],
+      "smbhb_env": [
+        0.024509556953400846,
+        0.02451405378702276
+      ],
+      "cosmic_strings": [
+        -0.04482357463540865,
+        -0.04482255689856984
+      ],
+      "phase_transition": [
+        -0.6900402748231009,
+        -0.690039932642879
+      ]
+    },
+    "off_grid": {
+      "smbhb_pl": {
+        "prior_fraction_below_some_bin": 0.9098052978515625,
+        "posterior_mass_below_some_bin": 0.9999635188789592
+      },
+      "smbhb_pl_free": {
+        "prior_fraction_below_some_bin": 0.8705978393554688,
+        "posterior_mass_below_some_bin": 0.8109043661448067
+      },
+      "smbhb_env": {
+        "prior_fraction_below_some_bin": 0.9145889282226562,
+        "posterior_mass_below_some_bin": 0.9960776485956648
+      },
+      "cosmic_strings": {
+        "prior_fraction_below_some_bin": 0.9174118041992188,
+        "posterior_mass_below_some_bin": 0.9989711471854091
+      },
+      "phase_transition": {
+        "prior_fraction_below_some_bin": 0.890289306640625,
+        "posterior_mass_below_some_bin": 0.9398439917752737
+      }
+    }
+  }
+]
