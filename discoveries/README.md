@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Gaia’s Proxima wobble does not favor the 2020 imaging candidate](gaia-dr4-proxima-imaging-readback/): a direct position comparison and a signed fit to reconstructed DR4 plots test the old identification without ruling out another companion.
+
 - [ATLAS instanton-search background totals differ across public plots](atlas-instanton-background-readback/): independent vector readbacks quantify the gap between the classifier and event-shape plots. The likelihood was not refit.
 
 - [Gaia DR4 detects unexpected motion in a wide-binary gravity test](gaia-dr4-wide-binary-acceleration/): one of the two pairs driving a reported gravity anomaly has a star with sky acceleration about 13,100 times the visible wide companion’s Newtonian ceiling. No revised gravity fit.
