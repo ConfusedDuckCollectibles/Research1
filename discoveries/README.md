@@ -2,6 +2,7 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [The exact genus-4 point maximum over F₁₉](genus4-f19-maximum/): rules out 49 and 50, closing the published 48–50 range. Includes the proof, exact enumerations and separate replay implementations; not externally peer reviewed.
 - [Is Abell 2744 simulated shear scaled in the right order?](a2744-reduced-shear-redshift/): the public code rescales after a nonlinear division; a fixed-input replay finds a 75% difference in one example. The dark-matter inference was not recomputed.
 - [Which depths did the published abyssal warming code integrate?](abyssal-warming-depth-boundary/): the acceleration includes an extra 500 dbar above the stated layer; the corrected global rate is not yet known.
 - [Does the Dome C Rayleigh number hold up at local air pressure?](dome-c-rayleigh-density/): measured pressure and modeled layer temperatures reduce the preprint’s plotted peak from about 7.3 to 4.3; rebuilding the printed equation gives 4.6. This does not rule out convection.
