@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Rechecking a millennial solar-irradiance estimate with JPL Horizons](solar-irradiance-horizons/): actual annual orbital-only flux changes by −0.01505 W/m² from 1700 to 2700, not +7 W/m².
+
 - [What drives Gaia’s dormant-black-hole origin inference?](gaia-bh-formation-odds/): recovered 24 individual likelihood ratios from the published figures; both channels survive single deletions, but two influential omissions weaken the evidence.
 
 - [Rechecking the Antarctic sea-ice and ocean-salinity breakpoints](aaiw-pettitt-breakpoint/): the published change-point routine used the wrong statistic. An independent sea-ice series still shows a break around early 2016.
