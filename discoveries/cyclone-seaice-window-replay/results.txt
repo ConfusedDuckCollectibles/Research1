@@ -1,0 +1,36 @@
+Totals across years, days 3/7/14: [[12.843258 20.867828 21.057122]
+ [14.333892 27.774958 26.270861]]
+Annual counts and totals (day 14):
+[[[ 93.         1.454018]
+  [ 93.         4.059934]
+  [ 54.         4.975323]
+  [111.         0.490778]
+  [ 81.         2.389376]
+  [ 95.        -3.390254]
+  [111.         2.822315]
+  [101.         3.997138]
+  [122.         1.548222]
+  [ 74.         2.710271]]
+
+ [[106.         3.91168 ]
+  [ 98.         4.078324]
+  [ 83.         2.461634]
+  [ 93.         2.38582 ]
+  [ 99.         1.489477]
+  [113.         1.844426]
+  [109.         1.507946]
+  [125.         1.731149]
+  [130.         0.303911]
+  [ 81.         6.556494]]]
+Storm counts: [ 935 1037]
+Count/composition then within-stratum: 3.20880662804077 2.0049323662142498
+Within stratum then composition: 2.837066464265094 2.3766725299899254
+Year-cluster leave one year from each decade: min/max delta -0.525889883356817 1.0983501861358447
+Year bootstrap block 1 earlier, later, delta: [0.594436 3.34451 ] [1.667914 3.753898] [-1.109338  2.370905] negative delta share 0.28717
+Year bootstrap block 2 earlier, later, delta: [0.754148 3.326121] [1.631796 3.799106] [-1.085584  2.279518] negative delta share 0.28147
+Year bootstrap block 3 earlier, later, delta: [0.752467 3.15443 ] [1.5949   3.823185] [-1.038686  2.314664] negative delta share 0.28634
+Paired day −7 to 0 and day 0 to 14, decade sums: [[14.98055   6.076572]
+ [ 9.466869 16.803991]]
+Finite paired events: [ 924 1034]
+Circular 3-year bootstrap, earlier, later, delta: [0.572756 2.402583] [0.259632 1.646234] [-1.70237   0.610916]
+Circular 3-year bootstrap, earlier, later, delta: [-0.446912  1.534872] [1.184593 2.309252] [-0.004344  2.229175]
