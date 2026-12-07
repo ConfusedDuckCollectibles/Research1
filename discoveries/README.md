@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [STAR-TREC’s early surgery difference is concentrated before surveillance](star-trec-phase-timing/): phase III shows a smaller difference, and adversarial missing outcomes cannot reverse the observed phase III contrast.
+
 - [SN Iax two-trend evidence shrinks after likelihood normalization](iax-width-likelihood/): correction removes the strong r-band information-criterion preference; the descriptive slopes remain opposite.
 
 - [Exact genus-four maxima at 193, 283, and 563](genus4-cm43-three-maxima/): explicit curves realize 300, 414, and 750 points and attain the general CM −43 upper bound.
