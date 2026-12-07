@@ -1,0 +1,32 @@
+year range 1979.0 2023.0
+Total: slope=-5.936202 P=7.5170924e-06
+No wet or dry: slope=-2.434483 P=0.0022017528
+Wet + dry: slope=-3.501719 P=7.1764797e-06
+Wet: slope=-1.277836 P=0.00035499093
+Dry: slope=-2.223883 P=0.00039309252
+Wet positive: slope=-0.029758 P=0.76090167
+Wet negative: slope=-1.248078 P=0.00016733128
+combined share 0.5898922128861993
+first-to-last event change -101.54725645899563 total change -236.15865904433846 share 0.42999590559129264
+start 1979 slope event & total [-3.50171919 -5.93620175] share 0.5898922128861994
+start 1985 slope event & total [-3.92888801 -6.012658  ] share 0.6534361363521932
+start 1990 slope event & total [-4.23206848 -6.30909026] share 0.6707890211795791
+start 1995 slope event & total [-4.46706381 -6.30200802] share 0.708831819595465
+start 2000 slope event & total [-3.79070602 -3.90930638] share 0.9696620458455226
+leave-one-year range (np.float64(0.5552353517191772), 2019) (np.float64(0.6234067481372196), 1983)
+HAC lag 0 joint Fieller interval [0.4476566 0.7532415]
+HAC lag 2 joint Fieller interval [0.49056539 0.71832763]
+HAC lag 4 joint Fieller interval [0.49338975 0.71596874]
+HAC lag 6 joint Fieller interval [0.49704014 0.72464687]
+paired residual bootstrap 3 share [0.49089907 0.72803286] nonnegative denominators 0
+paired residual bootstrap 5 share [0.49595624 0.71650128] nonnegative denominators 0
+paired residual bootstrap 8 share [0.49211172 0.72387492] nonnegative denominators 0
+wet zero-frequency years [] nonzero contribution then []
+wet 10 freq 11.6 18.7 rate 0.6817934761516751 -1.5931715996350102 freq component -3.2353923383658394 rate component -34.46572089816828
+wet 15 freq 11.333333333333334 19.0 rate 0.28951399598828625 -1.8789714473981114 freq component -6.09292023040433 rate component -32.88869589136037
+dry zero-frequency years [1994.] nonzero contribution then [0.]
+dry 10 freq 6.6 15.6 rate -2.0102974092424244 -5.513439587307693 freq component -33.85681648447553 rate component -38.88487817652448
+dry 15 freq 6.866666666666666 15.666666666666666 rate -2.096875055339806 -5.404447115080852 freq component -33.005817549850896 rate component -37.265311873082446
+2024 extension influence event linear extrapolation -138.12434229309292 slope per +100 Gt 0.27752081406105455
+2024 extension influence total linear extrapolation -172.95824195826572 slope per +100 Gt 0.27752081406105455
+historical paired 2024 replacement range (np.float64(0.5386153785082984), 2003) (np.float64(0.6318827368834891), 1983)
