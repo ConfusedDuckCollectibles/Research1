@@ -1,0 +1,5 @@
+Stage | printed total | sum rounded rows | volume-corrected total | same-RSS volume-corrected uncertainty (GtC)
+1 25.12 25.12 21.93 12.03
+2 66.26 66.27 56.16 18.86
+MIS 4 share of approximately 106 GtC: 62.51% -> 52.98%
+3 52.95 52.94 50.99 12.00

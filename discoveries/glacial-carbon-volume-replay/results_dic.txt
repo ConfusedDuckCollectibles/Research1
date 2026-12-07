@@ -1,0 +1,3 @@
+-3.8990 to -7.0891 for the row; total 21.93 GtC
+-12.3362 to -22.4294 for the row; total 56.17 GtC
+-2.3879 to -4.3416 for the row; total 51.00 GtC

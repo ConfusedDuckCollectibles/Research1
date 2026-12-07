@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [A North Atlantic depth interval changes the glacial carbon budget](glacial-carbon-volume-replay/): applying the paper’s stated midpoint rule reduces the MIS 4 estimate from 66.3 to 56.2 GtC, holding other inputs fixed.
+
 - [A shorter certificate for Erdős #708 with six moduli](erdos-708-six-short-certificate/): independently checks the previously claimed eight-position bound using interval maxima through 71 rather than 512, without scanning original interval starts. Does not settle the general problem.
 
 - [Greenland’s warm-extreme trend replays, but two dry-event slopes are mislabeled](greenland-warm-extremes-trend-replay/): the released series reproduce the 59% decomposition; Figure 3b’s slopes do not match its own fit, and gradual-change sensitivity checks do not establish discrete breaks.
