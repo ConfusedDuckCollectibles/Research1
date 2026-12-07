@@ -1,0 +1,2 @@
+R log marginal likelihood differences 0.9869 3.7734 heldout log-density differences -0.5774 2.8652 best future years [2027.5, 2028.5, 2027.5, 2027.5, 2028.5, 2027.5, 2027.5, 2028.5] information range 0.0148 0.1306
+Q log marginal likelihood differences 0.1491 1.149 heldout log-density differences -0.4648 0.7699 best future years [2027.5, 2028.5, 2027.5, 2028.5, 2028.5, 2027.5, 2028.5, 2028.5] information range 0.0088 0.0609

@@ -1,0 +1,4 @@
+sinusoid period and chi2: 11.377225 22.906632
+cone period and chi2: 11.272435 24.935084
+Published cone: max deviation from first-order sinusoid 0.153712 degree
+Conditional density agrees via independent formula: -27.62544756

@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [What would distinguish an M87 jet clock from a wobble?](m87-phase-coherence/): the released radio angles distinguish red noise more readily than finite coherence; next-epoch predictions overlap substantially.
+
 - [What survivor exposure can explain in ISCHEMIA-EXTEND](ischemia-competing-exposure/): equal noncardiovascular hazards cannot account for the 11-year point difference given the reported curves. This does not establish harm or a survival advantage.
 
 - [A lower bound of 153 for nine real separated subset sums](nine-real-subset-sums-153/): exact replay of all 45 root cases raises the published bound from 152 to 153. The optimum remains open in [153, 161].
