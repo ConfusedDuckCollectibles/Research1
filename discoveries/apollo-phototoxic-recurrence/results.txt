@@ -1,0 +1,15 @@
+Any reaction risk difference: -0.3014811275680841
+Dizziness risk difference: 0.38580984233158144
+Neither event counts: (22, 46) (30, 40) RD (-0.193024, 0.179408)
+Cap 1 difference (-0.301481, -0.301481) worst-case break-even dizziness/report unit 0.7814241486068112
+Cap 2 difference (-0.85571, -0.048614) worst-case break-even dizziness/report unit 0.1260061919504644
+Cap 3 difference (-1.409938, 0.193263) worst-case break-even dizziness/report unit -0.5009287925696595
+Cap 4 difference (-1.964166, 0.182394) worst-case break-even dizziness/report unit -0.4727554179566563
+Cap 5 difference (-2.203177, 0.171524) worst-case break-even dizziness/report unit -0.44458204334365325
+Cap 10 difference (-2.148232, 0.117176) worst-case break-even dizziness/report unit -0.30371517027863776
+Cap 180 difference (-1.73065, -1.73065) worst-case break-even dizziness/report unit 4.485758513931889
+Exact complete-randomization sharp-null sensitivity at cap one: 4.5934747632366875e-05
+Exact complete-randomization sharp-null sensitivity at cap two: min/max (2.2647090112752955e-11, 1, 52) (0.6836626905712181, 24, 1)
+Caps with always negative arm difference: [1, 2, 21]
+One-sided undercount tipping, participants and episodes: 28 158
+If all missed participants were dizzy, max overlap of recorded reactions+dizziness: 17
