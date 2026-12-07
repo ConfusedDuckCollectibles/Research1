@@ -27,7 +27,7 @@ Negative differences favor the split. The released deltas appear in the paper’
 - Varying the r cut from −15.50 to −14.50 in 0.25-mag steps leaves normalized ΔAICc at +1.12 to +2.21 and ΔBIC at −0.86 to +0.23. None reproduces the original strong preference.
 - Pearson correlations within the faint subgroup are −0.674 (r) and −0.686 (B) in the released inputs. Fixed-subgroup two-sided permutation p-values are 0.071 and 0.192. These are descriptive checks; they do not adjust for a searched cut or errors shared by peak and decline rate.
 
-Among 512 matched null draws per band, the raw-score bootstrap produced add-one tail probabilities 0.004 in r and 0.093 in B; the normalized-score bootstrap gave **0.090 in r** (44 of 499 eligible draws; Monte Carlo 95% interval 0.065–0.117) and **0.185 in B** (86 of 470; 0.149–0.221). The eligibility rule matches the released procedure: each side must have at least three points and the cut is reapplied to every draw. The published bootstrap was already a useful calibration of its chosen raw statistic; this check shows that the evidence is sensitive to using a proper predictive density instead. Neither calibration addresses unknown sample-selection effects.
+Among 2,048 matched null draws per band, the raw-score bootstrap produced add-one tail probabilities 0.0035 in r and 0.103 in B; the normalized-score bootstrap gave **0.107 in r** (211 of 1,988 eligible draws; Monte Carlo 95% interval 0.093–0.121) and **0.192 in B** (356 of 1,854; 0.174–0.211). The eligibility rule matches the released procedure: each side must have at least three points and the cut is reapplied to every draw. The published bootstrap was already a useful calibration of its chosen raw statistic; this check shows that the evidence is sensitive to using a proper predictive density instead. Neither calibration addresses unknown sample-selection effects.
 
 The analysis tests a proposed population pattern, not the Euclid progenitor brightness limit, spectra, or interpretation of the individual supernova. Measurement-error covariance, unobserved selection effects, and uncertainty about where to split remain outside this check. A pre-specified test on a larger, independent sample would be more informative.
 
@@ -43,5 +43,5 @@ sha256sum -c inputs.sha256
 OPENBLAS_NUM_THREADS=1 python audit.py
 OPENBLAS_NUM_THREADS=1 python audit.py --floor .05
 OPENBLAS_NUM_THREADS=1 python verify.py
-OPENBLAS_NUM_THREADS=1 python bootstrap.py --draws 512
+OPENBLAS_NUM_THREADS=1 python bootstrap.py --draws 2048
 ```
