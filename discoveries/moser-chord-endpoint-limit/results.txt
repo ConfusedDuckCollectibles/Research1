@@ -1,0 +1,4 @@
+Exact rational margin checks passed.
+Constant interval: [0.415391148, 0.707106781]
+R(0.945)=0.159037947 < 7/44
+3200 polygonal scaling and orthogonality checks passed.
