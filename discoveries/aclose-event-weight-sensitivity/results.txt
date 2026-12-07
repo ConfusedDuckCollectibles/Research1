@@ -1,0 +1,16 @@
+Clopidogrel monotherapy vs extended dual therapy: (1521, 20, 52, 8) (1521, 55, 16, 10)
+bleeding alone percent difference and CI (-2.18399, -3.22882, -1.13916) exact p 0.0000534
+ischemic composite alone percent difference and CI (2.24922, 1.25336, 3.24507) exact p 0.0000073
+both percent difference and CI (-0.12453, -0.64242, 0.39336) exact p 0.8140063
+higher weight sign reversal threshold = 56015/54494 = 1.027911330
+1 (-0.0593, -1.57311, 1.4545) exact p 1.0000000
+5/4 (0.47187, -1.25496, 2.1987) exact p 0.5955056
+3/2 (1.00304, -0.9536, 2.95968) exact p 0.3175453
+2 (2.06538, -0.38203, 4.5128) exact p 0.0992560
+3 (4.19007, 0.69917, 7.68097) exact p 0.0187064
+additive sign reversal threshold = 59209/54494 = 1.086523287
+1 (-0.18383, -1.9366, 1.56893) exact p 0.8890796
+5/4 (0.34734, -1.62597, 2.32064) exact p 0.7335499
+3/2 (0.87851, -1.32871, 3.08573) exact p 0.4384742
+2 (1.94085, -0.76027, 4.64197) exact p 0.1607592
+3 (4.06554, 0.32144, 7.80964) exact p 0.0335134
