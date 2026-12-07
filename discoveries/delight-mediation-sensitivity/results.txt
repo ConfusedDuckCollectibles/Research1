@@ -1,0 +1,9 @@
+12-week cognitive response: complete-case difference -3.633567 pp; randomized-denominator completion [-9.063880, 2.922188] pp.
+24-week re-randomized crude response (keep minus stop): -8.451258 pp.
+VAN-DAN: assignment–FC r=0.376339, reconstructed assignment–MoCA r=0.108411; path can be zero at residual correlation 0.346572; opposite path with rho=0.594293.
+VAN-ECN: assignment–FC r=0.503349, reconstructed assignment–MoCA r=0.114791; path can be zero at residual correlation 0.421985; opposite path with rho=0.681372.
+ECN-EMN: assignment–FC r=0.475191, reconstructed assignment–MoCA r=0.112490; path can be zero at residual correlation 0.407808; opposite path with rho=0.666187.
+VAN-EMN: assignment–FC r=0.416324, reconstructed assignment–MoCA r=0.110757; path can be zero at residual correlation 0.358434; opposite path with rho=0.609043.
+BH on four reported p-values (rounding): 0.037333 0.037333 0.037333 0.060000
+Bonferroni benchmark for four (not the published analysis): 0.056 0.096 0.112 0.240
+12 synthetic structural models, with positive/zero/negative paths and identical observations, verified.

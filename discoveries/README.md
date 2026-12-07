@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Does the DELIGHT trial identify a brain–heart pathway?](delight-mediation-sensitivity/): published imaging and cognition results fit positive, zero, or negative causal pathways. The measured diastolic-pressure comparison is a separate finding.
+
 - [The missing scatter conversion in a quasar distance diagnostic](quasar-distance-scatter/): verifies that the released L20 calculation used flux scatter as distance scatter; correcting it changes the conditional goodness-of-fit statistic from 1.36 to 0.93. The dark-energy fit is not resolved.
 
 - [The near-straight scaling limit for Moser’s prescribed-chord worms](moser-chord-endpoint-limit/): proves the endpoint constant exists with a quantitative rate, characterizes it by shear covers, and improves both explicit bounds. Its exact value and the original worm problem remain open.
