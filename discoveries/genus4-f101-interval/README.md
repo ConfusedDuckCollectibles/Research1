@@ -4,6 +4,8 @@
 
 The key step is reusable: a Jacobian of a genus-four curve cannot split up to isogeny as a principally polarizable gluing of a trace-distinct elliptic curve and the cube of a Gaussian ordinary elliptic class, when the gluing exponent is two or three and Frobenius generates the full Gaussian order. In the only nonsplit determinant-two lattice, three sign changes force incompatible involutions of the curve. Determinant three always has a norm-one vector.
 
+A [follow-up classification](CANDIDATE178.md) shows that only the pure trace −19 isogeny type could attain 178.
+
 ## Proof
 
 Write `T` for a real Weil-polynomial variable. At 182 points the only candidate is `(T+20)^4`. At 181 it is `(T+19)(T+20)^3`. At 180 the candidates are `(T+18)(T+20)^3` and `(T+19)^2(T+20)^2`. Of the four candidates at 179, three have a reduced-resultant-one split and the remaining candidate is `(T+17)(T+20)^3`. [weil.py](weil.py) enumerates them with exact rational root isolation: shift roots by 21 so they are positive, use their fixed sum and Maclaurin bounds on the other elementary symmetric sums, and keep only roots in the Weil interval. A reduced-resultant-one split forces a product with its product polarization, by [Howe–Lauter](https://arxiv.org/abs/1202.6308). A Jacobian of a smooth geometrically connected curve does not split as a principally polarized product.

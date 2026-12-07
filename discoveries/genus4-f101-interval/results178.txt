@@ -1,0 +1,15 @@
+178 (x + 16)*(x + 20)**3 [(4, 1, 3)]
+178 (x + 20)**2*(x**2 + 36*x + 321) [(1, 2, 2)]
+178 (x + 20)**2*(x**2 + 36*x + 322) [(2, 2, 2)]
+178 (x + 17)*(x + 19)*(x + 20)**2 [(2, 3, 1), (3, 2, 2), (6, 1, 3)]
+178 (x + 18)**2*(x + 20)**2 [(2, 2, 2)]
+178 (x + 19)*(x + 20)*(x**2 + 37*x + 341) [(1, 1, 3), (1, 2, 2), (1, 3, 1)]
+178 (x + 18)*(x + 19)**2*(x + 20) [(1, 2, 2), (2, 1, 3), (2, 3, 1)]
+178 (x + 19)**4 []
+178 count 8
+first vector two; determinant 2 Counter({'norm one': 5, 'Gaussian D6': 3})
+first vector two; determinant 3 Counter({'norm one': 6})
+witness: 174 affine and 2 at infinity, total 176
+Rank-three det-four certificates Counter({'order3': 12, 'pair': 4})
+Gaussian binary forms and trace-minus-one factor for the etale triple cover verified
+E20 reduced Weierstrass models 25 max fiber count 174
