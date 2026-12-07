@@ -35,3 +35,5 @@ From this directory, run both scripts with Python 3.10+ and no third-party packa
 - `python3 check_from_dic.py`: independently converts the North Atlantic concentration change to carbon mass before applying the difference to the printed totals.
 
 The inputs are a transcription of the numeric entries needed from Supplementary Tables 2 and 3. No source PDF or image is bundled. This check has not been externally peer reviewed.
+
+Follow-up: [South Pacific core timing and archive coverage](timing/README.md).
