@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [HIBISCUS hemoglobin response holds up after excluding serious and hepatic events](hibiscus-response-safety/): sharp aggregate bounds favor etavopivat even without the participant cross-tabs; fatigue remains unproven.
+
 - [A complete genus-four CM reduction spectrum at discriminant −43](genus4-f101-interval/cm43-spectrum/): all 69 polarizations give a 45-prime exception list and 278 finite-field upper bounds.
 
 - [CELESTIMO’s severe-infection excess cannot be assigned entirely to COVID in the safety sample](celestimo-response-infection/): the smallest non-COVID difference is modest, and response without severe infection remains uncertain.
