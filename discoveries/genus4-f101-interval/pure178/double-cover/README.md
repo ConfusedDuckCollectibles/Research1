@@ -57,3 +57,5 @@ OPENBLAS_NUM_THREADS=1 python3 involutions.py /tmp/f101-d43 | diff - involutions
 ```
 
 See the [original note](../README.md#5-effect-on-the-lattice-list) for the catalogue citation and hash. This calculation has not been externally peer reviewed.
+
+Follow-up: [exact elliptic double-cover enumeration](../elliptic-cover/README.md) rules out all 13 elliptic-quotient cases. The six classes with trivial rational curve automorphisms remain.

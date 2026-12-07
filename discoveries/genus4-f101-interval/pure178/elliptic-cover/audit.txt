@@ -1,0 +1,9 @@
+new maximum 171 B [0, 1] A [72, 20, 4] untwisted
+new maximum 172 B [0, 1] A [38, 58, 18, 46] untwisted
+new maximum 173 B [1, 1] A [96, 61, 38, 1] untwisted
+new maximum 174 B [1, 1] A [7, 61, 39, 26] twist
+new maximum 176 B [] A [32, 98, 38, 1] untwisted
+total candidate sections 5359625802
+high-score [(50, 756), (51, 422), (52, 83), (53, 52), (54, 7), (55, 2), (118, 1160), (119, 60), (120, 2460), (121, 1421)]
+valid branch [(50, 756), (51, 422), (52, 83), (53, 52), (54, 7), (55, 2)]
+max 176
