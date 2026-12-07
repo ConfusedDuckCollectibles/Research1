@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [The maximum for genus-four curves over F₂₉ is 67](genus4-f29-maximum/): a computer-assisted proof rules out 68, closing the published 67–68 range. Includes independent verification code; not externally peer reviewed.
+
 - [What the corrected NANOGrav spectrum does to a phase-transition claim](nanograv-spectrum-version-check/): the tested phase-transition Bayes factor falls from about 136 to 2.64 under a matched comparison, and below 1 in the nuisance-component fit.
 
 - [A coordinate check for the early Jurassic polar-wander signal](polar-wander-coordinate-check/): correcting the released harmonic helper weakens one robustness check without undoing the separate logistic fit.
