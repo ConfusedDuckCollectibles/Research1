@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [The ACTIVE dementia age estimates do not reconcile with the released model](active-dementia-age-model/): all 12 printed age estimates differ beyond rounding; this affects a secondary age-pattern analysis, not the separate randomized booster comparison.
+
 - [The GD-1 proper-motion panels use different samples](gd1-motion-matched-sample/): the cross-stream panel omits the 24 highlighted-region outliers. Gaia catalog data recover their cross-stream motion, without identifying the cocoon's origin.
 
 - [Eleven distinct subset sums need a weight of at least 527](eleven-distinct-subset-sums/): the Harper endpoint forces an exact collision. Two finite replays accompany the proof; the optimum remains open.
