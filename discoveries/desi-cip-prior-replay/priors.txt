@@ -1,0 +1,13 @@
+Released flat-B_CIP chain, varying upper support:
+cippos  cap=0.01 ESS= 2404.3 95% B_CIP=0.0061756 |A|=385.98 X=0.0066800 V=0.0081945
+cippos  cap=0.03 ESS= 3292.1 95% B_CIP=0.0254122 |A|=782.97 X=0.0076459 V=0.0095415
+cippos  cap=0.1 ESS= 5785.2 95% B_CIP=0.0922467 |A|=1491.77 X=0.0094972 V=0.0129892
+cippos  cap=0.3 ESS=11947.8 95% B_CIP=0.2810849 |A|=2604.02 X=0.0088035 V=0.0125979
+Same chain, flat physical amplitude A (density proportional to 1/sqrt(B_CIP)):
+cippos  cap=0.01 ESS= 2161.4 95% B_CIP=0.0031134 |A|=274.06 X=0.0065818 V=0.0080842
+cippos  cap=0.03 ESS= 2586.0 95% B_CIP=0.0179596 |A|=658.22 X=0.0067151 V=0.0082444
+cippos  cap=0.1 ESS= 3362.9 95% B_CIP=0.0753781 |A|=1348.49 X=0.0077537 V=0.0104023
+cippos  cap=0.3 ESS= 4672.2 95% B_CIP=0.2337829 |A|=2374.83 X=0.0079138 V=0.0108508
+Re-express cipos chain as product prior; compare direct product chain:
+cippos  cap=0.3 ESS= 2454.2 95% B_CIP=0.0320785 |A|=879.70 X=0.0071150 V=0.0088869
+prod    cap=0.3 ESS=11760.4 95% B_CIP=0.0042202 |A|=319.07 X=0.0110176 V=0.0155970

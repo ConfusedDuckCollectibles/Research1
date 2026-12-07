@@ -1,0 +1,11 @@
+cippos max b/v 0.2999742925 0.0439159647
+prod max b/v 0.2953805625 0.0475387909
+P_B(V support)=1.000000000
+ln(Z_V/Z_B): released 3.758651341, B->V 1.566419538, V->B 3.183130866
+B->V           P(B_CIP>0.01)=0.077827394, B_CIP95=0.032078464, ESS=2454.2
+V direct       P(B_CIP>0.01)=0.024553900, B_CIP95=0.004220178, ESS=11760.4
+B restricted   P(B_CIP>0.01)=0.789188661, B_CIP95=0.281084938, ESS=11947.8
+V->B           P(B_CIP>0.01)=0.505271473, B_CIP95=0.055931126, ESS=379.3
+cippos  X95 raw=0.008803551 interval expansion=1.243783155 reported convention=0.009863003
+B->V    X95 raw=0.007114992 interval expansion=1.243783155 reported convention=0.007440144
+prod    X95 raw=0.011017623 interval expansion=1.243783155 reported convention=0.012738538

@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [A same-prior replay of the DESI baryon–dark-matter signal limit](desi-cip-prior-replay/): two released chains still disagree for the response-weighted limit under an exact prior transformation. Explicit parameters also improve the reported fit minimum; no CIP detection or replacement limit.
+
 - [Circular-gap constraints for nine real weights all the way to 161](nine-real-full-gap-gates/): extends two rank-gap lemmas across the entire unresolved interval; does not move the numeric lower bound or settle the optimum.
 
 - [Does the DELIGHT trial identify a brain–heart pathway?](delight-mediation-sensitivity/): published imaging and cognition results fit positive, zero, or negative causal pathways. The measured diastolic-pressure comparison is a separate finding.
