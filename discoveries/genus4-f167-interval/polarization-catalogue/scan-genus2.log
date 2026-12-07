@@ -1,0 +1,151 @@
+places InfPlc{AbsSimpleNumField, AbsSimpleNumFieldEmbedding}[Infinite place of real embedding with -0.62 of F, Infinite place of real embedding with 1.62 of F]
+global genus count 2
+GENUS 2 Genus symbol for hermitian lattices of rank 2 over OE
+definite true pos true
+mass 56//5
+CLASS_COUNT 2 36
+ORDERS 2 [4, 4, 4, 2, 2, 4, 2, 2, 2, 2, 4, 4, 4, 2, 2, 4, 2, 2, 4, 4, 4, 4, 2, 2, 4, 4, 4, 4, 20, 4, 4, 4, 4, 20, 20, 20]
+FORM 2,1 AUT 4
+GRAM [1 0; 0 w+2]
+VECTOR Hecke.RelSimpleNumFieldElem{AbsSimpleNumFieldElem}[1, 0] IDEAL BASIS Hecke.RelSimpleNumFieldElem{AbsSimpleNumFieldElem}[1, w, b, w*b]
+VECTOR Hecke.RelSimpleNumFieldElem{AbsSimpleNumFieldElem}[0, 1] IDEAL BASIS Hecke.RelSimpleNumFieldElem{AbsSimpleNumFieldElem}[1, w, b + 4, (1//5*w + 2//5)*b + 4//5*w + 8//5]
+FORM 2,2 AUT 4
+GRAM [1 0; 0 w+2]
+VECTOR Hecke.RelSimpleNumFieldElem{AbsSimpleNumFieldElem}[1, 0] IDEAL BASIS Hecke.RelSimpleNumFieldElem{AbsSimpleNumFieldElem}[1, w, b, w*b]
+VECTOR Hecke.RelSimpleNumFieldElem{AbsSimpleNumFieldElem}[0, 1] IDEAL BASIS Hecke.RelSimpleNumFieldElem{AbsSimpleNumFieldElem}[1, w, b + 3, (1//5*w + 2//5)*b + 3//5*w + 6//5]
+FORM 2,3 AUT 4
+GRAM [1 0; 0 w+2]
+VECTOR Hecke.RelSimpleNumFieldElem{AbsSimpleNumFieldElem}[1, 0] IDEAL BASIS Hecke.RelSimpleNumFieldElem{AbsSimpleNumFieldElem}[5, w + 2, b + 3*w + 4, (1//5*w + 2//5)*b + 13//5*w + 11//5]
+VECTOR Hecke.RelSimpleNumFieldElem{AbsSimpleNumFieldElem}[0, 1] IDEAL BASIS Hecke.RelSimpleNumFieldElem{AbsSimpleNumFieldElem}[1, w, b + 4, (1//5*w + 2//5)*b + 4//5*w + 8//5]
+FORM 2,4 AUT 2
+GRAM [1 0; 0 w+2]
+VECTOR Hecke.RelSimpleNumFieldElem{AbsSimpleNumFieldElem}[1, 0] IDEAL BASIS Hecke.RelSimpleNumFieldElem{AbsSimpleNumFieldElem}[5, w + 2, b + 3, w*b + 3*w]
+VECTOR Hecke.RelSimpleNumFieldElem{AbsSimpleNumFieldElem}[(3*w - 75)*b - 498, 1] IDEAL BASIS Hecke.RelSimpleNumFieldElem{AbsSimpleNumFieldElem}[1, 1//5*w + 2//5, b, (1//5*w + 2//5)*b]
+FORM 2,5 AUT 2
+GRAM [1 0; 0 w+2]
+VECTOR Hecke.RelSimpleNumFieldElem{AbsSimpleNumFieldElem}[1, 0] IDEAL BASIS Hecke.RelSimpleNumFieldElem{AbsSimpleNumFieldElem}[5, w + 2, b + 3, w*b + 3*w]
+VECTOR Hecke.RelSimpleNumFieldElem{AbsSimpleNumFieldElem}[(2*w - 49)*b - 334, 1] IDEAL BASIS Hecke.RelSimpleNumFieldElem{AbsSimpleNumFieldElem}[1, 1//5*w + 2//5, b, (1//5*w + 2//5)*b]
+FORM 2,6 AUT 4
+GRAM [1 0; 0 w+2]
+VECTOR Hecke.RelSimpleNumFieldElem{AbsSimpleNumFieldElem}[1, 0] IDEAL BASIS Hecke.RelSimpleNumFieldElem{AbsSimpleNumFieldElem}[5, w + 2, b + 3*w + 4, (1//5*w + 2//5)*b + 13//5*w + 11//5]
+VECTOR Hecke.RelSimpleNumFieldElem{AbsSimpleNumFieldElem}[0, 1] IDEAL BASIS Hecke.RelSimpleNumFieldElem{AbsSimpleNumFieldElem}[1, w, b + 3, (1//5*w + 2//5)*b + 3//5*w + 6//5]
+FORM 2,7 AUT 2
+GRAM [1 0; 0 w+2]
+VECTOR Hecke.RelSimpleNumFieldElem{AbsSimpleNumFieldElem}[1, 0] IDEAL BASIS Hecke.RelSimpleNumFieldElem{AbsSimpleNumFieldElem}[5, w + 2, b + 3, w*b + 3*w]
+VECTOR Hecke.RelSimpleNumFieldElem{AbsSimpleNumFieldElem}[4*b + 1, 1] IDEAL BASIS Hecke.RelSimpleNumFieldElem{AbsSimpleNumFieldElem}[1, w, 1//5*b + 3//5*w + 4//5, 1//5*w*b + 7//5*w + 3//5]
+FORM 2,8 AUT 2
+GRAM [1 0; 0 w+2]
+VECTOR Hecke.RelSimpleNumFieldElem{AbsSimpleNumFieldElem}[1, 0] IDEAL BASIS Hecke.RelSimpleNumFieldElem{AbsSimpleNumFieldElem}[5, w + 2, b + 3, w*b + 3*w]
+VECTOR Hecke.RelSimpleNumFieldElem{AbsSimpleNumFieldElem}[(w - 25)*b - 163, 1] IDEAL BASIS Hecke.RelSimpleNumFieldElem{AbsSimpleNumFieldElem}[1, w, 1//5*b + 3//5*w + 4//5, 1//5*w*b + 7//5*w + 3//5]
+FORM 2,9 AUT 2
+GRAM [1 0; 0 w+2]
+VECTOR Hecke.RelSimpleNumFieldElem{AbsSimpleNumFieldElem}[1, 0] IDEAL BASIS Hecke.RelSimpleNumFieldElem{AbsSimpleNumFieldElem}[5, 5*w, b + 3*w + 19, (1//5*w + 2//5)*b + 28//5*w + 41//5]
+VECTOR Hecke.RelSimpleNumFieldElem{AbsSimpleNumFieldElem}[(1//5*w - 33//5)*b - 2//5*w - 174//5, 1] IDEAL BASIS Hecke.RelSimpleNumFieldElem{AbsSimpleNumFieldElem}[1, 1//5*w + 2//5, b, (1//5*w + 2//5)*b]
+FORM 2,10 AUT 2
+GRAM [1 0; 0 w+2]
+VECTOR Hecke.RelSimpleNumFieldElem{AbsSimpleNumFieldElem}[1, 0] IDEAL BASIS Hecke.RelSimpleNumFieldElem{AbsSimpleNumFieldElem}[5, 5*w, b + 3*w + 19, (1//5*w + 2//5)*b + 28//5*w + 41//5]
+VECTOR Hecke.RelSimpleNumFieldElem{AbsSimpleNumFieldElem}[(3//5*w - 64//5)*b - 1//5*w - 457//5, 1] IDEAL BASIS Hecke.RelSimpleNumFieldElem{AbsSimpleNumFieldElem}[1, 1//5*w + 2//5, b, (1//5*w + 2//5)*b]
+FORM 2,11 AUT 4
+GRAM [1 0; 0 w+2]
+VECTOR Hecke.RelSimpleNumFieldElem{AbsSimpleNumFieldElem}[1, 0] IDEAL BASIS Hecke.RelSimpleNumFieldElem{AbsSimpleNumFieldElem}[5, 5*w, b + 3*w + 4, w*b + 7*w + 3]
+VECTOR Hecke.RelSimpleNumFieldElem{AbsSimpleNumFieldElem}[(2*w - 62)*b - 3*w - 394, 1] IDEAL BASIS Hecke.RelSimpleNumFieldElem{AbsSimpleNumFieldElem}[1, 1//5*w + 2//5, 1//5*b + 3//5, 1//5*w*b + 3//5*w]
+FORM 2,12 AUT 4
+GRAM [1 0; 0 w+2]
+VECTOR Hecke.RelSimpleNumFieldElem{AbsSimpleNumFieldElem}[1, 0] IDEAL BASIS Hecke.RelSimpleNumFieldElem{AbsSimpleNumFieldElem}[5, 5*w, b + 3*w + 4, w*b + 7*w + 3]
+VECTOR Hecke.RelSimpleNumFieldElem{AbsSimpleNumFieldElem}[-16*b - 4*w - 76, 1] IDEAL BASIS Hecke.RelSimpleNumFieldElem{AbsSimpleNumFieldElem}[1, 1//5*w + 2//5, 1//5*b + 3//5, 1//5*w*b + 3//5*w]
+FORM 2,13 AUT 4
+GRAM [1 0; 0 w+2]
+VECTOR Hecke.RelSimpleNumFieldElem{AbsSimpleNumFieldElem}[1, 0] IDEAL BASIS Hecke.RelSimpleNumFieldElem{AbsSimpleNumFieldElem}[5, 5*w, b + 3*w + 4, w*b + 7*w + 3]
+VECTOR Hecke.RelSimpleNumFieldElem{AbsSimpleNumFieldElem}[(w - 29)*b - w - 175, 1] IDEAL BASIS Hecke.RelSimpleNumFieldElem{AbsSimpleNumFieldElem}[1, 1//5*w + 2//5, 1//5*b + 3//5, 1//5*w*b + 3//5*w]
+FORM 2,14 AUT 2
+GRAM [1 0; 0 w+2]
+VECTOR Hecke.RelSimpleNumFieldElem{AbsSimpleNumFieldElem}[1, 0] IDEAL BASIS Hecke.RelSimpleNumFieldElem{AbsSimpleNumFieldElem}[5, 5*w, b + 3*w + 4, w*b + 7*w + 3]
+VECTOR Hecke.RelSimpleNumFieldElem{AbsSimpleNumFieldElem}[(2*w - 49)*b - 319, 1] IDEAL BASIS Hecke.RelSimpleNumFieldElem{AbsSimpleNumFieldElem}[1, 1//5*w + 2//5, 1//5*b + 3//5, 1//5*w*b + 3//5*w]
+FORM 2,15 AUT 2
+GRAM [1 0; 0 w+2]
+VECTOR Hecke.RelSimpleNumFieldElem{AbsSimpleNumFieldElem}[1, 0] IDEAL BASIS Hecke.RelSimpleNumFieldElem{AbsSimpleNumFieldElem}[5, 5*w, b + 3*w + 4, w*b + 7*w + 3]
+VECTOR Hecke.RelSimpleNumFieldElem{AbsSimpleNumFieldElem}[(w - 36)*b - 3*w - 235, 1] IDEAL BASIS Hecke.RelSimpleNumFieldElem{AbsSimpleNumFieldElem}[1, 1//5*w + 2//5, 1//5*b + 3//5, 1//5*w*b + 3//5*w]
+FORM 2,16 AUT 4
+GRAM [1 0; 0 w+2]
+VECTOR Hecke.RelSimpleNumFieldElem{AbsSimpleNumFieldElem}[1, 0] IDEAL BASIS Hecke.RelSimpleNumFieldElem{AbsSimpleNumFieldElem}[5, 5*w, b + 3*w + 4, w*b + 7*w + 3]
+VECTOR Hecke.RelSimpleNumFieldElem{AbsSimpleNumFieldElem}[(3*w - 82)*b - 2*w - 548, 1] IDEAL BASIS Hecke.RelSimpleNumFieldElem{AbsSimpleNumFieldElem}[1, 1//5*w + 2//5, 1//5*b + 3//5, 1//5*w*b + 3//5*w]
+FORM 2,17 AUT 2
+GRAM [1 0; 0 w+2]
+VECTOR Hecke.RelSimpleNumFieldElem{AbsSimpleNumFieldElem}[1, 0] IDEAL BASIS Hecke.RelSimpleNumFieldElem{AbsSimpleNumFieldElem}[5, 5*w, b + 3*w + 19, (1//5*w + 2//5)*b + 28//5*w + 41//5]
+VECTOR Hecke.RelSimpleNumFieldElem{AbsSimpleNumFieldElem}[(3*w - 75)*b - 498, 1] IDEAL BASIS Hecke.RelSimpleNumFieldElem{AbsSimpleNumFieldElem}[1, w, 1//5*b + 3//5*w + 4//5, 1//5*w*b + 7//5*w + 3//5]
+FORM 2,18 AUT 2
+GRAM [1 0; 0 w+2]
+VECTOR Hecke.RelSimpleNumFieldElem{AbsSimpleNumFieldElem}[1, 0] IDEAL BASIS Hecke.RelSimpleNumFieldElem{AbsSimpleNumFieldElem}[5, 5*w, b + 3*w + 19, (1//5*w + 2//5)*b + 28//5*w + 41//5]
+VECTOR Hecke.RelSimpleNumFieldElem{AbsSimpleNumFieldElem}[(2*w - 49)*b - 334, 1] IDEAL BASIS Hecke.RelSimpleNumFieldElem{AbsSimpleNumFieldElem}[1, w, 1//5*b + 3//5*w + 4//5, 1//5*w*b + 7//5*w + 3//5]
+FORM 2,19 AUT 4
+GRAM [1 0; 0 w+2]
+VECTOR Hecke.RelSimpleNumFieldElem{AbsSimpleNumFieldElem}[1, 0] IDEAL BASIS Hecke.RelSimpleNumFieldElem{AbsSimpleNumFieldElem}[5, 5*w, b + 3*w + 4, w*b + 7*w + 3]
+VECTOR Hecke.RelSimpleNumFieldElem{AbsSimpleNumFieldElem}[(w - 29)*b - w - 186, 1] IDEAL BASIS Hecke.RelSimpleNumFieldElem{AbsSimpleNumFieldElem}[1, w, 1//5*b + 3//5*w + 19//5, (1//25*w + 2//25)*b + 28//25*w + 41//25]
+FORM 2,20 AUT 4
+GRAM [1 0; 0 w+2]
+VECTOR Hecke.RelSimpleNumFieldElem{AbsSimpleNumFieldElem}[1, 0] IDEAL BASIS Hecke.RelSimpleNumFieldElem{AbsSimpleNumFieldElem}[5, 5*w, b + 3*w + 4, w*b + 7*w + 3]
+VECTOR Hecke.RelSimpleNumFieldElem{AbsSimpleNumFieldElem}[(2*w - 57)*b - 2*w - 368, 1] IDEAL BASIS Hecke.RelSimpleNumFieldElem{AbsSimpleNumFieldElem}[1, w, 1//5*b + 3//5*w + 19//5, (1//25*w + 2//25)*b + 28//25*w + 41//25]
+FORM 2,21 AUT 4
+GRAM [1 0; 0 w+2]
+VECTOR Hecke.RelSimpleNumFieldElem{AbsSimpleNumFieldElem}[1, 0] IDEAL BASIS Hecke.RelSimpleNumFieldElem{AbsSimpleNumFieldElem}[5, 5*w, b + 3*w + 4, w*b + 7*w + 3]
+VECTOR Hecke.RelSimpleNumFieldElem{AbsSimpleNumFieldElem}[4*b + 16, 1] IDEAL BASIS Hecke.RelSimpleNumFieldElem{AbsSimpleNumFieldElem}[1, w, 1//5*b + 3//5*w + 19//5, (1//25*w + 2//25)*b + 28//25*w + 41//25]
+FORM 2,22 AUT 4
+GRAM [1 0; 0 w+2]
+VECTOR Hecke.RelSimpleNumFieldElem{AbsSimpleNumFieldElem}[1, 0] IDEAL BASIS Hecke.RelSimpleNumFieldElem{AbsSimpleNumFieldElem}[5, 5*w, b + 3*w + 4, w*b + 7*w + 3]
+VECTOR Hecke.RelSimpleNumFieldElem{AbsSimpleNumFieldElem}[(2*w - 53)*b - w - 340, 1] IDEAL BASIS Hecke.RelSimpleNumFieldElem{AbsSimpleNumFieldElem}[1, w, 1//5*b + 3//5*w + 19//5, (1//25*w + 2//25)*b + 28//25*w + 41//25]
+FORM 2,23 AUT 2
+GRAM [1 0; 0 w+2]
+VECTOR Hecke.RelSimpleNumFieldElem{AbsSimpleNumFieldElem}[1, 0] IDEAL BASIS Hecke.RelSimpleNumFieldElem{AbsSimpleNumFieldElem}[5, 5*w, b + 3*w + 4, w*b + 7*w + 3]
+VECTOR Hecke.RelSimpleNumFieldElem{AbsSimpleNumFieldElem}[(3*w - 81)*b - 2*w - 537, 1] IDEAL BASIS Hecke.RelSimpleNumFieldElem{AbsSimpleNumFieldElem}[1, w, 1//5*b + 3//5*w + 19//5, (1//25*w + 2//25)*b + 28//25*w + 41//25]
+FORM 2,24 AUT 2
+GRAM [1 0; 0 w+2]
+VECTOR Hecke.RelSimpleNumFieldElem{AbsSimpleNumFieldElem}[1, 0] IDEAL BASIS Hecke.RelSimpleNumFieldElem{AbsSimpleNumFieldElem}[5, 5*w, b + 3*w + 4, w*b + 7*w + 3]
+VECTOR Hecke.RelSimpleNumFieldElem{AbsSimpleNumFieldElem}[(4*w - 109)*b - 3*w - 734, 1] IDEAL BASIS Hecke.RelSimpleNumFieldElem{AbsSimpleNumFieldElem}[1, w, 1//5*b + 3//5*w + 19//5, (1//25*w + 2//25)*b + 28//25*w + 41//25]
+FORM 2,25 AUT 4
+GRAM [1 0; 0 w+2]
+VECTOR Hecke.RelSimpleNumFieldElem{AbsSimpleNumFieldElem}[1, 0] IDEAL BASIS Hecke.RelSimpleNumFieldElem{AbsSimpleNumFieldElem}[25, 5*w + 10, b + 23*w + 9, (1//5*w + 2//5)*b + 78//5*w + 41//5]
+VECTOR Hecke.RelSimpleNumFieldElem{AbsSimpleNumFieldElem}[(16//5*w - 368//5)*b - 2//5*w - 2644//5, 1] IDEAL BASIS Hecke.RelSimpleNumFieldElem{AbsSimpleNumFieldElem}[1, 1//5*w + 2//5, 1//5*b + 3//5, 1//5*w*b + 3//5*w]
+FORM 2,26 AUT 4
+GRAM [1 0; 0 w+2]
+VECTOR Hecke.RelSimpleNumFieldElem{AbsSimpleNumFieldElem}[1, 0] IDEAL BASIS Hecke.RelSimpleNumFieldElem{AbsSimpleNumFieldElem}[25, 5*w + 10, b + 23*w + 9, (1//5*w + 2//5)*b + 78//5*w + 41//5]
+VECTOR Hecke.RelSimpleNumFieldElem{AbsSimpleNumFieldElem}[(3//5*w + 11//5)*b - 1//5*w - 482//5, 1] IDEAL BASIS Hecke.RelSimpleNumFieldElem{AbsSimpleNumFieldElem}[1, 1//5*w + 2//5, 1//5*b + 3//5, 1//5*w*b + 3//5*w]
+FORM 2,27 AUT 4
+GRAM [1 0; 0 w+2]
+VECTOR Hecke.RelSimpleNumFieldElem{AbsSimpleNumFieldElem}[1, 0] IDEAL BASIS Hecke.RelSimpleNumFieldElem{AbsSimpleNumFieldElem}[25, 5*w + 10, b + 23*w + 9, (1//5*w + 2//5)*b + 78//5*w + 41//5]
+VECTOR Hecke.RelSimpleNumFieldElem{AbsSimpleNumFieldElem}[(13//5*w - 304//5)*b - 1//5*w - 2112//5, 1] IDEAL BASIS Hecke.RelSimpleNumFieldElem{AbsSimpleNumFieldElem}[1, 1//5*w + 2//5, 1//5*b + 3//5, 1//5*w*b + 3//5*w]
+FORM 2,28 AUT 4
+GRAM [1 0; 0 w+2]
+VECTOR Hecke.RelSimpleNumFieldElem{AbsSimpleNumFieldElem}[1, 0] IDEAL BASIS Hecke.RelSimpleNumFieldElem{AbsSimpleNumFieldElem}[25, 5*w + 10, b + 23*w + 9, (1//5*w + 2//5)*b + 78//5*w + 41//5]
+VECTOR Hecke.RelSimpleNumFieldElem{AbsSimpleNumFieldElem}[(23//5*w - 494//5)*b - 1//5*w - 3742//5, 1] IDEAL BASIS Hecke.RelSimpleNumFieldElem{AbsSimpleNumFieldElem}[1, 1//5*w + 2//5, 1//5*b + 3//5, 1//5*w*b + 3//5*w]
+FORM 2,29 AUT 20
+GRAM [1 0; 0 w+2]
+VECTOR Hecke.RelSimpleNumFieldElem{AbsSimpleNumFieldElem}[1, 0] IDEAL BASIS Hecke.RelSimpleNumFieldElem{AbsSimpleNumFieldElem}[25, 5*w + 10, b + 3*w + 19, w*b + 22*w + 3]
+VECTOR Hecke.RelSimpleNumFieldElem{AbsSimpleNumFieldElem}[(17*w - 422)*b - 3*w - 2889, 1] IDEAL BASIS Hecke.RelSimpleNumFieldElem{AbsSimpleNumFieldElem}[1, 1//5*w + 2//5, 1//5*b + 3//5*w + 4//5, (1//25*w + 2//25)*b + 13//25*w + 11//25]
+FORM 2,30 AUT 4
+GRAM [1 0; 0 w+2]
+VECTOR Hecke.RelSimpleNumFieldElem{AbsSimpleNumFieldElem}[1, 0] IDEAL BASIS Hecke.RelSimpleNumFieldElem{AbsSimpleNumFieldElem}[25, 5*w + 10, b + 23*w + 9, (1//5*w + 2//5)*b + 78//5*w + 41//5]
+VECTOR Hecke.RelSimpleNumFieldElem{AbsSimpleNumFieldElem}[(2*w - 62)*b - 3*w - 394, 1] IDEAL BASIS Hecke.RelSimpleNumFieldElem{AbsSimpleNumFieldElem}[1, w, 1//5*b + 3//5*w + 19//5, (1//25*w + 2//25)*b + 28//25*w + 41//25]
+FORM 2,31 AUT 4
+GRAM [1 0; 0 w+2]
+VECTOR Hecke.RelSimpleNumFieldElem{AbsSimpleNumFieldElem}[1, 0] IDEAL BASIS Hecke.RelSimpleNumFieldElem{AbsSimpleNumFieldElem}[25, 5*w + 10, b + 23*w + 9, (1//5*w + 2//5)*b + 78//5*w + 41//5]
+VECTOR Hecke.RelSimpleNumFieldElem{AbsSimpleNumFieldElem}[(w - 29)*b - w - 175, 1] IDEAL BASIS Hecke.RelSimpleNumFieldElem{AbsSimpleNumFieldElem}[1, w, 1//5*b + 3//5*w + 19//5, (1//25*w + 2//25)*b + 28//25*w + 41//25]
+FORM 2,32 AUT 4
+GRAM [1 0; 0 w+2]
+VECTOR Hecke.RelSimpleNumFieldElem{AbsSimpleNumFieldElem}[1, 0] IDEAL BASIS Hecke.RelSimpleNumFieldElem{AbsSimpleNumFieldElem}[25, 5*w + 10, b + 23*w + 9, (1//5*w + 2//5)*b + 78//5*w + 41//5]
+VECTOR Hecke.RelSimpleNumFieldElem{AbsSimpleNumFieldElem}[-16*b - 4*w - 76, 1] IDEAL BASIS Hecke.RelSimpleNumFieldElem{AbsSimpleNumFieldElem}[1, w, 1//5*b + 3//5*w + 19//5, (1//25*w + 2//25)*b + 28//25*w + 41//25]
+FORM 2,33 AUT 4
+GRAM [1 0; 0 w+2]
+VECTOR Hecke.RelSimpleNumFieldElem{AbsSimpleNumFieldElem}[1, 0] IDEAL BASIS Hecke.RelSimpleNumFieldElem{AbsSimpleNumFieldElem}[25, 5*w + 10, b + 23*w + 9, (1//5*w + 2//5)*b + 78//5*w + 41//5]
+VECTOR Hecke.RelSimpleNumFieldElem{AbsSimpleNumFieldElem}[(3*w - 82)*b - 2*w - 548, 1] IDEAL BASIS Hecke.RelSimpleNumFieldElem{AbsSimpleNumFieldElem}[1, w, 1//5*b + 3//5*w + 19//5, (1//25*w + 2//25)*b + 28//25*w + 41//25]
+FORM 2,34 AUT 20
+GRAM [1 0; 0 w+2]
+VECTOR Hecke.RelSimpleNumFieldElem{AbsSimpleNumFieldElem}[1, 0] IDEAL BASIS Hecke.RelSimpleNumFieldElem{AbsSimpleNumFieldElem}[25, 5*w + 10, b + 3*w + 19, w*b + 22*w + 3]
+VECTOR Hecke.RelSimpleNumFieldElem{AbsSimpleNumFieldElem}[(2*w - 52)*b - 2*w - 373, 1] IDEAL BASIS Hecke.RelSimpleNumFieldElem{AbsSimpleNumFieldElem}[1, w, 1//25*b + 23//25*w + 9//25, 1//25*w*b + 32//25*w + 23//25]
+FORM 2,35 AUT 20
+GRAM [1 0; 0 w+2]
+VECTOR Hecke.RelSimpleNumFieldElem{AbsSimpleNumFieldElem}[1, 0] IDEAL BASIS Hecke.RelSimpleNumFieldElem{AbsSimpleNumFieldElem}[25, 25*w, b + 23*w + 34, (1//5*w + 2//5)*b + 103//5*w + 91//5]
+VECTOR Hecke.RelSimpleNumFieldElem{AbsSimpleNumFieldElem}[(18//5*w - 434//5)*b - 6//5*w - 2767//5, 1] IDEAL BASIS Hecke.RelSimpleNumFieldElem{AbsSimpleNumFieldElem}[1, 1//5*w + 2//5, 1//5*b + 3//5*w + 4//5, (1//25*w + 2//25)*b + 13//25*w + 11//25]
+FORM 2,36 AUT 20
+GRAM [1 0; 0 w+2]
+VECTOR Hecke.RelSimpleNumFieldElem{AbsSimpleNumFieldElem}[1, 0] IDEAL BASIS Hecke.RelSimpleNumFieldElem{AbsSimpleNumFieldElem}[25, 25*w, b + 23*w + 34, (1//5*w + 2//5)*b + 103//5*w + 91//5]
+VECTOR Hecke.RelSimpleNumFieldElem{AbsSimpleNumFieldElem}[(17*w - 422)*b - 3*w - 2889, 1] IDEAL BASIS Hecke.RelSimpleNumFieldElem{AbsSimpleNumFieldElem}[1, w, 1//25*b + 23//25*w + 9//25, 1//25*w*b + 32//25*w + 23//25]
