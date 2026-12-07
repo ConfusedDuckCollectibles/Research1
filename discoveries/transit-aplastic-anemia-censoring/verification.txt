@@ -1,0 +1,1 @@
+Whole-event-run verifier agreed with both rounding conventions.

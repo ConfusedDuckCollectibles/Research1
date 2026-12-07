@@ -1,0 +1,16 @@
+BMT ITT all decimal 0 ["CCEECCCE"]
+BMT ITT all decimal 2 ["CCEECCCE"]
+BMT ITT integer display allowed 0 ["CCEECCCE"]
+BMT ITT integer display allowed 2 ["CCEECCCE"]
+IST ITT all decimal 0 ["CCCEEEEEEEEEEEEEE"]
+IST ITT all decimal 2 ["CCCEEEEEEEEEEEEEE"]
+IST ITT integer display allowed 0 ["CCCEEEEEEEEEEEEEE","EEEEEEECEEEEEEECCCE","EEEEEEEEEEECCEECEE"]
+IST ITT integer display allowed 2 ["CCCEEEEEEEEEEEEEE"]
+BMT AT all decimal 0 []
+BMT AT integer display allowed 0 []
+IST AT all decimal 0 ["EEEEEEEEEEEEEEEE"]
+IST AT integer display allowed 0 ["EEEEEEEEEEEEEEEE"]
+BMT AT one event in 23: 95.65217391304348 [ 72.93386145341351, 99.37589366187528 ]
+Two withdrawals: worst gap pp 36.925925925925924
+All through-last-event censors: worst gap pp 24.216524216524217
+Six or seven further BMT failures: gaps pp 1.994301994301989 -1.7094017094017144
