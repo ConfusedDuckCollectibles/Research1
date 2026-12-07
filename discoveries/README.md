@@ -43,6 +43,7 @@ Original, reproducible findings whose scope and limits are documented.
 - [An Izanamisia plot reflects the astrometric residuals](izanamisia-astrometry-figure-replay/): exact vector extraction identifies the plotting discrepancy; a separate approximate refit still gives about 5.40 solar masses.
 
 - [The J1351+0039 optical aperture conversion does not replay](j1351-optical-aperture-replay/): the published magnitude limits imply eight times the stated aperture area. The available images do not confirm a stellar counterpart or prove that the cloud is starless.
+- [J1351+0039 radio centroid check](j1351-radio-centroid/): the core-aperture fit is about 8 km/s faster, but spectral covariance and unequal apertures limit the interpretation.
 
 - [Pressure changes an East Antarctic precipitation attribution](antarctic-pressure-attribution-replay/): the modeled high-plateau residual falls from 38% to 5% in a pressure sensitivity test. The simulated precipitation and ice-sheet results are unchanged.
 
