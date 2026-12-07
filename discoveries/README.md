@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [A sea-level breakpoint fits the past better but forecasts worse in this test](sea-level-break-forecast/): a smooth curve lowered mean two-year forecast error on three satellite products, without ruling out a physical change point.
+
 - [One subset-sum collision argument excludes Harper equality in dimensions 10–120](harper-equality-through-120/): an earlier finite certificate, since [extended to all dimensions](../breakthroughs/notik-harper-plus-one/).
 
 - [The ACTIVE dementia age estimates do not reconcile with the released model](active-dementia-age-model/): all 12 printed age estimates differ beyond rounding; this affects a secondary age-pattern analysis, not the separate randomized booster comparison.
