@@ -1,6 +1,7 @@
 # Breakthroughs
 
 Results that materially advance or resolve a major research question and withstand independent verification. Other publishable findings belong in [Discoveries](../discoveries/).
+- [Exact genus-four reduction spectrum for CM −67](../discoveries/genus4-cm67-spectrum/): all 301 polarizations classified, with 339 sharper bounds and three exact maxima.
 - [Exact genus-four maxima at 193, 283, and 563](../discoveries/genus4-cm43-three-maxima/): new explicit curves attain the certified CM −43 upper bound in three fields.
 
 - [The largest genus-four point count over F101 is 176](../discoveries/genus4-f101-interval/): certified modular-form values exclude the last candidates, and an explicit curve attains the bound. Not externally peer reviewed.

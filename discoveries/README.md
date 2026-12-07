@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [The CM −67 genus-four reduction spectrum](genus4-cm67-spectrum/): 301 polarizations, 275 split exceptional primes, 339 sharper bounds, and exact maxima at 479, 887, and 2179.
+
 - [STAR-TREC’s early surgery difference is concentrated before surveillance](star-trec-phase-timing/): phase III shows a smaller difference, and adversarial missing outcomes cannot reverse the observed phase III contrast.
 
 - [SN Iax two-trend evidence shrinks after likelihood normalization](iax-width-likelihood/): correction removes the strong r-band information-criterion preference; the descriptive slopes remain opposite.
