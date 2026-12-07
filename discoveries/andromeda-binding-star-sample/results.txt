@@ -1,0 +1,18 @@
+Sample / frame     vr     vt   bind Newton, with Lambda, timing (1e12 M_sun)
+Gaia DR4 full    disc: -113.37  187.86   4.416 8.094 10.072
+Gaia DR4 full    halo: -114.15  211.18   5.286 9.315 11.485
+Gaia DR4 blue    disc: -112.51   19.46   1.196 3.457 4.577
+Gaia DR4 blue    halo: -113.29   42.45   1.342 3.680 4.851
+Gaia DR4 red     disc: -112.77  131.00   2.740 5.708 7.288
+Gaia DR4 red     halo: -113.55  153.26   3.337 6.568 8.297
+Wu et al. DR3    disc: -112.08   32.01   1.246 3.528 4.665
+Wu et al. DR3    halo: -112.86   29.69   1.249 3.539 4.677
+Minimum-norm change to full-sample proper motion for Newtonian binding:
+    mass 2.3: 27.10 microarcsec/yr
+    mass 3: 18.97 microarcsec/yr
+    mass 4: 9.72 microarcsec/yr
+    mass 5: 2.01 microarcsec/yr
+On-sky measured full-to-blue offset: 45.54 microarcsec/yr
+Gaia DR4 full halo split-normal approximate 16/50/84% mass thresholds: [[4.754, 5.883, 8.205], [8.508, 10.17, 13.365]]
+Gaia DR4 blue halo split-normal approximate 16/50/84% mass thresholds: [[1.312, 1.906, 4.918], [3.613, 4.52, 8.818]]
+Gaia DR4 red halo split-normal approximate 16/50/84% mass thresholds: [[1.934, 3.483, 4.928], [4.531, 6.747, 8.867]]

@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Andromeda’s binding-mass estimate changes with the Gaia star sample](andromeda-binding-star-sample/): the full-sample calculation reproduces, but color-selected motions materially change it under the same dynamical assumptions.
+
 - [BASIS three-year stroke differences survive missing visits in direction, but later-year differences can flip](basis-three-year-missingness/): published count and conditional disability-rank bounds separate sustained cumulative advantage from ongoing benefit.
 
 - [Rothera wet-snow radar contrast survives two code differences](rothera-radar-method-replay/): peak-selection changes little in the mean, and a physically written Fresnel calculation recovers the published scale.
