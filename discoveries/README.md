@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [A lower bound of 153 for nine real separated subset sums](nine-real-subset-sums-153/): exact replay of all 45 root cases raises the published bound from 152 to 153. The optimum remains open in [153, 161].
+
 - [A same-prior replay of the DESI baryon–dark-matter signal limit](desi-cip-prior-replay/): two released chains still disagree for the response-weighted limit under an exact prior transformation. Explicit parameters also improve the reported fit minimum; no CIP detection or replacement limit.
 
 - [Circular-gap constraints for nine real weights all the way to 161](nine-real-full-gap-gates/): extends two rank-gap lemmas across the entire unresolved interval; does not move the numeric lower bound or settle the optimum.

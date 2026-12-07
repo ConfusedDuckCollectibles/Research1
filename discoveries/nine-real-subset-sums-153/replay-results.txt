@@ -1,0 +1,48 @@
+Reused independently regenerated local catalogue
+Previously verified with exact replay 0 69db8002e6b04dbd47d186f805dbf8ec6729304c34be666a6e3d39194d12edbb
+Previously verified with exact replay 1 79c5f61a886b0231061934a7779dc52f07a73213feaf260c689446da968652bf
+Previously verified with exact replay 3 79941d0be3cbed3aee6ec68bc0e2f5a6eadfe7f351314f661cd1aac776769f3a
+Previously verified with exact replay 4 fa3070a191289ffdea275723562514f223105c38943e1a185f3eaa08fe000b4c
+Previously verified with exact replay 5 03a2948d18edb6ed8838797218c1cd586db88e74b824ceafba3f3c137b2f04ab
+Previously verified with exact replay 6 43b4a78f8f3e73f3605bac00f0948b3ea6900f100849c3dbd7428e2f703e3d1b
+Previously verified with exact replay 7 51320da193024ece3bd8cfc467cd9409eb02d241fe73eae2b1b0df8a81655ab6
+Previously verified with exact replay 8 c54420990c972181e52e9dd8e174f0f0a0e0351594e2a7e31dce3d5cf89dda7d
+Previously verified with exact replay 9 48d6d92d927cc8e949d9a18ec340a5816e23f6ab8a1f62aa2c06e0a060b4ba81
+Previously verified with exact replay 10 1c6dd1f84c2dab75ab7f02115631dadb434ddfb2eba7ea7b4617ed0d83b215ec
+Previously verified with exact replay 11 56d37748654694de6d10ea656a10946e2bf45bc2ae2882756352d5a882109947
+Previously verified with exact replay 12 2c7cf694d4cdf85bfd8e90d786b5fab5f58a605499c2f382ec950aa7a57521e7
+Previously verified with exact replay 13 33066656d88d51d83f6db5149849975e825ccd9f98107c3d0efe244fafad7e94
+Previously verified with exact replay 14 4732f495272e1c8cdca396e7ecf09bbabb314c2d69ab63c563a3e8a6bccc62c1
+Previously verified with exact replay 15 0e2261a094afdfa94821376400f2ad46b68a45cec4e6bad7576ce8a30da948e8
+Previously verified with exact replay 16 70634b4091d03d644450cd9c84ba207714373de6ae717bddd7d546e080a16be0
+Previously verified with exact replay 17 db7da1e6bcc66a3313ef12106582149e74ac310a614e840786ac5a8538d5c5a1
+Previously verified with exact replay 18 634ad8914a2d8802d1755219fa4fd32bb6b065de47f8d9bfbcc7ba4cafba9980
+Previously verified with exact replay 21 8ecb8aa76a9c4db4ccae4d07e75bacfc950ae15e37c837d2351612f8b1eaf049
+Replay indices [36, 25, 32, 23, 39, 19, 2, 22, 37, 40, 30, 20, 24, 29, 33, 31, 34, 42, 38, 41, 35, 43, 44, 27, 26, 28]
+VERIFIED 37 {'shard': 1, 'root_begin': 1, 'keep': 3300, 'split': 2837, 'dual': 4509, 'root_end': 1, 'complete': 1}
+VERIFIED 22 {'shard': 1, 'root_begin': 1, 'keep': 3661, 'dual': 5354, 'split': 2808, 'root_end': 1, 'complete': 1}
+VERIFIED 40 {'shard': 1, 'root_begin': 1, 'keep': 3081, 'dual': 4413, 'split': 2466, 'root_end': 1, 'complete': 1}
+VERIFIED 19 {'shard': 1, 'root_begin': 1, 'keep': 8664, 'dual': 10302, 'split': 6380, 'root_end': 1, 'complete': 1}
+VERIFIED 30 {'shard': 1, 'root_begin': 1, 'keep': 2481, 'dual': 4426, 'split': 1357, 'root_end': 1, 'complete': 1}
+VERIFIED 20 {'shard': 1, 'root_begin': 1, 'keep': 1771, 'dual': 3918, 'split': 896, 'root_end': 1, 'complete': 1}
+VERIFIED 33 {'shard': 1, 'root_begin': 1, 'keep': 840, 'dual': 997, 'split': 736, 'root_end': 1, 'complete': 1}
+VERIFIED 23 {'shard': 1, 'root_begin': 1, 'keep': 13475, 'dual': 17447, 'split': 10972, 'root_end': 1, 'complete': 1}
+VERIFIED 34 {'shard': 1, 'root_begin': 1, 'keep': 558, 'split': 502, 'dual': 642, 'root_end': 1, 'complete': 1}
+VERIFIED 42 {'shard': 1, 'root_begin': 1, 'keep': 267, 'dual': 629, 'root_end': 1, 'complete': 1}
+VERIFIED 2 {'shard': 1, 'root_begin': 1, 'keep': 8189, 'dual': 10061, 'split': 5376, 'root_end': 1, 'complete': 1}
+VERIFIED 24 {'shard': 1, 'root_begin': 1, 'keep': 2355, 'dual': 3788, 'split': 1261, 'root_end': 1, 'complete': 1}
+VERIFIED 38 {'shard': 1, 'root_begin': 1, 'keep': 214, 'dual': 335, 'root_end': 1, 'complete': 1}
+VERIFIED 31 {'shard': 1, 'root_begin': 1, 'keep': 1055, 'dual': 1534, 'split': 320, 'root_end': 1, 'complete': 1}
+VERIFIED 44 {'shard': 1, 'root_begin': 1, 'keep': 4, 'dual': 9, 'root_end': 1, 'complete': 1}
+VERIFIED 27 {'shard': 1, 'root_begin': 1, 'dual': 1, 'root_end': 1, 'complete': 1}
+VERIFIED 26 {'shard': 1, 'root_begin': 1, 'dual': 1, 'root_end': 1, 'complete': 1}
+VERIFIED 28 {'shard': 1, 'root_begin': 1, 'root_end': 1, 'complete': 1}
+VERIFIED 35 {'shard': 1, 'root_begin': 1, 'keep': 66, 'dual': 114, 'root_end': 1, 'complete': 1}
+VERIFIED 43 {'shard': 1, 'root_begin': 1, 'keep': 47, 'dual': 88, 'root_end': 1, 'complete': 1}
+VERIFIED 41 {'shard': 1, 'root_begin': 1, 'keep': 184, 'dual': 281, 'root_end': 1, 'complete': 1}
+VERIFIED 32 {'shard': 1, 'root_begin': 1, 'keep': 21406, 'dual': 23797, 'split': 17056, 'root_end': 1, 'complete': 1}
+VERIFIED 39 {'shard': 1, 'root_begin': 1, 'keep': 10041, 'dual': 14059, 'split': 6443, 'root_end': 1, 'complete': 1}
+VERIFIED 29 {'shard': 1, 'root_begin': 1, 'keep': 1684, 'dual': 3334, 'split': 368, 'root_end': 1, 'complete': 1}
+VERIFIED 25 {'shard': 1, 'root_begin': 1, 'keep': 21465, 'dual': 24349, 'split': 16938, 'root_end': 1, 'complete': 1}
+VERIFIED 36 {'shard': 1, 'root_begin': 1, 'keep': 25666, 'dual': 30826, 'split': 21183, 'root_end': 1, 'complete': 1}
+CHECKED 45 of 45
