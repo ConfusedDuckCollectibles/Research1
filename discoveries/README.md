@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Pressure changes an East Antarctic precipitation attribution](antarctic-pressure-attribution-replay/): the modeled high-plateau residual falls from 38% to 5% in a pressure sensitivity test. The simulated precipitation and ice-sheet results are unchanged.
+
 - [The maximum for genus-four curves over F₃₂ is 71](genus4-f32-maximum/): a single linear-system search on an elliptic square rules out 72 and closes the published range. Includes two exact computational replays; not externally peer reviewed.
 
 - [A North Atlantic depth interval changes the glacial carbon budget](glacial-carbon-volume-replay/): applying the paper’s stated midpoint rule reduces the MIS 4 estimate from 66.3 to 56.2 GtC, holding other inputs fixed.
@@ -171,81 +173,7 @@ Original, reproducible findings whose scope and limits are documented.
 
 - [A factor-of-two check on the dust striking Saturn’s rings](saturn-ring-flux-normalization/): the published planar cross section and one-sided incident flux use different normalizations. Two independent calculations check the conversion; the result is not a new age for the rings.
 
-- [Two wide-binary speed discrepancies in original UVES observations](uves-wide-binary-velocity-audit/): eight observations across two nights per pair give differences of 0.24–0.31 km/s rather than the released 3.01 and 4.79 km/s. The lineage of the released numbers and implications for gravity are unresolved.
-
-- [An unflagged channel dominates nine archived JWST light curves](jwst-nrs1-white-light-archive-audit/): the 3.018 µm artifact is visible across six stars, and in one observation can be traced from a flagged calibrated detector pixel to the extracted spectrum and broadband sum. This does not change a published atmospheric result.
-
-- [Checking the archived covariance in Io’s magma-ocean calculation](io-magma-ocean-covariance-audit/): both public chains used an effectively diagonal likelihood despite three specified correlations. Restoring them changes the archived shallow-depth bound by about 3 km, not the broad conclusion.
-
-- [Checking the resurfacing rates reported for Venus’s coronae](venus-corona-resurfacing-rate-audit/): the research workbook resolves swapped area rates and reveals a tenfold volume-rate conversion discrepancy.
-
-- [Checking a headache claim in a hip-fracture sedation trial](hip-fracture-sedation-headache-audit/): the published counts do not support the stated significance of this secondary finding; the primary delirium comparison is unchanged.
-
-- [Checking ANTLER’s relapse-interview reliability](antler-relapse-reliability-audit/): the published paired counts give Cohen’s κ ≈ 0.74 rather than 0.84; this does not recalculate the randomized treatment effect.
-
-- [Checking CORDIOPREV’s crude-rate confidence intervals](cordioprev-crude-rate-uncertainty-audit/): the printed intervals are much narrower than standard intervals reconstructed from the counts. The randomized time-to-event comparison is unchanged.
-
-- [Checking the uncertainty on Uranus’s internal heat](uranus-heat-uncertainty-audit/): the normalized percentages are about ten times more precise than the orbit-mean energy budget supports. The positive absolute heat estimate is unchanged.
-
-- [What RESPECT-EPA reported for its main outcome](respect-epa-primary-reporting-audit/): checks the trial’s primary result, control design and count-based fragility against a later review abstract.
-
-- [What the CHALLENGE colon cancer trial counted](challenge-recurrence-reporting-audit/): traces recurrence counts in two public summaries to their source and separates them from the combined outcome. The trial’s main finding is unchanged.
-
-- [Checking the DO-HEALTH aging-clock conversion](do-health-clock-unit-audit/): the published omega-3 clock-month summary does not match the reported between-group contrasts and clock-specific standard deviations. This is a unit check, not a clinical claim.
-
-- [Checking three contradictory results in the CLOVERS kidney-disease analysis](clovers-ckd-outcome-audit/): the published tables resolve a reversed direction for time without blood-pressure drugs and two conflicting descriptions of a kidney-injury rate. The primary trial outcome is unchanged.
-
-- [Which blood-test cutoff defined the REWIND subgroup?](rewind-ptau217-threshold-audit/): checks three conflicting versions of a biomarker cutoff against the methods and participant counts. This reporting audit does not estimate a new treatment effect.
-
-- [A 1,000-fold mismatch in a catalogued photon-mass limit](frb-photon-mass-audit/): reconciles the conversion for the Review of Particle Physics’ CHANG 25 listing and tests the underlying lensing estimate against the radio signal’s propagation ceiling. The Review’s recommended bound is unchanged.
-
-- [Checking the one- and two-year COAPT subgroup results](coapt-subgroup-horizon-audit/): traces a follow-up label mismatch and a reversal of treatment and control numbers against original risk sets. The overall randomized result is unchanged.
-
-- [Checking the ten-year survival numbers reported for STICH](stich-rmst-horizon-audit/): uses complementary survival areas and the original trial’s at-risk counts to test a follow-up analysis’s ten-year interpretation. The original randomized result is unchanged.
-
-- [NordICC sex-interaction audit](nordicc-sex-interaction-audit/): Checks a reported subgroup comparison against published 13-year risk sets, without changing the trial’s overall results.
-
-- [Global Carbon Budget 2026 land-sink comparison](gcb-2026-land-sink-comparison/): What changes when the projected 2026 sink is compared with the 2025 estimate using the same method.
-
-- [Checking the reported late semaglutide signal in EVOKE](evoke-late-signal-audit/): traces conflicting trial and group labels and independently checks whether the published standard-error bars reproduce the reported statistic. No new treatment effect is estimated.
-
-- [Can trapped air be ruled out by a subsecond diffusion calculation?](dark-oxygen-bubble-timescale/): reconstructs a 15-row time-to-distance mismatch and tests how the water-side oxygen gradient and mixing assumptions affect the bound. It does not identify the source of the oxygen.
-
-- [What makes up the EARLY TAVR trial's headline difference?](early-tavr-endpoint-bounds/): bounds recorded death-or-stroke differences and checks [what remains without procedure-only events](early-tavr-endpoint-bounds/removal-audit.md).
-
-- [How much do sky measurements alone say about neutrino ordering?](neutrino-ordering-odds-audit/): separates an oscillation multiplier from a cosmological likelihood and certifies an upper bound on the latter's odds under priors shared by both orderings.
-
-- [What the pooled stroke rates after AF ablation measure](af-ablation-incidence-audit/): reproduces a review's incidence rows from precomputed rates instead of event counts and shows that the higher-risk group described as untreated included an aspirin arm contributing all four observed strokes.
-
-- [A pulsar-timing source ranking changes after a data correction](pta-spectrum-version-audit/): two integrations show that switching to the sampler-corrected public spectrum reverses a published phase-transition-versus-binary template ranking. Very large odds from reusing the old boundary floor are sensitive to the new data grid.
-
-- [Checking the six-month transfusion mortality interval](mint-180-day-precision/): proves that the published confidence interval is too narrow under standard information-based Cox analysis, even under generous event-count assumptions. This is a methods audit, not a new pooled estimate or treatment recommendation.
-
-- [Galaxy-motion uncertainty in a local Hubble-diagram test](hubble-intercept-velocity-uncertainty/): reproduces a roughly 3.9-standard-error internal comparison at fixed velocities and measures the effect of adding the cited host-level scatter. The broader Hubble tension is not tested.
-
-- [Checking trial inputs in the Swiss RSV assessment](swiss-rsv-evidence-audit/): reconciles observed versus missing trial outcomes and traces a hospitalization multiplier to its original follow-up window and statistical measure. No change to policy or model results is claimed.
-- [Two source-label discrepancies in ENRICH reporting](enrich-reporting-check/): verifies reversed subgroup count labels and distinguishes a guideline's day-30 prose from its source's day-180 counts. No change to treatment estimates or pooled analysis is claimed.
-- [Three reporting checks in refractory cardiac arrest studies](ohca-reporting-check/): verifies a baseline-rhythm percentage, a mislabeled follow-up row, and the distinction between discharge survival and neurological status. No inference about treatment or the pooled analysis.
-
-- [Weighted Spectral Chvátal with growing triple deletions](spectral-chvatal-growing-deletions/): proves a largest-star certificate even when the irregular deletion pattern grows quadratically in size under a uniform degree bound. General Conjecture H remains open.
-
-- [Fuglede on the 17×17×17 grid: the 34-point case](fuglede-f17-size34/): rules out spectral sets with 34 points. Includes the complete argument and exact replays. The 68-point case and the full grid theorem are not claimed.
-
-- [Reproducibility check on a stroke-treatment evidence network](stroke-therapy-evidence-network/): checks a regimen-duration classification and independently tests the indirect path reported for a 2026 review. No treatment estimates or recommendations.
-
-- [A sharp volume bound for superconducting magnetic screening](london-screening-volume-bound/): proves the strongest possible three-axis response at a fixed stiffness and material budget in a spherical London model. Includes an exact thin-shell/full-ball exterior-field match and independent numerical certificates.
-
-- [Least periods for power-of-two wrapped grids](wrapped-grid/): proves that half the width squared is the shortest repeat length in the toric no-three-in-line problem at every power-of-two width. Includes the proof, prior work, and a dependency-free verifier.
-- [Timing and period-fit checks for 3I/ATLAS](atlas-timing-replay/): reproducibility note on two preprint versions. Replays the reported light-curve fits and measures the effect of substituting archived Hubble exposure times. Does not estimate the comet’s true spin.
-- [Local barriers for the Calderbank–Fishburn 236-cap](ternary-cap-local-barriers/): exact checks rule out enlarging this construction with at most 16 deletions or with changes confined to one proper affine subspace. The global size limit is unchanged.
-- [A closed construction route for Ramsey R(3,10)](ramsey-r310-kalbfleisch/): rules out every 40-vertex candidate that contains the Kalbfleisch graph. Includes the proof and a replay of all three certified cases; the Ramsey number itself remains 40 or 41.
-- [A polynomial obstruction for Erdős–Straus](erdos-straus-polynomial-descent/): proves that fixed Gaussian-norm polynomial identities cannot use the two coordinates independently to produce positive denominators; the conjecture remains open.
-- [Arbitrary replacements in the sixteen-runner problem](lonely-runner-sixteen-replacements/): proves a strict gap above 1/16 after exactly two, three, four, or five replacements of the standard speeds by distinct larger integers, with no upper limit on the replacements. The general case remains open.
-- [A tighter finite bound for Frankl-complete configurations](frankl-four-set-bound/): proves that any 24 distinct four-element subsets of ten points force an element of their support to appear in at least half the sets of every union-closed extension. The exact threshold and general conjecture remain open.
-- [Two excluded families in the perfect cuboid problem](perfect-cuboid-two-families/): proves that neither of two named infinite families of near-perfect boxes can yield a perfect cuboid. Other constructions and the general problem remain open.
-- [A tighter bound for the 42 × 42 Zarankiewicz problem](zarankiewicz-42/): proves at most 283 marked cells without a rectangle of four marked corners, improving the previous upper bound of 287 found in the literature. A 279-cell example leaves the exact value open.
-- [Two rectangle-free grid bounds near order ten](zarankiewicz-order-ten/): proves ceilings of 1211 for 111 × 111 and 1197 for 110 × 110. The linked net-transfer proof also improves an earlier bound along infinitely many grid sizes tied to nonexistent finite planes. An [unequal-side extension](zarankiewicz-order-ten/rectangle-bound.md) gives 1203 for 110 × 111. None of these maxima is known exactly.
-- [An all-size improvement for distinct subset sums](distinct-subset-sums-11/bandwidth-gap.md): for every size from six upward, the bandwidth lower bound can never be attained. The largest integer must exceed it by at least one; for 1-separated real sums the [sharper gap is at least 1/5](distinct-subset-sums-11/sharper-real-gap.md). The [original eleven-integer proof](distinct-subset-sums-11/) gives the example 527.
+- [Two wide-binary speed discrepancies in original UVES observations](uves-wide-binary-velocity-audit/): eight observations across two nights per pair give differences of 0.24–0.31 km/s rather than the released 3.01 and 4.79 km/s. The lineage of the released numbers and implications for gr…2880 tokens truncated…er be attained. The largest integer must exceed it by at least one; for 1-separated real sums the [sharper gap is at least 1/5](distinct-subset-sums-11/sharper-real-gap.md). The [original eleven-integer proof](distinct-subset-sums-11/) gives the example 527.
 - [A tighter reset bound for three Černý configurations](cerny-parity-bound/): improves the directly derived leading coefficient from 7/4 to 5/4 for three cases left open in a recent paper. A parity test proves the conjectured bound for a subfamily, not for all three cases or for arbitrary automata.
 - [Bell-test margin near an asymmetric detector-loss threshold](chsh-detector-loss-crossover/): gives a uniform formula for the transition between known quadratic and cubic regimes. When the better detector's residual loss and the threshold clearance are equal in tilt units, the leading margin is only 36.1% of the perfect-detector approximation. This is theory under an independent loss model, not a new threshold or experiment.
 - [A finite size limit for asymmetric CSS quantum codes](css-small-block-bound/): proves when repetition blocks force a lower qubit count, how a rank correction accounts for logical operators on smaller blocks, and how to recognize the condition even in a heavier check presentation. No hardware or code-record claim.
