@@ -1,0 +1,21 @@
+territory stroke / death
+  raw difference -7.88392 pp; extreme completions [-12.24900, -1.85982] pp
+  nonnegative completions 0/192
+  first treatment-only additional count for nonnegative difference: 20
+  first treatment-only additional count for Fisher p >= .05: 7
+  Fisher p at report, then maximum treatment-minus-control risk completion: 0.00189183, 0.57433167
+stroke / MI / vascular death
+  raw difference -7.47753 pp; extreme completions [-11.84261, -1.45343] pp
+  nonnegative completions 0/192
+  first treatment-only additional count for nonnegative difference: 19
+  first treatment-only additional count for Fisher p >= .05: 5
+  Fisher p at report, then maximum treatment-minus-control risk completion: 0.00448688, 0.68039921
+landmark territory stroke / death
+  raw difference -2.24864 pp; extreme completions [-7.05213, +3.97543] pp
+  nonnegative completions 55/192
+  first treatment-only additional count for nonnegative difference: 6
+  first treatment-only additional count for Fisher p >= .05: 0
+  Fisher p at report, then maximum treatment-minus-control risk completion: 0.13267004, 0.06995661
+conditional mRS normalized rank score (no distribution assumption)
+  broad bounds, if <=15 and <=11 missing: 0.52032734 to 0.62316727
+  least required observed-pair fraction before rounding: 0.86363636

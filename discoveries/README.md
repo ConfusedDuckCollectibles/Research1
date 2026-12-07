@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [BASIS three-year stroke differences survive missing visits in direction, but later-year differences can flip](basis-three-year-missingness/): published count and conditional disability-rank bounds separate sustained cumulative advantage from ongoing benefit.
+
 - [Rothera wet-snow radar contrast survives two code differences](rothera-radar-method-replay/): peak-selection changes little in the mean, and a physically written Fresnel calculation recovers the published scale.
 
 - [Infinitely many gravity-balance points for widely separated shells](lacunary-newtonian-equilibria/): a force-degree proof needs neither spherical symmetry nor convergence of the unnormalized potential.
