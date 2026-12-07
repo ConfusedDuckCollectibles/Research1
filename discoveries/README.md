@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Genus-four curves over F101 have at most 178 points](genus4-f101-interval/): Gaussian polarization obstructions exclude 179–182, and an explicit curve attains 176.
+
 - [PREVENT-2 changed biopsy grade yield, not overall detection](prevent2-biopsy-grade-yield/): reconstructs the three grade categories and flags an impossible seven-day pain entry in the trial registry.
 
 - [Andromeda’s binding-mass estimate changes with the Gaia star sample](andromeda-binding-star-sample/): the full-sample calculation reproduces, but color-selected motions materially change it under the same dynamical assumptions.
