@@ -34,3 +34,5 @@ Negate each of the two Gaussian coordinates separately. The signs preserve D4 or
 The only remaining candidate at 178 is `(T+19)^4`, with CM discriminant −43 rather than −4. Neither its existence nor the exact maximum is established.
 
 Reproduce with SymPy: run `python3 weil178.py`, `python3 check178.py`, and `python3 fiber20.py`. The follow-up is independently reproducible, not externally peer reviewed.
+
+Follow-up: [symmetry and polarization exclusions for the pure case](pure178/README.md). The interval remains [176,178].
