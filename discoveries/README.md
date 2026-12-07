@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Greenland’s warm-extreme trend replays, but two dry-event slopes are mislabeled](greenland-warm-extremes-trend-replay/): the released series reproduce the 59% decomposition; Figure 3b’s slopes do not match its own fit, and gradual-change sensitivity checks do not establish discrete breaks.
+
 - [The maximum for genus-four curves over F₈₉ is 160](genus4-f89-maximum/): exact cover and Schottky computations rule out 161 and 162, closing the published range. Includes a replayable proof package; not externally peer reviewed.
 
 - [An open-universe check changes a backreaction fit](buchert-radial-ruler-limit/): a metric radial BAO ruler restores the open-FLRW limit and raises the minimum compressed DESI χ² by 30–47 in two template geometries. This is a conditional sensitivity test, not a galaxy-catalog reanalysis.
