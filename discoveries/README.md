@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Eleven distinct subset sums need a weight of at least 527](eleven-distinct-subset-sums/): the Harper endpoint forces an exact collision. Two finite replays accompany the proof; the optimum remains open.
+
 - [An Izanamisia plot reflects the astrometric residuals](izanamisia-astrometry-figure-replay/): exact vector extraction identifies the plotting discrepancy; a separate approximate refit still gives about 5.40 solar masses.
 
 - [The J1351+0039 optical aperture conversion does not replay](j1351-optical-aperture-replay/): the published magnitude limits imply eight times the stated aperture area. The available images do not confirm a stellar counterpart or prove that the cloud is starless.

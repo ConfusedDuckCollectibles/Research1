@@ -1,0 +1,4 @@
+Q8: no violating count profile for 27 forced conditions
+Q7: no violating count profile for 18 forced conditions
+Q6: no violating count profile for 14 forced conditions
+Second finite replay passed.
