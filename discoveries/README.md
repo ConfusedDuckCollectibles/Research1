@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Regional warming benchmark coverage depends on which model runs define the target](ar6-warming-reference-calibration/): the archived 90% reproduces, but fixed-factor coverage drops to 85% against unused simulation members.
+
 - [APOLLO’s fewer painful light reactions survive capping frequent reports](apollo-phototoxic-recurrence/): capped counts favor bitopertin at two episodes per person, but the joint reaction-and-dizziness result remains uncertain.
 
 - [Four withdrawals do not explain the TransIT failure-free survival gap in a specified sensitivity test](transit-aplastic-anemia-censoring/): aggregate survival-curve bounds distinguish rescue recommendations from longer survival.

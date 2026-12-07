@@ -1,0 +1,47 @@
+archived-including test member score mean by scheme [6.9925 7.0556 6.3325 6.0547 7.8195 6.9229 4.788 ] largest diff from figure 1.0658141036401503e-14
+winner counts: {'Region': np.int64(3), 'Regions within Continent': np.int64(3), 'Continent': np.int64(2), 'LSAT': np.int64(4), 'Region + LSAT': np.int64(21), 'Continent + LSAT': np.int64(12), 'Raw prior': np.int64(1)}
+Region + LSAT second-place regions: 11
+unmasked-including test member score mean by scheme [6.9925 7.0556 6.3325 6.0547 7.8195 6.9229 4.788 ] largest diff from figure 1.0658141036401503e-14
+winner counts: {'Region': np.int64(3), 'Regions within Continent': np.int64(3), 'Continent': np.int64(2), 'LSAT': np.int64(4), 'Region + LSAT': np.int64(21), 'Continent + LSAT': np.int64(12), 'Raw prior': np.int64(1)}
+Region + LSAT second-place regions: 11
+archived-siblings only score mean by scheme [5.9237 6.0611 5.6801 5.5269 6.4698 6.1247 4.5796] largest diff from figure 4.322039494850497
+winner counts: {'Region': np.int64(2), 'Regions within Continent': np.int64(5), 'Continent': np.int64(4), 'LSAT': np.int64(5), 'Region + LSAT': np.int64(17), 'Continent + LSAT': np.int64(10), 'Raw prior': np.int64(3)}
+Region + LSAT second-place regions: 16
+unmasked-siblings only score mean by scheme [5.9237 6.0611 5.6801 5.5269 6.4698 6.1247 4.5796] largest diff from figure 4.322039494850497
+winner counts: {'Region': np.int64(2), 'Regions within Continent': np.int64(5), 'Continent': np.int64(4), 'LSAT': np.int64(5), 'Region + LSAT': np.int64(17), 'Continent + LSAT': np.int64(10), 'Raw prior': np.int64(3)}
+Region + LSAT second-place regions: 16
+same three max fig4 coverage discrepancy 1.4210854715202004e-14
+same three coverage [91.83574879 85.89371981 90.9178744  90.04830918 90.         89.22705314
+ 93.04347826] global_region range 80.0 100.0 20
+same three pooled .90 scale 1.3098998378041382 LOMO scales 1.159043753613827 1.3576799705356464 LOMO coverage 89.56521739130436
+same three whole model coverage at 1.31: [ 99.28  95.65  84.06  90.58  86.23  52.17  77.54  95.65  85.51  96.38
+  97.83 100.    98.55  97.1   93.48]
+other two max fig4 coverage discrepancy 22.22222222222223
+other two coverage [88.45410628 80.6763285  89.17874396 88.55072464 84.7826087  85.4589372
+ 93.09178744] global_region range 60.0 95.55555555555556 36
+other two pooled .90 scale 1.6078480831695117 LOMO scales 1.423738342066142 1.6581507700240448 LOMO coverage 89.66183574879227
+other two whole model coverage at 1.31: [95.65 93.48 71.74 84.06 86.23 47.1  68.84 89.86 78.99 95.65 96.38 97.83
+ 90.58 88.41 86.96]
+Two-sibling cross-product RMS in degC: [0.3728  0.35489 0.38575 0.38986 0.30474 0.35798 0.4421 ]
+Rank-first region counts for cross-product loss: [ 1  3  3  5 19 13  2]
+Region + LSAT minus Region paired loss and 95% block interval: [-0.04612 -0.10963  0.0013 ]
+Region + LSAT minus Regions within Continent paired loss and 95% block interval: [-0.03309 -0.07101 -0.00472]
+Region + LSAT minus Continent paired loss and 95% block interval: [-0.05594 -0.10926 -0.01335]
+Region + LSAT minus LSAT paired loss and 95% block interval: [-0.05913 -0.13459 -0.01157]
+Region + LSAT minus Continent + LSAT paired loss and 95% block interval: [-0.03529 -0.07511 -0.00924]
+Region + LSAT minus Raw prior paired loss and 95% block interval: [-0.10259 -0.2633   0.0023 ]
+Sibling-reference coverage difference, paired block interval: -5.217391304347827 [-6.95652174 -3.52657005]
+CNA counts out of 45: 36 32
+ESB counts out of 45: 37 27
+EAS counts out of 45: 38 36
+NCA counts out of 45: 37 35
+NEU counts out of 45: 38 35
+RFE counts out of 45: 37 36
+MED counts out of 45: 38 35
+GIC counts out of 45: 40 40
+Remaining warming panel a central range: 0.07968941306504179 0.3277617925283765
+Regions with a positive lower bound: 0
+Regions whose full interval lies within each tolerance: {0.1: 0, 0.2: 0, 0.25: 1, 0.3: 5, 0.5: 26, 1.0: 45}
+Remaining warming panel b central range: 0.3756776704724121 1.5451627362052134
+Regions with a positive lower bound: 43
+Regions whose full interval lies within each tolerance: {0.1: 0, 0.2: 0, 0.25: 0, 0.3: 0, 0.5: 0, 1.0: 10}
