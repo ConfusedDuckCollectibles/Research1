@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [ARTEMIS-008’s 15 withdrawals cannot erase its one-year survival gap](artemis-consent-withdrawal/): an aggregate Kaplan–Meier bound tests a specific censoring concern without reconstructing patient records.
+
 - [An archived permafrost series repeats a different catchment](polygon-permafrost-plotting-audit/): vector replay recovers the Brooks Foothills curve and bounds the effect of incomplete late-period tables on drying.
 
 - [More surgeries alone cannot explain the Neotorch pathology result](neotorch-surgery-selection/): sharp bounds separate a robust tumor-response finding from the less certain postsurgical event comparison.

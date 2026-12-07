@@ -1,0 +1,11 @@
+Control upper after retaining 15 withdrawals as alive through 12 months: 58.430%
+Residual treatment-minus-control estimate lower bound: 6.020 pp
+Number of maximally favorable withdrawals needed before this conservative test can fail: 25
+Illustrative if all 15 withdrew before any event and the rest have unchanged 12-month status estimate: 46.982%
+Small risk-set exact checks pass.
+month  3 proportions approx 0.969/0.912; areas 2.958/2.911; diff 0.048 [0.037,0.050]
+month  6 proportions approx 0.868/0.743; areas 5.738/5.388; diff 0.350 [0.339,0.353]
+month  9 proportions approx 0.785/0.554; areas 8.240/7.316; diff 0.924 [0.912,0.930]
+month 12 proportions approx 0.638/0.435; areas 10.396/8.769; diff 1.626 [1.615,1.633]
+month 15 proportions approx 0.565/0.358; areas 12.178/9.906; diff 2.271 [2.260,2.279]
+month 18 proportions approx 0.515/0.261; areas 13.762/10.834; diff 2.928 [2.918,2.936]
