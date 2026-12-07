@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Can NEXAF identify who spent less time in atrial fibrillation?](nexaf-always-recurrent/): the randomized average improvement reproduces, but the causal sign among people who would recur either way depends on an unobserved recurrence assumption.
+
 - [260,941 sharper genus-four upper bounds from CM −163](genus4-cm163-spectrum/): all 11,438 polarizations checked, with 100 geometric exceptions among 261,041 eligible prime fields up to one trillion.
 
 - [SYNSTAR01 progression benefit and global-health scoring](synstar01-safety-qol/): the published scoring text conflicts with the questionnaire manual; response without severe toxicity is not identified by the margins.
