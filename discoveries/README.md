@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [SYNSTAR01 progression benefit and global-health scoring](synstar01-safety-qol/): the published scoring text conflicts with the questionnaire manual; response without severe toxicity is not identified by the margins.
+
 - [The CM −67 genus-four reduction spectrum](genus4-cm67-spectrum/): 301 polarizations, 275 split exceptional primes, 339 sharper bounds, and exact maxima at 479, 887, and 2179.
 
 - [STAR-TREC’s early surgery difference is concentrated before surveillance](star-trec-phase-timing/): phase III shows a smaller difference, and adversarial missing outcomes cannot reverse the observed phase III contrast.
