@@ -1,0 +1,6 @@
+All 16 fixed-suffix cuts and all local same-layer identities verified.
+Dimension 10: direct neighborhoods and all 16 cut identities agree.
+Dimension 11: direct neighborhoods and all 16 cut identities agree.
+Dimension 12: direct neighborhoods and all 16 cut identities agree.
+Dimension 13: direct neighborhoods and all 16 cut identities agree.
+Dimension 14: direct neighborhoods and all 16 cut identities agree.
