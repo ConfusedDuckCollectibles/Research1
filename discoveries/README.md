@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [An archived permafrost series repeats a different catchment](polygon-permafrost-plotting-audit/): vector replay recovers the Brooks Foothills curve and bounds the effect of incomplete late-period tables on drying.
+
 - [More surgeries alone cannot explain the Neotorch pathology result](neotorch-surgery-selection/): sharp bounds separate a robust tumor-response finding from the less certain postsurgical event comparison.
 
 - [Forecasting XRISM's ability to separate foreground gas around 3.516 keV](xrism-dark-window-line-confusion/): a synthetic Poisson check quantifies sensitivity to foreground width, centroid and halo assumptions.

@@ -1,0 +1,48 @@
+SSP2 scale 36.8236328707993 64.09267802853658 ground max 0.00012081096526641516
+Brooks Foothills RMSE 0.11588301003920136 max 0.32051455008459784 2099 paper/archive 1.584879142565786 1.481724369971
+Brooks-minus-Prudhoe archived max 0.0 year of largest Brooks figure-vs-workbook difference 2091 years >1mm 88 signed minimum/maximum -0.1553147277102369 0.32051455008459784
+Anaktuvuk RMSE 7.0796035284386e-05 max 0.00020615903900345067 2099 paper/archive 1.5929984042893546 1.592975999996
+Utqiagvik RMSE 6.341226468544592e-05 max 0.00020505176989438212 2099 paper/archive 1.1330223790916447 1.133061509929
+Prudhoe RMSE 6.175024235504518e-05 max 0.00013874001285985038 2099 paper/archive 1.481684461446445 1.481724369971
+SSP2 no precip scale 36.8252315757519 235.55995934152273 ground max 0.00011589090326525567
+Brooks Foothills RMSE 6.719328512157677e-05 max 0.00016995320773061096 2099 paper/archive 1.4552256016409435 1.455318999991
+Anaktuvuk RMSE 6.261474421127412e-05 max 0.00020241489849492922 2099 paper/archive 1.5322653239682416 1.532298758293
+Utqiagvik RMSE 6.970653094138012e-05 max 0.0002628687974226551 2099 paper/archive 1.06095754601975 1.06100240939
+Prudhoe RMSE 6.562315965863105e-05 max 0.00019179007369807266 2099 paper/archive 1.4334735214407894 1.433544146393
+SSP5 scale 22.980389354404874 64.03232860471637 ground max 0.00017515753699734603
+Brooks Foothills RMSE 0.00013298412932706753 max 0.0003991909655574055 2099 paper/archive 2.4342933733088215 2.434204199989
+Anaktuvuk RMSE 0.00016004989883131257 max 0.0004888660321131777 2099 paper/archive 3.3904129491444124 3.390159799995
+Utqiagvik RMSE 0.00011118662294982576 max 0.0002816112190360265 2099 paper/archive 1.5519319936155775 1.551785246458
+Prudhoe RMSE 0.0001982458257055869 max 0.0007813146908848267 2099 paper/archive 2.3857303443173565 2.385559799997
+Figure3-Anaktuvuk.xlsx archived rows 30 30 29 terminal near-zero 2
+  no subsidence: early 0.5596; late stored 1.3313; complete-30 late-minus-early [+0.6612,+1.2133]
+  uniform: early 0.5248; late stored 0.2798; complete-30 late-minus-early [-0.2486,-0.1908]
+  random: early 0.8028; late stored 0.5057; complete-30 late-minus-early [-0.3215,-0.2831]
+  clustered: early 0.8217; late stored 0.5197; complete-30 late-minus-early [-0.3122,-0.2715]
+Figure3-BrooksFoothills.xlsx archived rows 30 30 29 terminal near-zero 1
+  no subsidence: early 0.8118; late stored 1.3580; complete-30 late-minus-early [+0.3097,+0.8383]
+  uniform: early 0.8676; late stored 0.1897; complete-30 late-minus-early [-0.6917,-0.6614]
+  random: early 0.8699; late stored 0.4192; complete-30 late-minus-early [-0.4573,-0.4375]
+  clustered: early 0.8699; late stored 0.4326; complete-30 late-minus-early [-0.4395,-0.4203]
+Figure3-Prudhoe.xlsx archived rows 30 30 29 terminal near-zero 1
+  no subsidence: early 1.0150; late stored 1.3971; complete-30 late-minus-early [+0.3507,+0.8953]
+  uniform: early 1.2043; late stored 0.3689; complete-30 late-minus-early [-0.8468,-0.7646]
+  random: early 1.2464; late stored 0.6889; complete-30 late-minus-early [-0.6087,-0.4113]
+  clustered: early 1.2679; late stored 0.7566; complete-30 late-minus-early [-0.5807,-0.3319]
+Figure4-Anaktuvuk.xlsx archived rows 30 30 29 terminal near-zero 2
+  no subsidence: early 5.3038; late stored 6.7981; complete-30 late-minus-early [+1.0139,+2.5484]
+  uniform: early 6.5737; late stored 11.0369; complete-30 late-minus-early [+4.2735,+6.0764]
+  random: early 6.5734; late stored 10.7157; complete-30 late-minus-early [+3.6929,+5.7669]
+  clustered: early 6.5734; late stored 10.7583; complete-30 late-minus-early [+3.6705,+5.7186]
+Figure4-Prudhoe.xlsx archived rows 30 30 29 terminal near-zero 1
+  no subsidence: early 4.8562; late stored 6.4875; complete-30 late-minus-early [+1.1210,+2.0631]
+  uniform: early 6.0048; late stored 10.4891; complete-30 late-minus-early [+4.4465,+7.7405]
+  random: early 5.9389; late stored 10.1236; complete-30 late-minus-early [+3.8438,+7.6990]
+  clustered: early 5.9407; late stored 10.0935; complete-30 late-minus-early [+3.7055,+7.8428]
+Figure4-Utqiagvik.xlsx archived rows 30 30 29 terminal near-zero 0
+  no subsidence: early 7.5416; late stored 9.9959; complete-30 late-minus-early [+2.2226,+2.6200]
+  uniform: early 10.2914; late stored 16.5235; complete-30 late-minus-early [+6.1796,+6.3737]
+  random: early 9.9972; late stored 14.8362; complete-30 late-minus-early [+4.3021,+5.1514]
+  clustered: early 9.9296; late stored 15.0240; complete-30 late-minus-early [+4.2031,+5.3029]
+Brooks Foothills axis-derived plot ALT at 2099 1.5848
+Prudhoe axis-derived plot ALT at 2099 1.4816
