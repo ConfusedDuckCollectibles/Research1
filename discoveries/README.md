@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [A complete genus-four CM reduction spectrum at discriminant −43](genus4-f101-interval/cm43-spectrum/): all 69 polarizations give a 45-prime exception list and 278 finite-field upper bounds.
+
 - [CELESTIMO’s severe-infection excess cannot be assigned entirely to COVID in the safety sample](celestimo-response-infection/): the smallest non-COVID difference is modest, and response without severe infection remains uncertain.
 
 - [A lunar gravitational-wave gap does not have a fixed localization cost](lgwa-one-hour-gap/): public noise curves and orbital geometry show late gaps are more consequential when signal phase is unknown.

@@ -4,7 +4,7 @@
 
 ## 1. What was left
 
-The [initial reduction](../README.md) excludes 179 and above and gives a curve with 176 points. The [177 proof](../mixed177/) excludes 177. At 178, the [mixed-isogeny exclusions](../CANDIDATE178.md) leave only the fourth power of the ordinary elliptic type of trace −19, with endomorphism order O of discriminant −43. The [symmetry and covering checks](../pure178/elliptic-cover/) reduce the 69 indecomposable principal polarizations in [Schiemann's list](https://www.math.uni-sb.de/ag/schulze/Hermitian-lattices/D-43/dim4) to labels **15, 17, 24, 25, 28, 29**. We test precisely these remaining classes without assuming that their curves have automorphisms.
+The [initial reduction](../README.md) excludes 179 and above and gives a curve with 176 points. The [177 proof](../mixed177/) excludes 177. At 178, the [mixed-isogeny exclusions](../CANDIDATE178.md) leave only the fourth power of the ordinary elliptic type of trace −19, with endomorphism order O of discriminant −43. The [symmetry and covering checks](../pure178/elliptic-cover/) reduce the principal polarizations in [Schiemann's list](https://www.math.uni-sb.de/ag/schulze/Hermitian-lattices/D-43/dim4) to labels **15, 17, 24, 25, 28, 29**. We test precisely these remaining classes without assuming that their curves have automorphisms.
 
 ## 2. A common characteristic-zero lift
 
@@ -68,3 +68,5 @@ python3 check.py
 ```
 
 The [first](swift.txt) and [second](independent.txt) logs record the enclosures and residues. The last script checks the lower-bound witness and residue table using integer arithmetic only; it is not a replacement for the analytic enclosures or the preceding eliminations.
+
+The [complete 69-class calculation](../cm43-spectrum/) independently confirms that only the decomposable classes vanish at either prime over 101, and gives the full ordinary split-prime spectrum.
