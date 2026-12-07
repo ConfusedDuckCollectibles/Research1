@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Bounding occult neck-node detection in ECTOP-2002](ectop-occult-cervical-bounds/): separates surgical pathology from later recurrence and reconstructs the sharp range of chest-node marker performance. This is not a treatment rule.
+
 - [What would distinguish an M87 jet clock from a wobble?](m87-phase-coherence/): the released radio angles distinguish red noise more readily than finite coherence; next-epoch predictions overlap substantially.
 
 - [What survivor exposure can explain in ISCHEMIA-EXTEND](ischemia-competing-exposure/): equal noncardiovascular hazards cannot account for the 11-year point difference given the reported curves. This does not establish harm or a survival advantage.
