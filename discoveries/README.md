@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [AQUILA’s two treatment clocks answer different questions](aquila-sequential-treatment/): randomized survival remains intact, but the published margins cannot isolate efficacy of later therapy.
+
 - [Greenland’s 59% extreme-weather surface-mass diagnostic reproduces through 2023](greenland-extremes-smb-window/): the public figure inputs omit 2024, and warm–wet losses rose mainly per event day in the archived windows.
 
 - [A genus-four curve over F167 with 265 points](genus4-f167-interval/): one possible Frobenius type remains at 266.

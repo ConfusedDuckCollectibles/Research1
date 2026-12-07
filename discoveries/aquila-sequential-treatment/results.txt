@@ -1,0 +1,10 @@
+2024 ITT recorded PFS2 events -6.5012 pp -6.5012 pp
+2024 events among starters -6.5030 pp +8.5863 pp
+2024 events among starters with one extra possible early-arm starter outside safety population -6.9597 pp +8.5863 pp
+2024 progression-first among starters -20.5655 pp +27.6339 pp
+2024 progression-first among starters with one extra possible early-arm starter outside safety population -20.8059 pp +27.6339 pp
+2024 under all six no-subsequent-treatment deaths counted in each arm -0.7887 pp -0.7887 pp
+Under a complete split that counts all six pre-treatment deaths, observed PFS2 events among starters: 19/64 versus 32/105.
+2026 first active-MM regimen use (ITT, one early-arm denominator unknown) -18.4620 pp -17.9466 pp
+2026 any study drug or subsequent active-MM regimen (ITT) +40.3009 pp +40.8163 pp
+Identical synthetic margins, 30-month post-start difference -50.0000 pp +50.0000 pp
