@@ -1,0 +1,18 @@
+11y non-CV observed difference point and rounded range (pp) 1.01 1.0 1.02
+11y non-CV equal hazard exposure bound (pp) -0.17453999282381433 0.314204774032942
+11y non-CV lower bound on supremum and upper bound on infimum of instantaneous hazard ratio under compatible curves 1.081552922588441 1.151007652113803
+11y non-CV upper bound separated by 0.685795225967058 percentage points
+11y CV observed difference point and rounded range (pp) -1.35 -1.36 -1.34
+11y CV equal hazard exposure bound (pp) -0.35382035863905886 0.591079145031566
+11y CV lower bound on supremum and upper bound on infimum of instantaneous hazard ratio under compatible curves 0.8898073859802524 0.9411277496585417
+11y CV lower bound separated by 0.9861796413609412 percentage points
+6y non-CV observed difference point and rounded range (pp) 1.58 1.57 1.59
+6y non-CV equal hazard exposure bound (pp) -0.06620318564072568 0.08131542348123687
+6y non-CV lower bound on supremum and upper bound on infimum of instantaneous hazard ratio under compatible curves 1.4642976064102993 1.543231735824543
+6y non-CV upper bound separated by 1.488684576518763 percentage points
+1y non-CV observed difference point and rounded range (pp) 0.31 0.3 0.32
+1y non-CV equal hazard exposure bound (pp) -0.0011469481546572935 0.00023687386010473575
+1y non-CV lower bound on supremum and upper bound on infimum of instantaneous hazard ratio under compatible curves 4.5168244981846986 5.3484587316334355
+1y non-CV upper bound separated by 0.29976312613989525 percentage points
+global greatest possible survival ratio: 1.0511958629605689
+global maximum non-CV exposure difference (pp) 0.4144305106658048

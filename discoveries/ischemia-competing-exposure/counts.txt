@@ -1,0 +1,7 @@
+Sharp arbitrary relabeling in percentage points: -4.774031 0.554872 -1.882527 3.446376
+Common fractions: CV and non-CV -2.378358 -1.8408 0.513145 1.050703
+Continuous tipping percent attribution gap: 76.83856027688898 21.419678539858815
+Integer allocation CV tipping: 77.77777777777777 (35, 0, 13, 0)
+Integer allocation non-CV tipping: 23.529411764705884 (10, 0, 4, 0)
+Witness CV 0.013913934634035185 -1.3415687521363036
+Witness other -1.2998418613474176 -0.027812956154850608
