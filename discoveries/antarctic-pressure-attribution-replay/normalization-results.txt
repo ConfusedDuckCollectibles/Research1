@@ -1,0 +1,57 @@
+--- 2CO2 ---
+2500 10 125 inc=53.539 archive=48.952 liquid_RH=125.202 ice_RH=139.069 ice_calibrated_650hPa=139.061 model_humidity=95.178 symmetric_model_humidity=95.982
+2500 25 125 inc=55.110 archive=48.312 liquid_RH=123.404 ice_RH=137.124 ice_calibrated_650hPa=137.116 model_humidity=94.188 symmetric_model_humidity=95.144
+2500 100 125 inc=47.316 archive=49.106 liquid_RH=125.568 ice_RH=139.164 ice_calibrated_650hPa=139.156 model_humidity=95.697 symmetric_model_humidity=96.327
+3000 10 49 inc=56.208 archive=43.038 liquid_RH=135.357 ice_RH=149.574 ice_calibrated_650hPa=149.569 model_humidity=95.675 symmetric_model_humidity=96.447
+3000 25 49 inc=56.855 archive=42.951 liquid_RH=135.126 ice_RH=149.351 ice_calibrated_650hPa=149.346 model_humidity=95.777 symmetric_model_humidity=96.525
+3000 100 49 inc=49.821 archive=43.364 liquid_RH=136.323 ice_RH=150.315 ice_calibrated_650hPa=150.310 model_humidity=96.597 symmetric_model_humidity=97.163
+3250 10 20 inc=57.561 archive=37.932 liquid_RH=138.058 ice_RH=152.019 ice_calibrated_650hPa=152.015 model_humidity=93.593 symmetric_model_humidity=94.739
+3250 25 20 inc=58.757 archive=37.573 liquid_RH=136.612 ice_RH=150.460 ice_calibrated_650hPa=150.456 model_humidity=92.941 symmetric_model_humidity=94.201
+3250 100 20 inc=51.802 archive=37.708 liquid_RH=137.198 ice_RH=150.745 ice_calibrated_650hPa=150.741 model_humidity=93.358 symmetric_model_humidity=94.464
+relative reference factor quantiles [2.5105944  3.07001184 3.43716788 3.80124112 4.01617067]
+--- 4CO2 ---
+2500 10 125 inc=139.777 archive=54.675 liquid_RH=141.138 ice_RH=162.748 ice_calibrated_650hPa=162.731 model_humidity=102.488 symmetric_model_humidity=101.669
+2500 25 125 inc=137.802 archive=54.996 liquid_RH=142.120 ice_RH=163.823 ice_calibrated_650hPa=163.806 model_humidity=102.621 symmetric_model_humidity=101.791
+2500 100 125 inc=121.407 archive=54.253 liquid_RH=140.131 ice_RH=160.688 ice_calibrated_650hPa=160.673 model_humidity=102.852 symmetric_model_humidity=101.995
+3000 10 49 inc=146.131 archive=48.896 liquid_RH=155.383 ice_RH=178.396 ice_calibrated_650hPa=178.385 model_humidity=105.304 symmetric_model_humidity=103.705
+3000 25 49 inc=145.391 archive=49.101 liquid_RH=156.023 ice_RH=179.128 ice_calibrated_650hPa=179.116 model_humidity=104.718 symmetric_model_humidity=103.311
+3000 100 49 inc=129.348 archive=48.431 liquid_RH=153.762 ice_RH=175.663 ice_calibrated_650hPa=175.653 model_humidity=104.263 symmetric_model_humidity=103.050
+3250 10 20 inc=152.075 archive=43.752 liquid_RH=159.791 ice_RH=182.973 ice_calibrated_650hPa=182.964 model_humidity=103.261 symmetric_model_humidity=102.269
+3250 25 20 inc=150.533 archive=44.168 liquid_RH=161.465 ice_RH=184.909 ice_calibrated_650hPa=184.900 model_humidity=102.932 symmetric_model_humidity=102.062
+3250 100 20 inc=134.313 archive=43.662 liquid_RH=159.584 ice_RH=181.885 ice_calibrated_650hPa=181.877 model_humidity=102.215 symmetric_model_humidity=101.590
+relative reference factor quantiles [2.5105944  3.07001184 3.43716788 3.80124112 4.01617067]
+--- 6CO2 ---
+2500 10 125 inc=189.166 archive=59.074 liquid_RH=152.844 ice_RH=179.926 ice_calibrated_650hPa=179.901 model_humidity=108.799 symmetric_model_humidity=105.823
+2500 25 125 inc=186.745 archive=59.046 liquid_RH=152.706 ice_RH=179.617 ice_calibrated_650hPa=179.593 model_humidity=108.995 symmetric_model_humidity=105.959
+2500 100 125 inc=163.819 archive=58.537 liquid_RH=151.427 ice_RH=176.976 ice_calibrated_650hPa=176.953 model_humidity=109.345 symmetric_model_humidity=106.337
+3000 10 49 inc=200.407 archive=52.313 liquid_RH=166.697 ice_RH=195.388 ice_calibrated_650hPa=195.371 model_humidity=110.678 symmetric_model_humidity=107.035
+3000 25 49 inc=197.819 archive=52.118 liquid_RH=165.992 ice_RH=194.371 ice_calibrated_650hPa=194.355 model_humidity=110.775 symmetric_model_humidity=107.107
+3000 100 49 inc=175.728 archive=51.360 liquid_RH=163.513 ice_RH=190.297 ice_calibrated_650hPa=190.282 model_humidity=110.275 symmetric_model_humidity=106.922
+3250 10 20 inc=207.724 archive=47.152 liquid_RH=172.937 ice_RH=202.205 ice_calibrated_650hPa=202.191 model_humidity=108.864 symmetric_model_humidity=105.808
+3250 25 20 inc=204.090 archive=46.954 liquid_RH=172.184 ice_RH=201.075 ice_calibrated_650hPa=201.062 model_humidity=109.270 symmetric_model_humidity=106.089
+3250 100 20 inc=181.453 archive=46.354 liquid_RH=169.976 ice_RH=197.310 ice_calibrated_650hPa=197.298 model_humidity=108.828 symmetric_model_humidity=105.928
+relative reference factor quantiles [2.5105944  3.07001184 3.43716788 3.80124112 4.01617067]
+--- 8CO2 ---
+2500 10 125 inc=234.376 archive=62.714 liquid_RH=162.654 ice_RH=194.739 ice_calibrated_650hPa=194.706 model_humidity=114.056 symmetric_model_humidity=108.933
+2500 25 125 inc=234.632 archive=62.340 liquid_RH=161.699 ice_RH=193.552 ice_calibrated_650hPa=193.518 model_humidity=112.900 symmetric_model_humidity=108.196
+2500 100 125 inc=202.988 archive=61.732 liquid_RH=160.081 ice_RH=190.064 ice_calibrated_650hPa=190.034 model_humidity=113.666 symmetric_model_humidity=108.876
+3000 10 49 inc=253.759 archive=55.321 liquid_RH=176.284 ice_RH=210.349 ice_calibrated_650hPa=210.326 model_humidity=115.264 symmetric_model_humidity=109.601
+3000 25 49 inc=252.763 archive=55.249 liquid_RH=176.088 ice_RH=210.060 ice_calibrated_650hPa=210.037 model_humidity=114.406 symmetric_model_humidity=109.077
+3000 100 49 inc=220.234 archive=54.232 liquid_RH=172.881 ice_RH=204.533 ice_calibrated_650hPa=204.513 model_humidity=114.504 symmetric_model_humidity=109.336
+3250 10 20 inc=261.923 archive=50.199 liquid_RH=184.175 ice_RH=219.246 ice_calibrated_650hPa=219.227 model_humidity=114.323 symmetric_model_humidity=108.968
+3250 25 20 inc=260.603 archive=50.188 liquid_RH=184.169 ice_RH=219.181 ice_calibrated_650hPa=219.162 model_humidity=113.490 symmetric_model_humidity=108.463
+3250 100 20 inc=227.758 archive=49.105 liquid_RH=180.212 ice_RH=212.690 ice_calibrated_650hPa=212.674 model_humidity=113.339 symmetric_model_humidity=108.551
+relative reference factor quantiles [2.5105944  3.07001184 3.43716788 3.80124112 4.01617067]
+--- 12CO2 ---
+2500 10 125 inc=337.384 archive=68.937 liquid_RH=179.687 ice_RH=222.357 ice_calibrated_650hPa=222.300 model_humidity=122.471 symmetric_model_humidity=113.381
+2500 25 125 inc=330.533 archive=68.944 liquid_RH=179.750 ice_RH=222.100 ice_calibrated_650hPa=222.044 model_humidity=122.947 symmetric_model_humidity=113.698
+2500 100 125 inc=280.803 archive=67.688 liquid_RH=176.317 ice_RH=215.437 ice_calibrated_650hPa=215.389 model_humidity=122.384 symmetric_model_humidity=113.683
+3000 10 49 inc=369.899 archive=61.752 liquid_RH=197.387 ice_RH=243.890 ice_calibrated_650hPa=243.848 model_humidity=124.636 symmetric_model_humidity=114.508
+3000 25 49 inc=363.978 archive=61.565 liquid_RH=196.784 ice_RH=242.785 ice_calibrated_650hPa=242.744 model_humidity=124.685 symmetric_model_humidity=114.569
+3000 100 49 inc=310.938 archive=59.937 liquid_RH=191.428 ice_RH=233.502 ice_calibrated_650hPa=233.468 model_humidity=123.327 symmetric_model_humidity=114.082
+3250 10 20 inc=383.495 archive=57.026 liquid_RH=209.236 ice_RH=258.219 ice_calibrated_650hPa=258.183 model_humidity=125.187 symmetric_model_humidity=114.749
+3250 25 20 inc=377.689 archive=56.782 liquid_RH=208.382 ice_RH=256.785 ice_calibrated_650hPa=256.750 model_humidity=124.976 symmetric_model_humidity=114.661
+3250 100 20 inc=323.572 archive=54.881 liquid_RH=201.438 ice_RH=245.371 ice_calibrated_650hPa=245.342 model_humidity=122.918 symmetric_model_humidity=113.762
+relative reference factor quantiles [2.5105944  3.07001184 3.43716788 3.80124112 4.01617067]
+49 cells; published, reference-normalized, modeled humidity, symmetric humidity, symmetric efficiency:
+61.752001 197.386718 124.635979 114.507770 -14.507770

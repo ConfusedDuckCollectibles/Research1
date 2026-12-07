@@ -83,7 +83,7 @@ Original, reproducible findings whose scope and limits are documented.
 - [The J1351+0039 optical aperture conversion does not replay](j1351-optical-aperture-replay/): the published magnitude limits imply eight times the stated aperture area. The available images do not confirm a stellar counterpart or prove that the cloud is starless.
 - [J1351+0039 radio centroid check](j1351-radio-centroid/): the core-aperture fit is about 8 km/s faster, but spectral covariance and unequal apertures limit the interpretation.
 
-- [Pressure changes an East Antarctic precipitation attribution](antarctic-pressure-attribution-replay/): the modeled high-plateau residual falls from 38% to 5% in a pressure sensitivity test. The simulated precipitation and ice-sheet results are unchanged.
+- [Why the Antarctic precipitation attribution changes sign](antarctic-pressure-attribution-replay/): a pressure replay and independent humidity decompositions show that the reported 38% residual is not a measured circulation share. The simulated precipitation and ice volumes are unchanged.
 
 - [The maximum for genus-four curves over F₃₂ is 71](genus4-f32-maximum/): a single linear-system search on an elliptic square rules out 72 and closes the published range. Includes two exact computational replays; not externally peer reviewed.
 

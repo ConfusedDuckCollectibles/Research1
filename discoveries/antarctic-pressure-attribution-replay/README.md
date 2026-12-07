@@ -38,4 +38,35 @@ python independent_check.py /path/to/input
 
 The vectorized and independent cell-wise implementations agree on the published, 650 hPa, and standard-height cases. SHA-256 of the archives used: PID `bb2e616b16bf72ea917dd058c8d7d6b8240e796bcc9aed6fae72b7158464b8ac`; 12×CO₂ `5e1c239fd0373235074996b8ed8c0fc50b5e64870eaac9a07a8a1c4859cdef80`.
 
+## Follow-up: the residual can reverse sign without changing the climate simulation
+
+The pressure test above leaves a second assumption untouched: the published temperature calculation divides a **saturation-reference** humidity change by the **simulated baseline** near-surface humidity. Those quantities are not on the same reference scale. In the 49 cells, the ratio of simulated baseline humidity to the 1,000 hPa liquid-saturation reference evaluated at archived temperatures ranges from 2.51 to 4.02 (median 3.44). That ratio is **not** a model relative-humidity estimate: the imposed pressure, phase, and use of time-averaged temperatures make it a diagnostic conversion factor.
+
+Let (P_0,q_0) be the baseline means, (P_1,q_1) the warm-period means, and (s_i) the time mean of the temperature-derived reference at each grid cell. The released recipe assigns (P_0(s_1-s_0)/q_0) to temperature. To test reference normalization alone, rescale the saturation-reference series by (q_0/s_0), so its control mean matches the model by construction. This assigns (P_0(s_1-s_0)/s_0), with no changes to (P,T,q), masks or windows. This tests fractional saturation scaling (as in [Grieger et al.](https://doi.org/10.1175/JCLI-D-14-00787.1)); it assumes the calibration ratio stays constant and is not a reconstruction of monthly humidity. Liquid saturation at 1,000 hPa is intentionally retained in the primary comparison so only normalization changes. The [Murphy–Koop ice-saturation](https://doi.org/10.1256/qj.04.94) and illustrative 650 hPa alternatives are additional sensitivity tests.
+
+An independent check uses no saturation formula: write (P=qM), where (M=P/q) is only an effective precipitation-to-local-humidity ratio. An exact symmetric split at each grid cell gives (Delta P=ar M,Delta q+ar q,Delta M), with bars here denoting arithmetic endpoints. Neither term measures wind or convergence, but together they account for the complete modeled precipitation change without treating an unexplained residual as a circulation observation.
+
+All rows use the same 49 cells, the full preindustrial control, the final 10 warm samples and Gaussian-area weights. Percentages are relative to the area's **increment**, not total precipitation. Only the 12×CO₂ first column is explicitly attributed in the paper; the others apply its released recipe to the remaining fields.
+
+| CO₂ multiplier | Released thermal recipe | Baseline-normalized liquid scaling | Exact symmetric modeled-humidity term |
+|---|---:|---:|---:|
+| 2× | 43.04% | 135.36% | 96.45% |
+| 4× | 48.90% | 155.38% | 103.71% |
+| 6× | 52.31% | 166.70% | 107.04% |
+| 8× | 55.32% | 176.28% | 109.60% |
+| 12× | 61.75% | 197.39% | 114.51% |
+
+At 12×, the complement goes from **+38.25%** in the released calculation to **−97.39%** under baseline-normalized liquid scaling, or **−14.51%** for the exact simulated-humidity split. The latter remains negative at the 2,500 m and 3,250 m cutoffs and when using final 25 or all 100 warm samples. More than 100% means a term is offset, not that the model produces additional precipitation.
+
+**What is and is not identified.** The same archived precipitation and warming support opposite signs in these scalar attributions. This is evidence against interpreting the reported +38% as an independently determined circulation share, **not** evidence that circulation lessens Antarctic precipitation, that this alternative is the true partition, or that the simulated snowfall or ice-sheet resilience is wrong. Near-surface humidity itself can change because of atmospheric transport. A direct test of circulation requires matched vertically resolved humidity and wind, including transient covariance and evaporation, or a controlled model experiment; see the [moisture-budget method of Seager et al.](https://doi.org/10.1175/2010JCLI3655.1). Those fields are not in the six released experiment archives checked. The archive also lacks the precipitation/insolation counterfactual ice-output tables called by the released Figure 6 script; this analysis does not infer unpublished regional counterfactual volumes from that plot.
+
+From the working directory containing the extracted experiment folders, run:
+
+```sh
+python /path/to/normalization.py 12CO2
+python /path/to/normalization_scalar.py
+```
+
+The scalar implementation independently checks the original and normalized formulas and closes the exact symmetric split. [Full results](normalization-results.txt) include the other forcings, masks, and averaging windows. No third-party datasets or scripts are redistributed.
+
 Independent, AI-assisted reproducibility analysis. Not externally peer reviewed.
