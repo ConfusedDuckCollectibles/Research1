@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [An open-universe check changes a backreaction fit](buchert-radial-ruler-limit/): a metric radial BAO ruler restores the open-FLRW limit and raises the minimum compressed DESI χ² by 30–47 in two template geometries. This is a conditional sensitivity test, not a galaxy-catalog reanalysis.
+
 - [The maximum for genus-four curves over F₆₁ is 118](genus4-f61-maximum/): exact double- and triple-cover searches rule out 119, closing the published 118–119 range. Includes independent computational replay; not externally peer reviewed.
 
 - [The maximum for genus-four curves over F₂₉ is 67](genus4-f29-maximum/): a computer-assisted proof rules out 68, closing the published 67–68 range. Includes independent verification code; not externally peer reviewed.
