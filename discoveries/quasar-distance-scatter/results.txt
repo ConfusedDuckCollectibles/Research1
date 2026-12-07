@@ -1,0 +1,17 @@
+VizieR group counts: [(1, 14), (2, 1), (3, 35), (4, 106), (5, 1644), (6, 608), (7, 13)]
+l20 std: 2421 markers, 1921 unique z matches; reconstructed gamma,beta,alpha = 0.647382,6.826184,0.000063; RMS match 0.000740 dex
+l20 evo: 2421 markers, 1921 unique z matches; reconstructed gamma,beta,alpha = 0.591624,8.365352,0.471637; RMS match 0.000746 dex
+l20 largest evolution-corrected local amplitudes (excluding z<.2):
+  z=2.143238: residual=-0.088469 dex, displayed SE=0.032658, local=-2.708990
+  z=2.692828: residual=-0.082988 dex, displayed SE=0.045485, local=-1.824505
+d24 std: 1253 markers, 1002 unique z matches; reconstructed gamma,beta,alpha = 0.640099,7.038841,-0.000008; RMS match 0.000664 dex
+d24 evo: 1253 markers, 1002 unique z matches; reconstructed gamma,beta,alpha = 0.601954,8.099949,0.301276; RMS match 0.000723 dex
+d24 largest evolution-corrected local amplitudes (excluding z<.2):
+  z=1.898571: residual=-0.084263 dex, displayed SE=0.017781, local=-4.738903
+  z=2.546652: residual=-0.133036 dex, displayed SE=0.028160, local=-4.724297
+L20 intrinsic-only: RMS=0.285119, implied SD at chi2=1.51 0.232027 dex
+L20 chi2/N: measurement-only replay 104.337615; Eq. 38 1.510351; conditional Eq. 38 1.355699; converted conditional 0.931284
+Model-independent lower bound on propagated L20 intrinsic SD: 0.278411 dex; upper bound on intrinsic-only chi2/N: 1.048775
+D24 illustration: gamma=.600 implies distance-scatter multiplier 1.25; amplitude factor .800 to 1.000 for a fixed linear bin estimator, not a refit.
+Rounded table coefficients, no PDF markers:
+Intrinsic-only 1.512951; measurement-only 102.143160; conditional Eq. 38 1.355493; converted conditional 0.929986.
