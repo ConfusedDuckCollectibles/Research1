@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Uummannaq’s dense water persists despite a deeper interface](uummannaq-dense-area/): original casts put the interface 79 m deeper, while equal-latitude dense area is only 6% lower; net flow is a separate question.
+
 - [Soil moisture swing projections depend on the comparison period](soil-swing-baseline/): the 240 Tg C/year estimate reproduces; the high-emissions frequency increases are smaller against a recent reference.
 
 - [AQUILA’s two treatment clocks answer different questions](aquila-sequential-treatment/): randomized survival remains intact, but the published margins cannot isolate efficacy of later therapy.
