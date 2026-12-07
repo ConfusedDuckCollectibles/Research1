@@ -1,0 +1,5 @@
+active remission 82.019% 92.747%
+active relapse (all assigned) 2.941% 11.063%
+placebo remission 68.642% 82.625%
+placebo relapse (all assigned) 18.470% 32.684%
+Feasible adverse corner upper contrast: +20.871 pp

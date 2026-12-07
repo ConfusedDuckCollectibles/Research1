@@ -1,0 +1,20 @@
+relapse, always remitters, unrestricted: -39.578791 .. -9.205978 pp
+relapse, always remitters, monotone: -33.152174 .. -23.948681 pp
+relapse, documented postremission event among all assigned: -19.365176 .. -18.133981 pp
+relapse or nonremission among all assigned: -31.759765 .. -30.118734 pp
+death, always remitters, unrestricted: -16.869648 .. 14.215817 pp
+death, always remitters, monotone: -14.130435 .. -1.670359 pp
+death, documented postremission event among all assigned: -2.093031 .. -1.271672 pp
+death or nonremission among all assigned: -14.487621 .. -12.844903 pp
+union, always remitters, unrestricted: -56.448439 .. 5.009839 pp
+union, always remitters, monotone: -47.282609 .. -12.041162 pp
+union, documented postremission event among all assigned: -27.195912 .. -9.117588 pp
+union or nonremission among all assigned: -39.590501 .. -21.102341 pp
+maximum active-minus-placebo documented/hidden-through-death relapse risk: -9.117588 .. -9.117588 pp
+Rounding-compatible counts
+244 214 [14, 15, 16] [21, 22]
+244 215 [14, 15, 16] [21, 22]
+243 184 [60, 61] [25, 26]
+243 185 [61] [25, 26]
+14 additional active documented events: maximal always-remitter relapse contrast: -0.159549 .. -0.159549 pp
+15 additional active documented events: maximal always-remitter relapse contrast: 0.486624 .. 0.486624 pp
