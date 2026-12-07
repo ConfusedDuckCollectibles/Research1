@@ -6,7 +6,7 @@ Original, reproducible findings whose scope and limits are documented.
 
 - [Greenland’s 59% extreme-weather surface-mass diagnostic reproduces through 2023](greenland-extremes-smb-window/): the public figure inputs omit 2024, and warm–wet losses rose mainly per event day in the archived windows.
 
-- [A genus-four curve over F167 with 265 points](genus4-f167-interval/): one possible Frobenius type remains at 266, with [no extra geometric automorphisms](genus4-f167-interval/automorphisms/).
+- [A genus-four curve over F167 with 265 points](genus4-f167-interval/): one possible Frobenius type remains at 266, with no extra geometric automorphisms and [at most 43 polarized candidates](genus4-f167-interval/polarization-mass/).
 
 - [HIBISCUS hemoglobin response holds up after excluding serious and hepatic events](hibiscus-response-safety/): sharp aggregate bounds favor etavopivat even without the participant cross-tabs; fatigue remains unproven.
 

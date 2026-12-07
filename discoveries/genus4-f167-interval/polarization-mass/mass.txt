@@ -1,0 +1,4 @@
+Certified class groups: C4 and trivial; zeta_F(-1)=1/30
+Standard mass 1/30; two genus masses 25/2 and 56/5
+Mass after removing four repeated-factor and six mixed-factor products: 217/10
+At most 43 possible order-two automorphism groups.

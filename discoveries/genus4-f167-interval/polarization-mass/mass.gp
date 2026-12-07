@@ -1,0 +1,22 @@
+\\ PARI/GP independent number-field checks for the local mass calculation.
+default(realprecision,60);
+weil=x^4+49*x^3+933*x^2+8183*x+27889;
+reduced=x^4-x^3+19*x^2-5*x+95;
+if(!#nfisisom(weil,reduced),error("fields differ"));
+e=bnfinit(reduced,1);
+f=bnfinit(x^2-x-1,1);
+if(!bnfcertify(e)||!bnfcertify(f),error("uncertified class group"));
+if(e.disc!=35525 || e.no!=4 || e.cyc!=[4] || e.tu[1]!=2 || f.disc!=5 || f.no!=1 || f.tu[1]!=2,error("unexpected field invariants"));
+if(abs(e.reg/f.reg-2)>10^-50,error("unexpected regulator ratio"));
+chi(n)=kronecker(5,n);
+bernoulli2(x)=x*x-x+1/6;
+Lminus1=-5/2*sum(a=1,4,chi(a)*bernoulli2(a/5));
+zetaf=-1/12*Lminus1;
+if(zetaf!=1/30,error("unexpected zeta value"));
+print("Certified class groups: C4 and trivial; zeta_F(-1)=",zetaf);
+standard=1/8*(4*2)*zetaf;
+mplus=standard*(49+1)*(29+1)/4;
+mminus=standard*(49-1)*(29-1)/4;
+print("Standard mass ",standard,"; two genus masses ",mplus," and ",mminus);
+print("Mass after removing four repeated-factor and six mixed-factor products: ",mplus+mminus-2);
+print("At most ",floor(2*(mplus+mminus-2))," possible order-two automorphism groups.");

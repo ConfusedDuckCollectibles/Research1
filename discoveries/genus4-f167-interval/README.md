@@ -4,6 +4,8 @@ The smooth genus-four maximum is **265 or 266**. An explicit double cover below 
 
 [Follow-up: the 266-point candidate has no extra geometric automorphisms.](automorphisms/)
 
+[Mass bound: at most 43 polarized candidates survive.](polarization-mass/)
+
 ## A 265-point curve
 
 Over F167 take the normalization of

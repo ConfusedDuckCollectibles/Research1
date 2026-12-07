@@ -1,0 +1,33 @@
+class group Z/4
+genus 1
+Genus symbol for hermitian lattices
+  over maximal order
+    of relative number field with defining polynomial t^2 + (-w + 25)*t + 167
+      over number field of degree 2 over QQ
+  with pseudo-basis
+    (1, <1>//1)
+    (b, <1>//1)
+Signatures: 
+  infinite place of real embedding of number field => 0
+  infinite place of real embedding of number field => 0
+Local symbols:
+  <2> => (0, 2, +)
+  <7> => (0, 2, +)
+  <29, w + 5> => (0, 2, +)
+standard [0.0333333 +/- 6.12e-8] local 375 mass 25//2
+genus 2
+Genus symbol for hermitian lattices
+  over maximal order
+    of relative number field with defining polynomial t^2 + (-w + 25)*t + 167
+      over number field of degree 2 over QQ
+  with pseudo-basis
+    (1, <1>//1)
+    (b, <1>//1)
+Signatures: 
+  infinite place of real embedding of number field => 0
+  infinite place of real embedding of number field => 0
+Local symbols:
+  <2> => (0, 2, +)
+  <7> => (0, 2, -)
+  <29, w + 5> => (0, 2, -)
+standard [0.0333333 +/- 6.12e-8] local 336 mass 56//5
