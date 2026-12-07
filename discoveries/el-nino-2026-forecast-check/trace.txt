@@ -1,0 +1,16 @@
+best historical month shift -0.05 RMS 0.1051
+year/month 2026 9 date shift 0 Niño3.4 2.869
+year/month 2026 9 date shift 0.4 Niño3.4 2.917
+year/month 2026 9 date shift 0.5 Niño3.4 2.93
+year/month 2026 10 date shift 0 Niño3.4 2.978
+year/month 2026 10 date shift 0.4 Niño3.4 3.046
+year/month 2026 10 date shift 0.5 Niño3.4 3.06
+year/month 2026 11 date shift 0 Niño3.4 3.149
+year/month 2026 11 date shift 0.4 Niño3.4 3.238
+year/month 2026 11 date shift 0.5 Niño3.4 3.251
+year/month 2026 12 date shift 0 Niño3.4 3.367
+year/month 2026 12 date shift 0.4 Niño3.4 3.408
+year/month 2026 12 date shift 0.5 Niño3.4 3.429
+year/month 2027 1 date shift 0 Niño3.4 3.477
+year/month 2027 1 date shift 0.4 Niño3.4 3.477
+year/month 2027 1 date shift 0.5 Niño3.4 3.477

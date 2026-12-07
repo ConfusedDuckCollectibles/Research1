@@ -51,6 +51,7 @@ Original, reproducible findings whose scope and limits are documented.
 
 - [HOVON150 remission-selection bounds](hovon150-relapse-selection/): the recorded relapse gap survives adverse remission selection at the published margins, but relapse-or-death does not have an identified direction among always-remitters.
 - [SCD-CARRE acute events and transfusion harms](scd-carre-event-safety/): more patients had no acute event, but the safety-inclusive comparison depends on which harms count and how they overlap.
+- [Late-2026 El Niño and global temperature forecast check](el-nino-2026-forecast-check/): September–November exceeds +3 °C in CPC OI but not ERSSTv6, and the full-year temperature is still open.
 - [A North Atlantic depth interval changes the glacial carbon budget](glacial-carbon-volume-replay/): applying the paper’s stated midpoint rule reduces the MIS 4 estimate from 66.3 to 56.2 GtC, holding other inputs fixed.
 
 - [A shorter certificate for Erdős #708 with six moduli](erdos-708-six-short-certificate/): independently checks the previously claimed eight-position bound using interval maxima through 71 rather than 512, without scanning original interval starts. Does not settle the general problem.
