@@ -1,0 +1,13 @@
+Upstream material incorporated in this package is by Scott Schubr:
+Real and integer separated subset sums at the Harper bound, Edition 2 (2026).
+https://doi.org/10.5281/zenodo.24803361
+
+The incorporated upstream material retains its Creative Commons Attribution
+4.0 International License (CC BY 4.0):
+https://creativecommons.org/licenses/by/4.0/
+
+Research1 / ConfusedDuckCollectibles adapted the rank-profile machinery from
+that edition. The adaptation changes the cutoff and enumeration, adds rank
+propagation from additional Harper cuts, and supplies a new solver-free replay
+and new certificates. This notice preserves the upstream permission and does
+not alter the license applicable to other Research1 files.

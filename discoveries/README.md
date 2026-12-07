@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [A lower bound of 154 for nine real separated subset sums](nine-real-subset-sums-154/): exact replay of 201 cases raises the record lower bound from 153 to 154; the optimum is still open in [154, 161].
+
 - [Bounding occult neck-node detection in ECTOP-2002](ectop-occult-cervical-bounds/): separates surgical pathology from later recurrence and reconstructs the sharp range of chest-node marker performance. This is not a treatment rule.
 
 - [What would distinguish an M87 jet clock from a wobble?](m87-phase-coherence/): the released radio angles distinguish red noise more readily than finite coherence; next-epoch predictions overlap substantially.
