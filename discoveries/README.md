@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [More surgeries alone cannot explain the Neotorch pathology result](neotorch-surgery-selection/): sharp bounds separate a robust tumor-response finding from the less certain postsurgical event comparison.
+
 - [Forecasting XRISM's ability to separate foreground gas around 3.516 keV](xrism-dark-window-line-confusion/): a synthetic Poisson check quantifies sensitivity to foreground width, centroid and halo assumptions.
 
 - [Genus-four curves over F101 have at most 178 points](genus4-f101-interval/): Gaussian polarization obstructions exclude 179–182, and an explicit curve attains 176.

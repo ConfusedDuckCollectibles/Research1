@@ -1,0 +1,22 @@
+# Can more surgeries explain the Neotorch response difference?
+
+More patients reached surgery with toripalimab plus chemotherapy in the [final Neotorch randomized trial](https://doi.org/10.1016/j.annonc.2026.10.094): 210 of 250 (84%), versus 189 of 251 (75.3%) with placebo plus chemotherapy. When a result is measured only at or after surgery, comparing the two operated groups does not preserve randomization. We used the published totals to ask how far differences in who reached surgery could move two such results.
+
+| Outcome among people who would receive surgery under either assignment | If nobody would have surgery only under placebo | Allow surgery-only-under-placebo patients |
+| --- | ---: | ---: |
+| Major pathological response, treatment minus placebo | +38.4 to +51.0 percentage points | **+21.8 to +79.6 pp** |
+| A recorded postsurgical disease-free-survival event, treatment minus placebo | −20.4 to −8.8 pp | −52.9 to +15.8 pp |
+
+These are **bounds using the observed proportions**, not confidence intervals or adjusted time-to-event estimates. They make no claim that an individual's response can be known under both assignments.
+
+The 47% versus 9% major pathological response result cannot be explained solely by the different fractions reaching surgery, even if some patients would have surgery only under placebo. The calculation conservatively allows every integer numerator that rounds to those published percentages, out of all randomized patients. A qualifying pathological response requires resection. The endpoint reflects tumor response in the resection specimen, not a survival outcome. Under independent binomial sampling within the arms, an intentionally conservative one-sided 95% lower confidence bound on the always-operated response contrast is only **+0.4 points**; the **+21.8** point lower endpoint above ignores sampling uncertainty.
+
+For postsurgical disease-free survival, the pattern is different. There were 83 recorded events among 210 operated patients with toripalimab and 100 among 189 with placebo. At the observed proportions, selection alone cannot reverse the direction unless at least **6.64%** of all patients would have reached surgery *only under placebo*. Whether anyone would have done so cannot be read from randomized arm totals. Even with this assumption, the calculation bounds a binary indicator that an event was recorded during the reported follow-up, not a fixed-time risk or a hazard ratio. It does not correct for censoring or differences in elapsed time since surgery. The trial's separate randomized event-free and overall survival results are not being re-estimated or explained by this analysis.
+
+## Calculation
+
+Let `s1,s0` denote surgery fractions and `y1,y0` the joint fractions with both surgery and the outcome of interest, with all randomized patients as denominators. Let `d` be the population fraction who would undergo surgery only with placebo. Then `a=s0−d` is the always-operated fraction, `c=s1−s0+d` is the fraction operated only with treatment, and `0≤d≤min(s0,1−s1)`. The outcome shares contributed by always-operated patients are in `[max(0,y1−c),min(a,y1)]` under treatment and `[max(0,y0−d),min(a,y0)]` under placebo. Subtract opposite endpoints and divide by `a`. These bounds are sharp for a given `d` because the unobserved outcomes of always-operated patients need no assumed dependence across assignments. The formula changes branches only at finitely many breakpoints; checking those and the ends gives the unrestricted range.
+
+For the conservative response confidence bound, the numerator of the smallest possible always-operated difference is at least `P_treatment(response) + P_placebo(surgery and no response) − 1`. Two one-sided 97.5% exact binomial lower intervals give simultaneous coverage of at least 95%. If the resulting numerator is positive, it is also a lower bound for the contrast itself because the always-operated fraction is at most 1. This uses the least favorable feasible rounded counts. It is not a confidence interval from the original stratified efficacy model.
+
+Run `python3 replay.py` with SciPy. Fractions and all breakpoint decisions are exact; the linear-programming cross-check reallocates the same binary outcomes under each endpoint combination. The report's [Table 2 and Results](https://doi.org/10.1016/j.annonc.2026.10.094) supply all counts and rates. Only public aggregate information is used. Independent and not peer reviewed; not treatment advice.
