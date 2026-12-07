@@ -1,0 +1,9 @@
+Cubic 3 5 33, sign 38: degree-two primes noncanonical 4840; classes 14640; pencils 1; checked 14741; constant 139; branched covers 14602; max points 174; target 0
+Cubic 6 18 88, sign 38: degree-two primes noncanonical 4840; classes 14640; pencils 1; checked 14741; constant 139; branched covers 14602; max points 174; target 0
+Cubic 25 45 66, sign 38: degree-two primes noncanonical 4840; classes 14640; pencils 1; checked 14741; constant 139; branched covers 14602; max points 174; target 0
+Cubic 36 56 47, sign 38: degree-two primes noncanonical 4840; classes 14640; pencils 1; checked 14741; constant 139; branched covers 14602; max points 174; target 0
+Cubic 37 53 32, sign -38: degree-two primes noncanonical 4840; classes 14640; pencils 1; checked 14741; constant 139; branched covers 14602; max points 174; target 0
+Cubic 41 71 60, sign -38: degree-two primes noncanonical 4840; classes 14640; pencils 1; checked 14741; constant 139; branched covers 14602; max points 174; target 0
+Cubic 41 98 44, sign 38: degree-two primes noncanonical 4840; classes 14640; pencils 1; checked 14741; constant 139; branched covers 14602; max points 174; target 0
+Cubic 49 35 59, sign -38: degree-two primes noncanonical 4840; classes 14640; pencils 1; checked 14741; constant 139; branched covers 14602; max points 174; target 0
+Cubic 95 54 86, sign 38: degree-two primes noncanonical 4840; classes 14640; pencils 1; checked 14741; constant 139; branched covers 14602; max points 174; target 0

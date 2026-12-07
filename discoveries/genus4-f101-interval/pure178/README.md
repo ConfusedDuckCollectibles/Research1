@@ -63,3 +63,5 @@ python3 catalogue.py /tmp/d43-dim4-replay
 ```
 
 The catalogue file used here has SHA-256 `1f3428cec1776bd6eefbba758350f0fa96eb12577f2ccb1e7aeafa9f2a108dd0`. No external peer review has been completed.
+
+Follow-up: [exact genus-two double-cover enumeration and further lattice exclusions](double-cover/README.md). Nineteen polarization classes remain.
