@@ -1,0 +1,8 @@
+Model 17 89 65 23 87 1:  TARGET -37 A 53 97 86 0 100 B 85 1
+degree-two primes noncanonical 4857; classes 14517; pencils 2; checked 14719; constant 138; nonconstant sections 14581; max points 176; target 1
+Model 94 77 37 2 49 1:  TARGET -37 A 41 85 97 13 100 B 95 1
+degree-two primes noncanonical 4857; classes 14517; pencils 2; checked 14719; constant 138; nonconstant sections 14581; max points 176; target 1
+Model 7 77 64 2 52 1:  TARGET -37 A 41 33 100 36 100 B 77 1
+degree-two primes noncanonical 4857; classes 14517; pencils 2; checked 14719; constant 138; nonconstant sections 14581; max points 176; target 1
+Model 84 89 36 23 14 1:  TARGET 37 A 65 59 63 78 100 B 77 1
+degree-two primes noncanonical 4857; classes 14517; pencils 2; checked 14719; constant 138; nonconstant sections 14581; max points 176; target 1

@@ -1,0 +1,9 @@
+base points: 139 9917
+base points: 139 9917
+base points: 139 9917
+base points: 139 9917
+witness polynomial F: x**6 + 29*x**5 - 14*x**4 + 37*x**3 + 17*x**2 + 6*x
+witness numerator A, B: -x**4 + 31*x**3 - 12*x**2 + 16*x + 32 x + 5
+witness norm factorization: (-23, [(Poly(x + 5, x, modulus=101), 2), (Poly(x + 6, x, modulus=101), 2), (Poly(x + 15, x, modulus=101), 2)])
+Branch points: [(96, 30), (96, 71)]
+Smooth cover of genus four; appropriate twist has 176 points.

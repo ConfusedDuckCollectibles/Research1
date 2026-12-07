@@ -1,6 +1,6 @@
 # A bound for genus-four curves over the field with 101 elements
 
-**A smooth genus-four curve over F101 can have 176 rational points, but cannot have 179 or more.** This leaves the exact maximum in **[176, 178]**. It does not settle 177 or 178. The Hasse–Weil–Serre bound is 182; the [manYPoints entry](https://manypoints.org/Details.aspx?g=4&q=101) showed no bounds when checked. That database gap is not a claim of priority.
+**A smooth genus-four curve over F101 can have 176 rational points, but cannot have 179 or more.** The [177-point exclusion](mixed177/) leaves only **176 or 178** for the exact maximum. The surviving 178-point case remains open. The Hasse–Weil–Serre bound is 182; the [manYPoints entry](https://manypoints.org/Details.aspx?g=4&q=101) showed no bounds when checked. That database gap is not a claim of priority.
 
 The key step is reusable: a Jacobian of a genus-four curve cannot split up to isogeny as a principally polarizable gluing of a trace-distinct elliptic curve and the cube of a Gaussian ordinary elliptic class, when the gluing exponent is two or three and Frobenius generates the full Gaussian order. In the only nonsplit determinant-two lattice, three sign changes force incompatible involutions of the curve. Determinant three always has a norm-one vector.
 
