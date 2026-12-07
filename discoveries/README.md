@@ -22,7 +22,7 @@ Original, reproducible findings whose scope and limits are documented.
 
 - [Forecasting XRISM's ability to separate foreground gas around 3.516 keV](xrism-dark-window-line-confusion/): a synthetic Poisson check quantifies sensitivity to foreground width, centroid and halo assumptions.
 
-- [Genus-four curves over F101 have at most 178 points](genus4-f101-interval/): Gaussian polarization obstructions exclude 179–182, and an explicit curve attains 176.
+- [The exact genus-four maximum over F101 is 176](genus4-f101-interval/): a construction and certified Schottky–Igusa residues close the remaining point counts.
 
 - [PREVENT-2 changed biopsy grade yield, not overall detection](prevent2-biopsy-grade-yield/): reconstructs the three grade categories and flags an impossible seven-day pain entry in the trial registry.
 

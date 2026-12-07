@@ -2,6 +2,7 @@
 
 Results that materially advance or resolve a major research question and withstand independent verification. Other publishable findings belong in [Discoveries](../discoveries/).
 
+- [The largest genus-four point count over F101 is 176](../discoveries/genus4-f101-interval/): certified modular-form values exclude the last candidates, and an explicit curve attains the bound. Not externally peer reviewed.
 - [Notik’s Harper-plus-one conjecture](notik-harper-plus-one/): one ten-bit cut pattern lifts to every dimension and excludes equality in the bandwidth bound. This resolves the stated conjecture for unit-separated real subset sums; it does not settle the original asymptotic Erdős problem. Includes the full proof and two exact computational checks; not externally peer reviewed.
 - [Fuglede’s conjecture on the 17 × 17 × 17 grid](fuglede-f17/): proves spectrality is equivalent to tiling by translation on the entire finite grid. All 15 intermediate sizes are excluded, including a complete independently checked exclusion of size 68. Includes full proof structure, exact sources and replay outputs. This finite result does not settle other primes or Euclidean Fuglede.
 - [Equality in Borg’s signed-set conjecture](borg-signed-sets/): proves exactly when a maximum intersecting family need not be a star and gives a sharp weighted Lovász theta certificate. The ordinary maximum-star bound already follows from the 2026 decreasing-weight theorem; this adds the equality classification and an exact semidefinite bound.
