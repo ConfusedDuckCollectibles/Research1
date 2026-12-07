@@ -1,0 +1,24 @@
+02 197 agreement 148 replay max abs differences [9.71445147e-17 3.20000000e-01 4.46796156e-10 2.31303716e-02]
+notebook replay range mismatches CoPol, CrossPol: [0 2]
+guard: number of different peaks from notebook reconstruction, from CSV, mean relative to reported CSV
+0.0 16 17 1.0018491486319676
+0.025 16 17 1.0018491486319676
+0.05 16 17 1.0018491486319676
+0.075 16 17 1.0018491486319676
+0.1 16 17 1.0018491486319676
+02 p_xmax reported mean ratio 24.491522342022446 median ratio 25.95214599568833
+02 p_amax reported mean ratio 24.91608879460008 median ratio 30.712531834869832
+03 225 agreement 166 replay max abs differences [9.20000000e-02 8.32667268e-17 8.41355658e-03 4.47191742e-10]
+notebook replay range mismatches CoPol, CrossPol: [2 0]
+guard: number of different peaks from notebook reconstruction, from CSV, mean relative to reported CSV
+0.0 15 15 0.9661664611780247
+0.025 15 15 0.9661664611780247
+0.05 16 16 0.9641381462031575
+0.075 16 16 0.9641381462031575
+0.1 16 16 0.9664283630601964
+03 p_xmax reported mean ratio 25.727702001207025 median ratio 32.81414931595529
+03 p_amax reported mean ratio 26.86208856685483 median ratio 40.91292218179941
+Post: released cell direct epsilon, corrected same pairs, corrected deepest samples: 0.40908380165987496 0.13165906915210865 0.16342607288795774
+post deepest per pit: [0.10023163594187968, 0.0542515712225587, 0.1422998006122349, 0.15471547800165095, 0.2335342015362237, 0.29552375001319836]
+Corrected pre at GHz, mean, SD, post/pre: 13.0 0.027139665758002085 0.004677092135064498 6.021668591838565
+Corrected pre at GHz, mean, SD, post/pre: 13.5 0.027970747643164214 0.0046997885215276395 5.842749538655879

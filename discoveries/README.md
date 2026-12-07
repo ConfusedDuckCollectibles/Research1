@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Rothera wet-snow radar contrast survives two code differences](rothera-radar-method-replay/): peak-selection changes little in the mean, and a physically written Fresnel calculation recovers the published scale.
+
 - [Infinitely many gravity-balance points for widely separated shells](lacunary-newtonian-equilibria/): a force-degree proof needs neither spherical symmetry nor convergence of the unnormalized potential.
 
 - [A-CLOSE’s composite point estimate depends on event weights](aclose-event-weight-sensitivity/): reconstructed overlap and exact allocation benchmarks quantify a tradeoff without replacing the trial’s primary result.
