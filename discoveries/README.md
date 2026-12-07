@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [A genus-four curve over F167 with 265 points](genus4-f167-interval/): one possible Frobenius type remains at 266.
+
 - [HIBISCUS hemoglobin response holds up after excluding serious and hepatic events](hibiscus-response-safety/): sharp aggregate bounds favor etavopivat even without the participant cross-tabs; fatigue remains unproven.
 
 - [A complete genus-four CM reduction spectrum at discriminant −43](genus4-f101-interval/cm43-spectrum/): all 69 polarizations give a 45-prime exception list and 278 finite-field upper bounds.
