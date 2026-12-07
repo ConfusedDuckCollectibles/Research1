@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [The GD-1 proper-motion panels use different samples](gd1-motion-matched-sample/): the cross-stream panel omits the 24 highlighted-region outliers. Gaia catalog data recover their cross-stream motion, without identifying the cocoon's origin.
+
 - [Eleven distinct subset sums need a weight of at least 527](eleven-distinct-subset-sums/): the Harper endpoint forces an exact collision. Two finite replays accompany the proof; the optimum remains open.
 
 - [An Izanamisia plot reflects the astrometric residuals](izanamisia-astrometry-figure-replay/): exact vector extraction identifies the plotting discrepancy; a separate approximate refit still gives about 5.40 solar masses.

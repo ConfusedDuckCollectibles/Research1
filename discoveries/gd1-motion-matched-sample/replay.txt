@@ -1,0 +1,4 @@
+pm1 1303 609 694 1.9702607537376453 2.016664431477052 32 662
+pm2 696 609 87 1.9974042764672761 2.0014888609430983 68 19
+Paper's approximate longitude/PM1 rectangle: 154 of which below -2: 24
+588 table matches confirm the panel latitude is DELTA_PHI2.

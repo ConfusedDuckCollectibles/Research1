@@ -1,0 +1,3 @@
+negative tail 28 PM2 median/range [-0.193025 -1.691969  1.872513] cold distance-only PM2 median -0.576969 orthogonal median -0.376892
+cloud box 24 PM2 median/range [-0.22512  -1.691969  0.601163] cold distance-only PM2 median -0.569247 orthogonal median -0.355775
+controls 15 PM2 median/range [-0.100127 -0.612179  0.328042] cold distance-only PM2 median 0.002942 orthogonal median 0.095675
