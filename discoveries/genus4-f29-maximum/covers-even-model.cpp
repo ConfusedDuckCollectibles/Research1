@@ -94,6 +94,7 @@ int main(){
          // At a rational zero after common-factor removal, the conjugate factor is nonzero.
          assert(eval(U,x));an=leadat(H,x,m);an=md(an*I[md(2*eval(U,x))]);
          if(root==x)m++;
+         else if(root>=0)an=md(an*(x-root)); // restore the removed factor in the local unit
       } else an=leadat(A,x,m);
       N+=(m&1)?1:1+ch[an];
    }
