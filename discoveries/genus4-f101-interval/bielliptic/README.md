@@ -55,3 +55,7 @@ python3 weil177.py | diff - weil177.out
 ~~~
 
 This work has not been externally peer reviewed.
+
+## Follow-up: no hyperelliptic curve at 177
+
+The [degree-three elliptic-cover calculation](../hyperelliptic-triple-cover/) rules out hyperelliptic curves for the remaining 177-point type. Nonhyperelliptic curves of this type are not excluded.

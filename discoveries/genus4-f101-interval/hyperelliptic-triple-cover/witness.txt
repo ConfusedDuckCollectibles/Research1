@@ -1,0 +1,2 @@
+x**9 + 49*x**8 + 40*x**7 + 24*x**6 + 8*x**5 - 13*x**4 - 24*x**3 + 30*x**2 + 22*x - 13
+Squarefree degree 9; smooth model has 165 points; elliptic target has 122.
