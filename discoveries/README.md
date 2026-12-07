@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [CELESTIMO’s severe-infection excess cannot be assigned entirely to COVID in the safety sample](celestimo-response-infection/): the smallest non-COVID difference is modest, and response without severe infection remains uncertain.
+
 - [A lunar gravitational-wave gap does not have a fixed localization cost](lgwa-one-hour-gap/): public noise curves and orbital geometry show late gaps are more consequential when signal phase is unknown.
 
 - [Regional warming benchmark coverage depends on which model runs define the target](ar6-warming-reference-calibration/): the archived 90% reproduces, but fixed-factor coverage drops to 85% against unused simulation members.
