@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [A lunar gravitational-wave gap does not have a fixed localization cost](lgwa-one-hour-gap/): public noise curves and orbital geometry show late gaps are more consequential when signal phase is unknown.
+
 - [Regional warming benchmark coverage depends on which model runs define the target](ar6-warming-reference-calibration/): the archived 90% reproduces, but fixed-factor coverage drops to 85% against unused simulation members.
 
 - [APOLLO’s fewer painful light reactions survive capping frequent reports](apollo-phototoxic-recurrence/): capped counts favor bitopertin at two episodes per person, but the joint reaction-and-dizziness result remains uncertain.

@@ -1,0 +1,26 @@
+LGWA_Nb_psd.txt; cutoff=3.0; samples=500000; span=367.708 d; gap=3600.0 s
+f^0: worst=1.00716815; gap ends 0.432755 h before merger; weight loss=13.703236%; last=1.00664336; weight only=1.15879200; 95th=1.00030428
+ periodic daily gap: min=1.03867266; median=1.04293305; max=1.05196714; max geometry-only ratio=1.03371577
+f^2: worst=1.04375453; gap ends 0.030652 h before merger; weight loss=47.348870%; last=1.04375453; weight only=1.89929446; 95th=1.00024481
+ periodic daily gap: min=1.03794659; median=1.04243194; max=1.09015837; max geometry-only ratio=1.04204665
+LGWA_Nb_psd.txt; cutoff=1.0; samples=500000; span=367.686 d; gap=3600.0 s
+f^0: worst=1.00826236; gap ends 0.578744 h before merger; weight loss=14.719027%; last=1.00826236; weight only=1.17259450; 95th=1.00030287
+ periodic daily gap: min=1.03870987; median=1.04291309; max=1.05223936; max geometry-only ratio=1.03433401
+f^2: worst=1.03442030; gap ends 0.578744 h before merger; weight loss=38.131098%; last=1.03442030; weight only=1.61632091; 95th=1.00025201
+ periodic daily gap: min=1.03801521; median=1.04251224; max=1.07847824; max geometry-only ratio=1.04362367
+LGWA_Si_psd.txt; cutoff=3.0; samples=500000; span=367.708 d; gap=3600.0 s
+f^0: worst=1.00385806; gap ends 2.432755 h before merger; weight loss=4.073685%; last=1.00290636; weight only=1.04246681; 95th=1.00029420
+ periodic daily gap: min=1.03860442; median=1.04308445; max=1.04724777; max geometry-only ratio=1.01961388
+f^2: worst=1.03259219; gap ends 0.030652 h before merger; weight loss=24.564374%; last=1.03259219; weight only=1.32563360; 95th=1.00026939
+ periodic daily gap: min=1.03715298; median=1.04221276; max=1.07863516; max geometry-only ratio=1.03571013
+LGWA_Si_psd.txt; cutoff=1.0; samples=500000; span=367.686 d; gap=3600.0 s
+f^0: worst=1.00399104; gap ends 2.541942 h before merger; weight loss=4.159298%; last=1.00358286; weight only=1.04339803; 95th=1.00029419
+ periodic daily gap: min=1.03871267; median=1.04314407; max=1.04735686; max geometry-only ratio=1.01935796
+f^2: worst=1.02300464; gap ends 0.578744 h before merger; weight loss=17.281549%; last=1.02300464; weight only=1.20892012; 95th=1.00027383
+ periodic daily gap: min=1.03694826; median=1.04211067; max=1.06642001; max geometry-only ratio=1.03709810
+LGWA_Nb_psd.txt time worst=1.04375453; last=1.04375453; end 0.030652h daily median=1.04243194; daily max=1.09015837
+LGWA_Nb_psd.txt time+phase worst=1.21656638; last=1.21656638; end 0.030652h daily median=1.04004421; daily max=1.26471997
+LGWA_Nb_psd.txt time+phase+chirp mass worst=1.11351402; last=1.11351402; end 0.030652h daily median=1.04161659; daily max=1.15949329
+LGWA_Si_psd.txt time worst=1.03259219; last=1.03259219; end 0.030652h daily median=1.04221276; daily max=1.07863516
+LGWA_Si_psd.txt time+phase worst=1.15926461; last=1.15926461; end 0.030652h daily median=1.04088532; daily max=1.20632319
+LGWA_Si_psd.txt time+phase+chirp mass worst=1.09091723; last=1.09091723; end 0.030652h daily median=1.04220279; daily max=1.13648156
