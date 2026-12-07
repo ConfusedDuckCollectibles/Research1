@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Soil moisture swing projections depend on the comparison period](soil-swing-baseline/): the 240 Tg C/year estimate reproduces; the high-emissions frequency increases are smaller against a recent reference.
+
 - [AQUILA’s two treatment clocks answer different questions](aquila-sequential-treatment/): randomized survival remains intact, but the published margins cannot isolate efficacy of later therapy.
 
 - [Greenland’s 59% extreme-weather surface-mass diagnostic reproduces through 2023](greenland-extremes-smb-window/): the public figure inputs omit 2024, and warm–wet losses rose mainly per event day in the archived windows.
