@@ -2,6 +2,8 @@
 
 The smooth genus-four maximum is **265 or 266**. An explicit double cover below attains 265. If a curve attains 266, its real Weil polynomial is necessarily **(T² + 49T + 599)²**. This does not settle whether that last isogeny class contains a Jacobian.
 
+[Follow-up: the 266-point candidate has no extra geometric automorphisms.](automorphisms/)
+
 ## A 265-point curve
 
 Over F167 take the normalization of

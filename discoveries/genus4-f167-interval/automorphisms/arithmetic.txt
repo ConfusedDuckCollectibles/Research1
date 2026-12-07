@@ -1,0 +1,4 @@
+W: x**4 + 49*x**3 + 933*x**2 + 8183*x + 27889 ; discr W: 990756725 ; field discr: 35525
+relative discriminant primes over 29: [(Poly(w + 5, w, modulus=29), 1), (Poly(w - 6, w, modulus=29), 1)]
+2-torsion annihilated by irreducible Phi5; #J(F_167) = 1373073025
+All four 217-point quotient classes in archived scan: [(37054, 262, 0), (37054, 264, 0), (37054, 262, 0), (37054, 262, 0)]
