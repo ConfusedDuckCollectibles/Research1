@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [SN Iax two-trend evidence shrinks after likelihood normalization](iax-width-likelihood/): correction removes the strong r-band information-criterion preference; the descriptive slopes remain opposite.
+
 - [Exact genus-four maxima at 193, 283, and 563](genus4-cm43-three-maxima/): explicit curves realize 300, 414, and 750 points and attain the general CM −43 upper bound.
 
 - [Uummannaq’s dense water persists despite a deeper interface](uummannaq-dense-area/): original casts put the interface 79 m deeper, while equal-latitude dense area is only 6% lower; net flow is a separate question.
