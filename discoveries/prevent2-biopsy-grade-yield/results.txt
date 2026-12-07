@@ -1,0 +1,16 @@
+any grade     70.58%  73.05% delta -2.476 pp; Newcombe -8.136 to +3.213, Fisher p=0.43037
+GG2+          43.42%  36.00% delta +7.416 pp; Newcombe +1.228 to +13.520, Fisher p=0.02102
+GG1           27.16%  37.05% delta -9.892 pp; Newcombe -15.706 to -3.991, Fisher p=0.00115
+infection      0.00%   0.42% delta -0.421 pp; Newcombe -1.522 to +0.421, Fisher p=0.24405
+ordered pairwise score (higher reported grade): 0.519162; exact rank p=0.274893
+exact omnibus 2x3 probability-ordered p=0.003667
+grade share conditional on a positive result (descriptive): 0.6152 vs 0.4928
+GG2+/GG1 weight making the difference zero: 1.333956
+registry alternate grading replays (0, GG1, GG2+):
+  any grade: -2.372 pp
+  GG2+: +7.155 pp
+potential outcome completion GG2+: -0.742 to +14.450 pp
+potential outcome completion any grade: -9.888 to +5.304 pp
+potential outcome completion infection: -7.977 to +7.215 pp
+registry 7-day pain arithmetic: transperineal 64 ± 16 impossible on 0–10 scale
+registry 7-day pain arithmetic: transrectal 33 ± 8.3 impossible on 0–10 scale

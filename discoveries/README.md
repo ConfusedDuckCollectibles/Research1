@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [PREVENT-2 changed biopsy grade yield, not overall detection](prevent2-biopsy-grade-yield/): reconstructs the three grade categories and flags an impossible seven-day pain entry in the trial registry.
+
 - [Andromeda’s binding-mass estimate changes with the Gaia star sample](andromeda-binding-star-sample/): the full-sample calculation reproduces, but color-selected motions materially change it under the same dynamical assumptions.
 
 - [BASIS three-year stroke differences survive missing visits in direction, but later-year differences can flip](basis-three-year-missingness/): published count and conditional disability-rank bounds separate sustained cumulative advantage from ongoing benefit.
