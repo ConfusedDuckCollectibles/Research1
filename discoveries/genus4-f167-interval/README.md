@@ -8,6 +8,8 @@ The smooth genus-four maximum is **265 or 266**. An explicit double cover below 
 
 [Exact catalogue: 26 possible polarized candidates remain.](polarization-catalogue/)
 
+[Complex Schottky check: all 26 lifts are non-Jacobians; reduction remains open.](complex-schottky/)
+
 ## A 265-point curve
 
 Over F167 take the normalization of
