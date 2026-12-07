@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Two error bars were swapped in a local bulk-flow consensus](bulk-flow-uncertainty-swap/): vector-figure replay confirms the transposition entered the fitted profile and quantifies the isolated correction.
+
 - [An exact criterion for connected-exterior indicator diagrams](indicator-diagrams-connected-exterior/): resolves a geometric class of Eremenko’s prescribed-growth problem and gives explicit witnesses for finite polygonal inputs.
 
 - [SOLARIO’s printed mortality interval exceeds what the stated model can support](solario-mortality-interval/): a 14-event Cox information bound does not overturn the primary noninferiority result.
