@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [SOLARIO’s printed mortality interval exceeds what the stated model can support](solario-mortality-interval/): a 14-event Cox information bound does not overturn the primary noninferiority result.
+
 - [A sea-level breakpoint fits the past better but forecasts worse in this test](sea-level-break-forecast/): a smooth curve lowered mean two-year forecast error on three satellite products, without ruling out a physical change point.
 
 - [One subset-sum collision argument excludes Harper equality in dimensions 10–120](harper-equality-through-120/): an earlier finite certificate, since [extended to all dimensions](../breakthroughs/notik-harper-plus-one/).
