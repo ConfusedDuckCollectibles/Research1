@@ -1,6 +1,7 @@
 # Breakthroughs
 
 Results that materially advance or resolve a major research question and withstand independent verification. Other publishable findings belong in [Discoveries](../discoveries/).
+- [Exact genus-four maxima at 193, 283, and 563](../discoveries/genus4-cm43-three-maxima/): new explicit curves attain the certified CM −43 upper bound in three fields.
 
 - [The largest genus-four point count over F101 is 176](../discoveries/genus4-f101-interval/): certified modular-form values exclude the last candidates, and an explicit curve attains the bound. Not externally peer reviewed.
 - [Notik’s Harper-plus-one conjecture](notik-harper-plus-one/): one ten-bit cut pattern lifts to every dimension and excludes equality in the bandwidth bound. This resolves the stated conjecture for unit-separated real subset sums; it does not settle the original asymptotic Erdős problem. Includes the full proof and two exact computational checks; not externally peer reviewed.
