@@ -1,6 +1,7 @@
 # Breakthroughs
 
 Results that materially advance or resolve a major research question and withstand independent verification. Other publishable findings belong in [Discoveries](../discoveries/).
+- [Genus-four obstruction over 260,941 prime fields](../discoveries/genus4-cm163-spectrum/): exact CM −163 classification for 11,438 polarizations, with a reproducible trillion-scale prime screen.
 - [Exact genus-four reduction spectrum for CM −67](../discoveries/genus4-cm67-spectrum/): all 301 polarizations classified, with 339 sharper bounds and three exact maxima.
 - [Exact genus-four maxima at 193, 283, and 563](../discoveries/genus4-cm43-three-maxima/): new explicit curves attain the certified CM −43 upper bound in three fields.
 

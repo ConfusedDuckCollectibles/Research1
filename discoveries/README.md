@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [260,941 sharper genus-four upper bounds from CM −163](genus4-cm163-spectrum/): all 11,438 polarizations checked, with 100 geometric exceptions among 261,041 eligible prime fields up to one trillion.
+
 - [SYNSTAR01 progression benefit and global-health scoring](synstar01-safety-qol/): the published scoring text conflicts with the questionnaire manual; response without severe toxicity is not identified by the margins.
 
 - [The CM −67 genus-four reduction spectrum](genus4-cm67-spectrum/): 301 polarizations, 275 split exceptional primes, 339 sharper bounds, and exact maxima at 479, 887, and 2179.
