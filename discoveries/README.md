@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [A shape-relaxed reionization test with Planck polarization](cmb-reionization-shape-envelope/): brackets the best fit for high optical depth across bounded histories in the released five-mode likelihood. This is not a new fit to the Planck maps.
+
 - [Three shared mergers in a combined expansion-rate estimate](agn-siren-event-overlap/): matches three gravitational-wave events across nominally independent samples. The overlap does not determine a corrected expansion rate or uncertainty.
 
 - [Replaying the one-source CASTOR dark-matter forecast](castor-pbh-rate-replay/): the printed crossing-rate equation yields far fewer events than the reported sensitivity requires, even without duration cuts. Existing observational limits are unchanged.
