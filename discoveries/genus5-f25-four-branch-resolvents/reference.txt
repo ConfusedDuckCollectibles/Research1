@@ -1,0 +1,27 @@
+initial: 311 models; 14 quartic count sequences
+after closed-place checks: 47 models; 1 sequences
+survivors (40, 760, 15208, 392056) rational branches 4 equations 47
+WP [1, 14, 165, 1256, 8818, 46164, 220450, 785000, 2578125, 5468750, 9765625] degrees 1-4 Frobenius classes [[12, 0, 16], [0, 120, 184], [496, 1184, 3440], [7792, 24816, 65152]]
+initial: 311 models; 14 quartic count sequences
+after closed-place checks: 47 models; 1 sequences
+survivors (40, 760, 15208, 392056) rational branches 4 equations 47
+WP [1, 14, 165, 1256, 8818, 46164, 220450, 785000, 2578125, 5468750, 9765625] degrees 1-4 Frobenius classes [[12, 0, 16], [0, 120, 184], [496, 1184, 3440], [7792, 24816, 65152]]
+E 1 0 rational 2torsion 4
+divisor orbits 28
+E 1 2 rational 2torsion 4
+divisor orbits 28
+E 1 6 rational 2torsion 2
+E 1 9 rational 2torsion 2
+total 128112 8541 4491 3503 311
+surviving histogram 40:120 44:126 48:17 52:29 60:12 64:7
+E 1 0 rational 2torsion 4
+divisor orbits 28
+E 1 2 rational 2torsion 4
+divisor orbits 28
+E 1 11 rational 2torsion 2
+E 1 14 rational 2torsion 2
+total 128112 8541 4491 3503 311
+surviving histogram 40:120 44:126 48:17 52:29 60:12 64:7
+test hyperelliptic: survivor 1 2 0 counts 40 760 15208 392056  D1 8,0 23,0  D2 -1,-1 4,0
+hyperelliptic model 1 2 T (1, 2) x roots of base branch images 2 1 twist 0 new infinity root 1 roots [2, 5, 6, 7, 12, 13, 17, 18, 20, 21, 22] split masks: [934]
+{'nonhyperelliptic': 40, (0, 0): 6, (4, 4): 1}

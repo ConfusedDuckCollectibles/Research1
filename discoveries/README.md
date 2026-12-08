@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Four-branch cubic resolvents over F25](genus5-f25-four-branch-resolvents/): the required resolvent has one remaining Weil polynomial and cannot be hyperelliptic.
+
 - [J1351+0039 velocity-window and gas-radius replay](j1351-window-and-radius/): matched windows change the core flux fraction; the published radial summaries allow different intrinsic extents.
 
 - [TroFuse-005 survival by local versus central histology](trofuse-005-histology-survival/): the local carcinosarcoma survival gap survives censoring bounds, but the central subgroup direction is not identified.
