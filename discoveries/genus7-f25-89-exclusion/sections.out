@@ -1,0 +1,16 @@
+type 6 graph 1,2 shift -1,-1 shortlist 0 left 0
+type 7 graph 0,1 shift -1,-1 shortlist 70 left 0
+type 7 graph 0,1 shift 0,1 shortlist 42 left 0
+type 7 graph 0,1 shift 0,4 shortlist 42 left 0
+type 7 graph 0,1 shift 1,2 shortlist 105 left 0
+type 7 graph 0,1 shift 1,3 shortlist 105 left 0
+type 7 graph 0,1 shift 3,2 shortlist 84 left 0
+type 7 graph 0,1 shift 3,3 shortlist 84 left 0
+type 7 graph -1,-1 shift -1,-1 shortlist 77 left 0
+type 7 graph -1,-1 shift 0,1 shortlist 91 left 0
+type 7 graph -1,-1 shift 0,4 shortlist 91 left 0
+type 7 graph -1,-1 shift 1,2 shortlist 77 left 0
+type 7 graph -1,-1 shift 1,3 shortlist 77 left 0
+type 7 graph -1,-1 shift 3,2 shortlist 98 left 0
+type 7 graph -1,-1 shift 3,3 shortlist 98 left 0
+genus3 sections with 53: 0

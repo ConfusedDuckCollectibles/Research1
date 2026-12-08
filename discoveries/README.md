@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [No genus-seven curve with 89 points over F₂₅](genus7-f25-89-exclusion/): exact lattice witnesses and independent section counts improve the interval to 84–88; the maximum is still open.
+
 - [Roman M13 commissioning photometry](roman-m13-commissioning-photometry/): across two detectors and epochs, the fitted stellar flux shifts about 10% relative to aperture estimates; direct image measurements confirm the mismatch.
 
 - [Defect six ruled out over square fields](square-field-defect-six/): a curve’s projection onto a dual abelian surface eliminates the final defect-six case and tightens the genus-seven bounds over 𝔽₁₆ and 𝔽₂₅.
