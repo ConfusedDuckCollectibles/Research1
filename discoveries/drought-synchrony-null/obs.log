@@ -1,0 +1,52 @@
+z -1 regions 44 p50 run months 2.0
+season-aligned shifts vs all shifts, alpha .05 66 69
+full iid 149 shift 20 shared 20 months 504
+static full graph first and last 0.7841 0.8285
+static full graph first and last 0.3217 0.3819
+early train iid 91 shift 7 shared 7 months 252
+late network iid 94 shift 4 shared 4 months 252
+early graph first and last 0.7302 0.4147
+early graph first and last 0.2021 0.0795
+fixed graph observed vs product of marginals 9.582417582417582 2.799101691958835
+fixed graph observed vs product of marginals 14.142857142857142 3.578798185941043
+fixed graph observed vs product of marginals 4.538461538461538 2.601299494156637
+fixed graph observed vs product of marginals 7.285714285714286 2.846938775510204
+z -2 regions 44 p50 run months 2.0
+season-aligned shifts vs all shifts, alpha .05 81 85
+full iid 137 shift 28 shared 28 months 504
+static full graph first and last 0.6491 0.7768
+static full graph first and last 0.3384 0.422
+early train iid 75 shift 6 shared 6 months 252
+late network iid 111 shift 9 shared 9 months 252
+early graph first and last 0.7044 0.3893
+early graph first and last 0.1283 0.057
+fixed graph observed vs product of marginals 8.386666666666667 2.0335449735449735
+fixed graph observed vs product of marginals 8.833333333333334 1.5277777777777777
+fixed graph observed vs product of marginals 4.12 2.561693121693122
+fixed graph observed vs product of marginals 5.666666666666667 2.703042328042328
+rank -1 regions 44 p50 run months 2.0
+season-aligned shifts vs all shifts, alpha .05 72 67
+full iid 154 shift 22 shared 22 months 504
+static full graph first and last 0.7875 0.8203
+static full graph first and last 0.3581 0.3826
+early train iid 87 shift 6 shared 6 months 252
+late network iid 96 shift 7 shared 7 months 252
+early graph first and last 0.7598 0.3594
+early graph first and last 0.2136 0.0434
+fixed graph observed vs product of marginals 9.74712643678161 2.8920361247947457
+fixed graph observed vs product of marginals 17.5 5.030423280423281
+fixed graph observed vs product of marginals 3.8620689655172415 2.5260901295384053
+fixed graph observed vs product of marginals 4.666666666666667 1.1984126984126984
+rank -2 regions 44 p50 run months 2.0
+season-aligned shifts vs all shifts, alpha .05 74 78
+full iid 148 shift 25 shared 25 months 504
+static full graph first and last 0.7708 0.8164
+static full graph first and last 0.323 0.3824
+early train iid 98 shift 10 shared 10 months 252
+late network iid 94 shift 11 shared 11 months 252
+early graph first and last 0.7505 0.4501
+early graph first and last 0.2612 0.0628
+fixed graph observed vs product of marginals 8.908163265306122 2.3109815354713312
+fixed graph observed vs product of marginals 12.8 2.691666666666667
+fixed graph observed vs product of marginals 3.9183673469387754 2.6002996436669905
+fixed graph observed vs product of marginals 3.9 2.3047619047619046

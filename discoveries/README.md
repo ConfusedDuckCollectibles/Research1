@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Drought synchronization null test](drought-synchrony-null/): keeping drought runs intact changes detections in simulations and an independent precipitation proxy.
+
 - [Genus-five S₄ Prym obstruction](genus5-f25-s4-prym-torsion/): rational 2-torsion and exact cubic-layer counts rule out the (0,2,2,0) branch signature.
 
 - [Antarctic meltwater archive replay](antarctic-meltwater-archive-replay/): neither released raster level reproduces the published seasonal curve by direct integration; the figure's input remains unidentified.

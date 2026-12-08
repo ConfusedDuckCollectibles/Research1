@@ -1,0 +1,20 @@
+z -1 training links iid/rotation 87 2
+early and late held-out 0.42824 0.66405
+total events early and late 864 1399
+early and late held-out 0.01389 0.00858
+total events early and late 864 1399
+z -2 training links iid/rotation 65 3
+early and late held-out 0.39515 0.49343
+total events early and late 701 1218
+early and late held-out 0.00571 0.09278
+total events early and late 701 1218
+rank -1 training links iid/rotation 72 3
+early and late held-out 0.48881 0.58144
+total events early and late 849 1412
+early and late held-out 0.03062 0.05666
+total events early and late 849 1412
+rank -2 training links iid/rotation 84 3
+early and late held-out 0.39885 0.43776
+total events early and late 697 1181
+early and late held-out 0.04878 0.04234
+total events early and late 697 1181
