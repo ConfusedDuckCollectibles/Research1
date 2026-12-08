@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Every 16-point binary tile has a linear complement](linear-binary-tiles-16/): independently checked all 5,983 perfect-code kernels to remove the affine-dimension restriction. The full Fuglede conjecture is not resolved.
+
 - [Genus-four Serre bounds at discriminant −19](genus4-cm19-spectrum/): the upper bound is never attained. The lower bound is attained only over F₇₈₁₂₅, where an explicit curve has 75,890 points.
 
 - [A coefficient-3.44 bound for Erdős Problem #708](erdos-708-coefficient-344/): refines Lee’s 3.46 upper bound using an exact computer-assisted certificate. All 100 case groups checked; the conjectured coefficient 2 remains open.
