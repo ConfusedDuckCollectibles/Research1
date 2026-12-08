@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Gaia BH15 and the rotating Galactic bar](gaia-bh15-galactic-bar/): three published-potential variants reverse the orbit’s rotation sign, weakening its use as a birth-history marker without changing the measured current motion.
+
 - [ScreenTrustMRI interval diagnoses and baseline accounting](screentrustmri-interval-diagnoses/): interval diagnoses explain 13 of 14 events separating the randomized arms; the initial MRI detections matter for interpreting total diagnosis counts.
 
 - [NHS-Galleri emergency diagnosis and stage overlap](nhs-galleri-emergency-stage-overlap/): matching published margins shows why the stage-IV and emergency-diagnosis reductions should not be counted as separate gains.
