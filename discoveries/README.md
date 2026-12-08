@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [A coefficient-3.44 bound for Erdős Problem #708](erdos-708-coefficient-344/): refines Lee’s 3.46 upper bound using an exact computer-assisted certificate. All 100 case groups checked; the conjectured coefficient 2 remains open.
+
 - [Venus pressure test also changed shortwave absorption](venus-spin-pressure-sensitivity/): the released inputs differ from the stated optical depth, and paired trajectories change duration while retaining a present-Venus-like spin. Not an inference about Venus's actual past.
 
 - [A shape-relaxed reionization test with Planck polarization](cmb-reionization-shape-envelope/): brackets the best fit for high optical depth across bounded histories in the released five-mode likelihood. This is not a new fit to the Planck maps.
