@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [ROCKet thoracic durability bounds](rocket-thoracic-durability/): the early VATS direction survives missing outcomes, but neither persistence nor fading is established.
+
 - [Genus-five S₄ elliptic quotient obstruction](genus5-f25-s4-involution/): two signatures force an elliptic quotient with conflicting traces.
 
 - [Roman LMC repeat photometry](roman-lmc-repeat-photometry/): crowded-field aperture changes often exceed quoted errors in three commissioning detector pairs.

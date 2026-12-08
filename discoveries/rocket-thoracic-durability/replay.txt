@@ -1,0 +1,16 @@
+ROCKet VATS 3m (57, 278, 70, 256) RDpp -6.840153 Fisher p 0.06767246
+ROCKet VATS 12m (45, 277, 46, 255) RDpp -1.793728 Fisher p 0.64510585
+ROCKet non-VATS 3m (475, 2075, 505, 2083) RDpp -1.352313 Fisher p 0.30652075
+ROCKet all thoracic 3m (73, 340, 96, 334) RDpp -7.271927 Fisher p 0.03292631
+Wang VATS cough pain 3m (61, 414, 88, 416) RDpp -6.419547 Fisher p 0.01855482
+Wang VATS cough pain >=3 3m, post hoc (12, 414, 26, 416) RDpp -3.351449 Fisher p 0.0296309
+ROCKet severe pain 12m (168, 2275, 133, 2245) RDpp 1.460339 Fisher p 0.04921737
+Exploratory unadjusted VATS-versus-other RD interaction -5.487840122114779 p 0.161384784366436
+ROCKet 549 VATS assignments 62016
+3m -10.861717 -2.770371 witness (N_K,missing K3,K12,C3,C12) (278, 0, 0, 15, 0) (293, 15, 0, 0, 0)
+12m -6.691178 2.850363 witness (N_K,missing K3,K12,C3,C12) (278, 0, 0, 0, 16) (293, 0, 16, 0, 0)
+12m minus 3m -1.364517 10.769538 witness (N_K,missing K3,K12,C3,C12) (278, 0, 0, 0, 16) (290, 0, 13, 3, 0)
+Wang surgery cohort lower/upper RDpp under missing outcomes -11.091166745394426 -1.2407494882695638
+Wang all-randomized lower/upper RDpp under missing outcomes -14.879649890590809 3.50109409190372
+ROCKet severe-pain-or-death 12m observed RDpp 1.3602381398521837
+ROCKet severe-pain-or-death 12m tipping count of 107 control unresolved, if no treated unresolved events 33
