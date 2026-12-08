@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Venus spin–climate opacity sensitivity](venus-scem-opacity/): holding shortwave opacity fixed as described extends a matched early temperate trajectory from 0.387 to 1.042 billion years. This is not evidence of a Venusian ocean.
+
 - [Atlantic–Pacific attribution order](atlantic-pacific-attribution-order/): two warming simulations disagree on the larger basin contribution when both basins are compared on the same background.
 
 - [PROSPECT-ALZ same-week imaging and clinical discordance](prospect-alz-imaging-clinical-discordance/): less MRI volume loss and worse clinical scores occur at the same reported visit, even after a conservative comparison adjustment.
