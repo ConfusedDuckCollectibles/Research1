@@ -1,5 +1,7 @@
 # One polarized candidate for 162 points over F₈₉
 
+**Update:** The final case was subsequently [excluded](../../breakthroughs/genus4-f89-maximum/), proving that the maximum is 160. The note below records the earlier reduction.
+
 **Computer-assisted partial result, not externally peer reviewed.** The [published bounds](https://manypoints.org/Details.aspx?g=4&q=89) for the maximum point count of a smooth genus-four curve over the 89-element field are 160–162. Here 161 is excluded, and any curve with 162 points must yield one specific principally polarized abelian fourfold. We do not determine whether that fourfold is a Jacobian.
 
 ## Reduction

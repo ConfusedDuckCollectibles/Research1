@@ -6,7 +6,7 @@ Original, reproducible findings whose scope and limits are documented.
 
 - [Checking the bepranemab clinical trajectory and tau subgroups](bepranemab-trajectory-and-subgroups/): the supplement’s clinical plot differs from the reported primary values, and a putative low-tau interaction is sensitive to shared controls.
 
-- [One remaining candidate for 162 points over F89](genus4-f89-unique-candidate/): excludes 161 and reduces 162 to a single polarized fourfold. The maximum is not yet settled.
+- [One remaining candidate for 162 points over F89](genus4-f89-unique-candidate/): excludes 161 and reduces 162 to a single polarized fourfold. The remaining candidate [has since been ruled out](../breakthroughs/genus4-f89-maximum/).
 
 - [Does the early ionization flash fit Planck polarization?](planck-polarization-ionization-flash/): the published flash that can pass several kSZ limits fits both Planck polarization reductions substantially worse than its paired no-flash history, especially at multipoles 7–18.
 

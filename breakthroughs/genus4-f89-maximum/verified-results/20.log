@@ -1,0 +1,9 @@
+base 2 bundle 0 charts [0,1000) tested=314500770 hits=0 nonzero-model maximum=232
+base 2 bundle 0 charts [1000,2000) tested=236592349 hits=0 nonzero-model maximum=232
+base 2 bundle 0 charts [2000,3000) tested=158665551 hits=0 nonzero-model maximum=232
+base 2 bundle 0 charts [3000,4000) tested=114025465 hits=0 nonzero-model maximum=232
+base 2 bundle 0 charts [4000,5000) tested=71613761 hits=0 nonzero-model maximum=232
+base 2 bundle 0 charts [5000,6000) tested=32103813 hits=0 nonzero-model maximum=232
+base 2 bundle 0 charts [6000,7000) tested=11992394 hits=0 nonzero-model maximum=232
+base 2 bundle 0 charts [7000,8000) tested=2114907 hits=0 nonzero-model maximum=224
+base 2 bundle 0 charts [8000,8012) tested=0 hits=0 nonzero-model maximum=0
