@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Euclid’s late-type halo north–south check](euclid-halo-north-south/): the preprint’s printed split is 4.22 standard errors, while the strong early-type result replays from the published figures. No new directional or intrinsic halo-shape measurement.
+
 - [Two simulated observers dominate the local bulk-flow match](bulk-flow-likelihood-concentration/): two independent vector-PDF extractions recover 84.6% of the likelihood weight in two retained profiles, leaving an effective sample size of 2.71. This audits the interpretation of the weighted simulation curves, not the observed flow.
 
 - [IRAS scans favor a stationary source for an infrared Planet Nine candidate](iras-akari-planet9-native-scans/): the original 1983 data in both infrared bands fit a source that stayed put better than a single stable distant mover. This weakens that candidate, not the case for Planet Nine itself.
