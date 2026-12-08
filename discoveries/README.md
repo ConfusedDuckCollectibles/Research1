@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [TOI-1685b core chemistry and density references](toi1685b-core-chemical-budget/): measured stellar ratios make a small core's chemical budget depend on the abundance calibration; the atmospheric result is unchanged.
+
 - [EFZO-FIT lung subgroup and steroid taper](efzo-fit-phenotype-and-taper/): the two restrictive phenotypes differ, and the week-48 steroid-free difference can shrink substantially under missing outcomes.
 
 - [Genus-five closure monotonicity over F25](genus5-f25-closure-monotonicity/): two primitive A₄ cases would lose rational points in a field extension, so neither can reach 72.

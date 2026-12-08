@@ -1,0 +1,10 @@
+Gromek Fe/Mg, Mg/Si, CMF(no FeO), fraction of Fe oxidized, xFe, CMF(xFe=.20), Fe/Mg boundary:
+0.68000 1.19000 0.29491 0.23894 0.13977 0.18087 0.79928
+Melo Fe/Mg, Mg/Si, CMF(no FeO), fraction of Fe oxidized, xFe, CMF(xFe=.20), Fe/Mg boundary:
+0.88639 1.41223 0.37402 0.38737 0.25560 0.26065 0.75915
+Solar Fe/Mg, Mg/Si, CMF(no FeO), fraction of Fe oxidized, xFe, CMF(xFe=.20), Fe/Mg boundary:
+0.79000 1.23000 0.33104 0.31554 0.19954 0.21969 0.79099
+Earth-relative observed, catalog mass scaling, EOS relative, quoted density ratio:
+1.04273 0.79033 0.84670 0.84412
+g/cm^3 for observed, catalog scaling, EOS relative times Earth density:
+5.74960 4.35790 4.66870
