@@ -1,0 +1,12 @@
+FNP122 composite events 17 death bound 13 14
+13 ([67, 66, 65, 64, 63, 62, 61, 52, 51, 50, 48, 47, 46], (0.7911165327210101, 0.6665012083965592, 0.8734362635377745))
+14 None
+composite count minus maximum deaths: 3
+Placebo composite events 4 death bound 4 4
+4 ([33, 32, 28, 25], (0.8696103896103898, 0.6875203245269291, 0.9492367398585019))
+composite count minus maximum deaths: 0
+week-48 raw functional difference -2/5
+published adjusted functional difference 39/50
+week-72 composite minus death-only gap (pp) -63/10
+registry/journal ratio of placebo week-24 model-slope SE 10
+14-death histories matching survival, then their CIs: [(13, (0.672405, 0.870354)), (14, (0.672836, 0.870526))]

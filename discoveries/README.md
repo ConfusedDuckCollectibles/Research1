@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [ADORE survival endpoint and registry check](adore-survival-endpoints/): the 72-week respiratory-support composite is not a death count; a secondary registry standard error also differs tenfold.
+
 - [Genus-five S₄ ramification over F25](genus5-f25-s4-ramification/): five branch signatures cannot reach 72, and one other has forced quotient zeta functions.
 
 - [TOI-1685b core chemistry and density references](toi1685b-core-chemical-budget/): measured stellar ratios make a small core's chemical budget depend on the abundance calibration; the atmospheric result is unchanged.
