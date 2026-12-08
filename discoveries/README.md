@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [All cubic graph tile complements through binary degree 19](binary-tiles-cubic-complements/higher-degrees/): every complement is affine in the tested fields, and four-point projections are classified analytically in every odd degree. This concerns cubic graph tiles, not arbitrary tiles.
+
 - [Two exact tests of 32-point binary tilings](binary-tiles-cubic-complements/): the cubic graph over F₃₂ has exactly 2,048 affine complements, and a separate full-rank tiling pair has no common complement. The general dimension-ten case remains open.
 
 - [Euclid’s late-type halo north–south check](euclid-halo-north-south/): the preprint’s printed split is 4.22 standard errors, while the strong early-type result replays from the published figures. No new directional or intrinsic halo-shape measurement.

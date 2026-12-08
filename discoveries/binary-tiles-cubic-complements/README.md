@@ -1,5 +1,7 @@
 # Two exact tests for 32-point binary tilings
 
+**Extension:** [Classifying all cubic graph complements through binary degree 19](higher-degrees/), and an analytic classification of four-point projections in every odd degree.
+
 1. **The cubic graph over F₃₂ has exactly 2,048 tiling complements. All are affine subspaces.** The classification uses an analytic theorem for graph-shaped complements over every odd-degree binary field, plus an exact small check for projections of intermediate size over F₃₂.
 2. **There is a tiling of F₂¹⁰ by two full-rank, aperiodic 32-point sets with no common tiling complement.** Even a common packing of their translates uses at most **16** positions. Both sets separately have linear complements and are spectral. Each meets every affine four-flat in at most nine points.
 
