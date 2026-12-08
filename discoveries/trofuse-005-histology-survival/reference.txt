@@ -1,0 +1,16 @@
+6 [(27, 17, 0, 10), (21, 15, 0, 6)]
+10 [(27, 10, 0, 17), (21, 10, 0, 11)]
+12 [(27, 2, 2, 23), (21, 8, 2, 11)]
+26 [(27, 0, 3, 24), (21, 0, 8, 13)]
+death RD percentage points 6 (8.46561, 8.46561)
+death RD percentage points 12 (23.28042, 40.21164)
+12m local KM survival % (9.25925925925926, 14.814814814814813) 47.61904761904761
+central-case witness [Fraction(9, 14), Fraction(4, 7)] experimental-minus-control 1/14
+central-case witness [Fraction(9, 14), Fraction(5, 7)] experimental-minus-control -1/14
+OS histology (3.7833333, 1.7604747, 8.1305405, 0.0006519)
+PFS histology (2.7636364, 1.4159471, 5.3940475, 0.0028887)
+OS TROP2 (1.8448276, 1.152585, 2.952831, 0.0107191)
+PFS TROP2 (1.5555556, 1.045106, 2.3153184, 0.0294491)
+unobserved control deaths 0 additional control deaths to reverse 7
+unobserved control deaths 1 additional control deaths to reverse 6
+unobserved control deaths 2 additional control deaths to reverse 5

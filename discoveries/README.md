@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [TroFuse-005 survival by local versus central histology](trofuse-005-histology-survival/): the local carcinosarcoma survival gap survives censoring bounds, but the central subgroup direction is not identified.
+
 - [Cubic-resolvent restrictions for the 72-point genus-five candidate](genus5-f25-cubic-resolvents/): mixed arithmetic monodromy is excluded and the smaller constant A₄ resolvents have forced Weil polynomials.
 
 - [Hot-Jupiter orbital alignment: a selection sensitivity check](hot-jupiter-alignment-selection/): a quantified edge-on bias can erase the population-model preference, but the actual bias is unmeasured.
