@@ -1,0 +1,11 @@
+Undetermined only treatment, placebo ambiguous pools 49 76
+CV sharp crude RD (pp) -1.87705 +0.16264 smallest arm gap (pp) +81.63265 reassignment (T,P) 40 0 continuous relaxation +79.65678
+non-CV sharp crude RD (pp) -1.87724 +0.16245 smallest arm gap (pp) +81.63265 reassignment (T,P) 40 0 continuous relaxation +79.68109
+Undetermined plus sudden death subset treatment, placebo ambiguous pools 97 116
+CV sharp crude RD (pp) -2.66021 +0.81538 smallest arm gap (pp) +49.48454 reassignment (T,P) 48 0 continuous relaxation +48.47968
+non-CV sharp crude RD (pp) -2.52998 +0.94561 smallest arm gap (pp) +41.23711 reassignment (T,P) 40 0 continuous relaxation +40.25127
+All-cause crude RD (pp) -1.71460
+Number gap in unknown deaths as fraction of total gap: 9/35
+Overlap ranges under illustrative crude RR in [2,6]: 46 97 65 130
+Witness overlaps, same marginals: 65 65 within-arm crude risks ratio: 3.20778 2.03252 arm gap among overlapping entries: 0
+Witness overlaps, same marginals: 46 85 within-arm crude risks ratio: 2.03442 2.94840 arm gap among overlapping entries: 39

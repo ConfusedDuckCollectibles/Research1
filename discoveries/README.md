@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [VESALIUS-CV mortality classification bounds](vesalius-mortality-classification/): cause reassignment cannot change all-cause mortality; the public margins do not identify the nonfatal-event pathway.
+
 - [Genus-five S₄ sign-cover obstruction over F25](genus5-f25-s4-sign-cover/): enumerating the genus-two sign quotient and its cubic extensions rules out another branch signature.
 
 - [AMOC freshwater recovery milestones](amoc-recovery-milestones/): warmer runs preserve half-strength longer, but the North Atlantic run rebounds earlier at 8 Sv and later at 12 Sv.
