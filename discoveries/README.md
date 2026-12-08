@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Reweighting the GW191204 eccentricity evidence](gw191204-eccentricity-prior-replay/): released samples recover the original result but give a larger central Bayes factor after the stated prior change than the paper’s separate run. Both still favor eccentricity in the tested model.
+
 - [Could earlier starts explain the HPV completion gap?](hpv-initiation-completion-timing/): one shared post-initiation delay model matches the two trial curves within 1.5 percentage points on the tested age bins. This does not identify the mechanism or long-term uptake.
 
 - [All cubic graph tile complements through binary degree 19](binary-tiles-cubic-complements/higher-degrees/): every complement is affine in the tested fields, and four-point projections are classified analytically in every odd degree. This concerns cubic graph tiles, not arbitrary tiles.
