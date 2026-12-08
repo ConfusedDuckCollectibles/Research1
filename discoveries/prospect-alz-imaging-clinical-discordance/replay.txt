@@ -1,0 +1,65 @@
+Registry SHA256 3407daed8a8ab99f44d62e6aad4d71ff4f0616dc15618b2e872d86f9cc71fa4d
+Registry update 2026-06-12
+population | dose | MRI | clinical | MRI delta | clinical delta | MRI p | clinical p | Bonferroni upper p | Holm upper p
+low-medium tau | 0.75 mg | hippocampus | CDR-SB | 0.09 | -0.14 | <0.001 | 0.665 | 1 | 1
+low-medium tau | 0.75 mg | hippocampus | ADAS-Cog13 | 0.09 | -1.13 | <0.001 | 0.252 | 1 | 1
+low-medium tau | 0.75 mg | hippocampus | ADCS-iADL | 0.09 | 0.18 | <0.001 | 0.860 | 1 | 1
+low-medium tau | 0.75 mg | hippocampus | MMSE | 0.09 | 0.60 | <0.001 | 0.259 | 1 | 1
+low-medium tau | 0.75 mg | ventricles | CDR-SB | -2.37 | -0.14 | <0.001 | 0.665 | 1 | 1
+low-medium tau | 0.75 mg | ventricles | ADAS-Cog13 | -2.37 | -1.13 | <0.001 | 0.252 | 1 | 1
+low-medium tau | 0.75 mg | ventricles | ADCS-iADL | -2.37 | 0.18 | <0.001 | 0.860 | 1 | 1
+low-medium tau | 0.75 mg | ventricles | MMSE | -2.37 | 0.60 | <0.001 | 0.259 | 1 | 1
+low-medium tau | 0.75 mg | whole brain | CDR-SB | 8.17 | -0.14 | <0.001 | 0.665 | 1 | 1
+low-medium tau | 0.75 mg | whole brain | ADAS-Cog13 | 8.17 | -1.13 | <0.001 | 0.252 | 1 | 1
+low-medium tau | 0.75 mg | whole brain | ADCS-iADL | 8.17 | 0.18 | <0.001 | 0.860 | 1 | 1
+low-medium tau | 0.75 mg | whole brain | MMSE | 8.17 | 0.60 | <0.001 | 0.259 | 1 | 1
+low-medium tau | 3 mg | hippocampus | CDR-SB | 0.13 | 1.09 | <0.001 | 0.001 | 0.0720 | 0.0660
+low-medium tau | 3 mg | hippocampus | ADAS-Cog13 | 0.13 | -0.23 | <0.001 | 0.825 | 1 | 1
+low-medium tau | 3 mg | hippocampus | ADCS-iADL | 0.13 | -2.51 | <0.001 | 0.017 | 0.8400 | 0.6825
+low-medium tau | 3 mg | hippocampus | MMSE | 0.13 | -0.54 | <0.001 | 0.324 | 1 | 1
+low-medium tau | 3 mg | ventricles | CDR-SB | -1.64 | 1.09 | 0.008 | 0.001 | 0.4080 | 0.3570
+low-medium tau | 3 mg | ventricles | ADAS-Cog13 | -1.64 | -0.23 | 0.008 | 0.825 | 1 | 1
+low-medium tau | 3 mg | ventricles | ADCS-iADL | -1.64 | -2.51 | 0.008 | 0.017 | 0.8400 | 0.6825
+low-medium tau | 3 mg | ventricles | MMSE | -1.64 | -0.54 | 0.008 | 0.324 | 1 | 1
+low-medium tau | 3 mg | whole brain | CDR-SB | 9.37 | 1.09 | <0.001 | 0.001 | 0.0720 | 0.0660
+low-medium tau | 3 mg | whole brain | ADAS-Cog13 | 9.37 | -0.23 | <0.001 | 0.825 | 1 | 1
+low-medium tau | 3 mg | whole brain | ADCS-iADL | 9.37 | -2.51 | <0.001 | 0.017 | 0.8400 | 0.6825
+low-medium tau | 3 mg | whole brain | MMSE | 9.37 | -0.54 | <0.001 | 0.324 | 1 | 1
+overall | 0.75 mg | hippocampus | CDR-SB | 0.08 | 0.05 | <0.001 | 0.878 | 1 | 1
+overall | 0.75 mg | hippocampus | ADAS-Cog13 | 0.08 | -0.37 | <0.001 | 0.733 | 1 | 1
+overall | 0.75 mg | hippocampus | ADCS-iADL | 0.08 | -0.78 | <0.001 | 0.479 | 1 | 1
+overall | 0.75 mg | hippocampus | MMSE | 0.08 | 0.18 | <0.001 | 0.749 | 1 | 1
+overall | 0.75 mg | ventricles | CDR-SB | -2.21 | 0.05 | <0.001 | 0.878 | 1 | 1
+overall | 0.75 mg | ventricles | ADAS-Cog13 | -2.21 | -0.37 | <0.001 | 0.733 | 1 | 1
+overall | 0.75 mg | ventricles | ADCS-iADL | -2.21 | -0.78 | <0.001 | 0.479 | 1 | 1
+overall | 0.75 mg | ventricles | MMSE | -2.21 | 0.18 | <0.001 | 0.749 | 1 | 1
+overall | 0.75 mg | whole brain | CDR-SB | 7.17 | 0.05 | <0.001 | 0.878 | 1 | 1
+overall | 0.75 mg | whole brain | ADAS-Cog13 | 7.17 | -0.37 | <0.001 | 0.733 | 1 | 1
+overall | 0.75 mg | whole brain | ADCS-iADL | 7.17 | -0.78 | <0.001 | 0.479 | 1 | 1
+overall | 0.75 mg | whole brain | MMSE | 7.17 | 0.18 | <0.001 | 0.749 | 1 | 1
+overall | 3 mg | hippocampus | CDR-SB | 0.12 | 1.33 | <0.001 | <0.001 | 0.048 | 0.048
+overall | 3 mg | hippocampus | ADAS-Cog13 | 0.12 | 1.66 | <0.001 | 0.143 | 1 | 1
+overall | 3 mg | hippocampus | ADCS-iADL | 0.12 | -4.01 | <0.001 | <0.001 | 0.048 | 0.048
+overall | 3 mg | hippocampus | MMSE | 0.12 | -1.30 | <0.001 | 0.029 | 1 | 1
+overall | 3 mg | ventricles | CDR-SB | -1.42 | 1.33 | 0.015 | <0.001 | 0.7440 | 0.6355
+overall | 3 mg | ventricles | ADAS-Cog13 | -1.42 | 1.66 | 0.015 | 0.143 | 1 | 1
+overall | 3 mg | ventricles | ADCS-iADL | -1.42 | -4.01 | 0.015 | <0.001 | 0.7440 | 0.6355
+overall | 3 mg | ventricles | MMSE | -1.42 | -1.30 | 0.015 | 0.029 | 1 | 1
+overall | 3 mg | whole brain | CDR-SB | 8.16 | 1.33 | <0.001 | <0.001 | 0.048 | 0.048
+overall | 3 mg | whole brain | ADAS-Cog13 | 8.16 | 1.66 | <0.001 | 0.143 | 1 | 1
+overall | 3 mg | whole brain | ADCS-iADL | 8.16 | -4.01 | <0.001 | <0.001 | 0.048 | 0.048
+overall | 3 mg | whole brain | MMSE | 8.16 | -1.30 | <0.001 | 0.029 | 1 | 1
+
+Conservative high-vs-low dose CDR bounds under rounded arm SEs and any covariance
+Change From Baseline to End Time Point in Clinical Dementia Rating Scale - Sum of Boxes (CDR-SB) (Intermediate (Low-medium) Tau Population) 1.23 0.48 0.2792
+Change From Baseline to End Time Point in Clinical Dementia Rating Scale - Sum of Boxes (CDR-SB) (Overall Population) 1.27 0.53 0.2212
+
+Tau PET minimum adjusted p-values
+[10] 10 0.3950 0.4050
+[11] 10 1 1
+[10, 11] 20 0.7900 0.8100
+
+MRI/clinical contributing population counts; lower overlap bounds refer only to analysis inclusion.
+12 2 86 61 80 55
+13 3 109 78 101 70
+Four registry-specific sign conflicts pass the conservative family bound; neither PET family passes.
