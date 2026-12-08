@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Primitive-map requirement for the 72-point genus-five candidate over F25](genus5-f25-primitive-obstruction/): every factorization through two double covers is excluded; primitive A₄ and S₄ cases remain.
+
 - [Soil-moisture swings and the partition of productivity losses](soil-swing-gpp-partition/): the global loss replays, with compound adjustments contributing roughly 11% inside the tropics and 23% outside.
 
 - [Pediatric anesthesia-recovery rescue bounds](pediatric-recovery-airway-rescue/): recorded airway rescues cannot account for the entire measured severe hypoxemia difference.
