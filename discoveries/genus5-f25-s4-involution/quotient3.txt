@@ -1,0 +1,20 @@
+F625 cube classes size 208
+(-1, -6, 2) (5, 6, 3, 1) ((5, 7), (20, 23)) sign branch {None} triple branch {None} intersection {None}
+(-1, -6, 2) (5, 6, 3, 1) ((5, 23), (20, 7)) sign branch {None} triple branch {None} intersection {None}
+(-1, -6, 2) (5, 10, 14, 1) ((6, 11), (24, 19)) sign branch {None} triple branch {None} intersection {None}
+(-1, -6, 2) (5, 10, 14, 1) ((6, 19), (24, 11)) sign branch {None} triple branch {None} intersection {None}
+(1, -6, 2) (1, 2, 2, 1) ((6, 14), (24, 16)) sign branch {None, (4, 0)} triple branch {None} intersection {None}
+(1, -6, 2) (1, 2, 2, 1) ((6, 16), (24, 14)) sign branch {None, (4, 0)} triple branch {None} intersection {None}
+(1, -6, 2) (1, 2, 2, 1) ((9, 11), (21, 19)) sign branch {None, (4, 0)} triple branch {None} intersection {None}
+(1, -6, 2) (1, 2, 2, 1) ((9, 19), (21, 11)) sign branch {None, (4, 0)} triple branch {None} intersection {None}
+Counter({'tested': 8, 'survive': 8})
+F625 cube classes size 208
+(-1, -6, 2) (5, 6, 3, 1) ((5, 7), (20, 23)) quotient U 44 R/σ trace -6
+(-1, -6, 2) (5, 6, 3, 1) ((5, 23), (20, 7)) quotient U 44 R/σ trace -6
+(-1, -6, 2) (5, 10, 14, 1) ((6, 11), (24, 19)) quotient U 44 R/σ trace -6
+(-1, -6, 2) (5, 10, 14, 1) ((6, 19), (24, 11)) quotient U 44 R/σ trace -6
+(1, -6, 2) (1, 2, 2, 1) ((6, 14), (24, 16)) quotient U 44 R/σ trace -6
+(1, -6, 2) (1, 2, 2, 1) ((6, 16), (24, 14)) quotient U 44 R/σ trace -6
+(1, -6, 2) (1, 2, 2, 1) ((9, 11), (21, 19)) quotient U 44 R/σ trace -6
+(1, -6, 2) (1, 2, 2, 1) ((9, 19), (21, 11)) quotient U 44 R/σ trace -6
+Counter({((-1, -6, 2), -6): 4, ((1, -6, 2), -6): 4})
