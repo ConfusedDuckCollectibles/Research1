@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Soil-moisture swings and the partition of productivity losses](soil-swing-gpp-partition/): the global loss replays, with compound adjustments contributing roughly 11% inside the tropics and 23% outside.
+
 - [Pediatric anesthesia-recovery rescue bounds](pediatric-recovery-airway-rescue/): recorded airway rescues cannot account for the entire measured severe hypoxemia difference.
 
 - [Galois obstruction for the 72-point genus-five candidate over F25](genus5-f25-galois-obstruction/): its required degree-four elliptic map cannot be geometrically Galois; the overall maximum remains open.
