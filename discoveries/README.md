@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Greenland warm–wet extremes: reversal versus abrupt break](greenland-warm-wet-transition/): the early-to-late reversal and 59% trend decomposition replay, but a trend-adjusted test does not isolate an abrupt break.
+
 - [Four fibers over the dimension-eleven Fuglede base](fuglede-four-fibers-colle-base/): every four-fiber compression over that fixed quadratic tile has a linear spectrum.
 
 - [Matched replay of the Gaia DR4 Andromeda forecasts](andromeda-gaia-dr4-matched-replay/): changing only Andromeda’s north–south motion flips the four-galaxy result, unlike the tested halo and friction changes.
