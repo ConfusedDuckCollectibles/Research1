@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [PIPERS stroke-trial death and recurrence bounds](pipers-death-and-recurrence/): the observed recurrence difference survives counting every death; the public margins do not isolate stroke alone.
+
 - [Two fibers over every quadratic lift of the binary Fuglede base](fuglede-colle-quadratic-lifts/): every pair has a common linear spectrum across all 65,536 lifts, even in cases where no spectrum works for all complements at once.
 
 - [Greenland warm–wet extremes: reversal versus abrupt break](greenland-warm-wet-transition/): the early-to-late reversal and 59% trend decomposition replay, but a trend-adjusted test does not isolate an abrupt break.
