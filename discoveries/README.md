@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [IRAS scans favor a stationary source for an infrared Planet Nine candidate](iras-akari-planet9-native-scans/): the original 1983 data in both infrared bands fit a source that stayed put better than a single stable distant mover. This weakens that candidate, not the case for Planet Nine itself.
+
 - [Every 64-point binary tile in dimension ten is spectral](spectral-binary-tiles-64-d10/): exact cover and Fourier checks close the full 64-point case. The 32-point case remains open in the tile-to-spectral direction.
 
 - [Every 16-point binary tile has a linear complement](linear-binary-tiles-16/): independently checked all 5,983 perfect-code kernels to remove the affine-dimension restriction. The full Fuglede conjecture is not resolved.
