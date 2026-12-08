@@ -1,0 +1,40 @@
+CU fixed hinge / width profile [np.float64(2.973), np.float64(2.9736), np.float64(2.9753), np.float64(2.9822), np.float64(3.0043), np.float64(3.0283), np.float64(3.0505), np.float64(3.0895), np.float64(3.1226), np.float64(3.1723), np.float64(3.2146)]
+step/ramp free knot [(0.0, (np.float64(2.9165), np.float64(2011.0833))), (0.125, (np.float64(2.9192), np.float64(2011.0833))), (0.25, (np.float64(2.9252), np.float64(2011.0833))), (0.5, (np.float64(2.9392), np.float64(2011.0))), (1.0, (np.float64(2.9706), np.float64(2010.9167))), (1.5, (np.float64(3.0047), np.float64(2010.9167))), (2.0, (np.float64(3.0364), np.float64(2011.0))), (3.0, (np.float64(3.0871), np.float64(2011.4167))), (4.0, (np.float64(3.1225), np.float64(2012.1667)))]
+holdout 2 year [np.float64(3.5716), np.float64(3.1739), np.float64(3.1862), np.float64(3.2146), np.float64(3.2721), np.float64(3.319), np.float64(3.4249)]
+holdout 3 year [np.float64(3.6213), np.float64(3.2171), np.float64(3.2311), np.float64(3.2624), np.float64(3.321), np.float64(3.3649), np.float64(3.4671)]
+holdout 4 year [np.float64(3.6743), np.float64(3.2959), np.float64(3.3111), np.float64(3.344), np.float64(3.3998), np.float64(3.4349), np.float64(3.5218)]
+null quadratic 12 best score 817.62 p 0.002
+null quadratic 24 best score 817.62 p 0.006
+null quadratic 48 best score 817.62 p 0.0056
+NOAA fixed hinge / width profile [np.float64(2.7712), np.float64(2.7717), np.float64(2.7739), np.float64(2.7817), np.float64(2.8042), np.float64(2.8286), np.float64(2.8522), np.float64(2.8954), np.float64(2.9328), np.float64(2.988), np.float64(3.0339)]
+step/ramp free knot [(0.0, (np.float64(2.7412), np.float64(2011.3333))), (0.125, (np.float64(2.7439), np.float64(2011.3333))), (0.25, (np.float64(2.75), np.float64(2011.3333))), (0.5, (np.float64(2.7644), np.float64(2011.3333))), (1.0, (np.float64(2.793), np.float64(2011.3333))), (1.5, (np.float64(2.8223), np.float64(2011.4167))), (2.0, (np.float64(2.8499), np.float64(2011.5833))), (3.0, (np.float64(2.8951), np.float64(2012.1667))), (4.0, (np.float64(2.9277), np.float64(2013.1667)))]
+holdout 2 year [np.float64(3.4021), np.float64(2.9485), np.float64(2.9617), np.float64(2.99), np.float64(3.0504), np.float64(3.1055), np.float64(3.2338)]
+holdout 3 year [np.float64(3.4425), np.float64(2.9637), np.float64(2.9782), np.float64(3.0091), np.float64(3.0715), np.float64(3.1265), np.float64(3.2591)]
+holdout 4 year [np.float64(3.4738), np.float64(2.9984), np.float64(3.0136), np.float64(3.0455), np.float64(3.1068), np.float64(3.1574), np.float64(3.2849)]
+null quadratic 12 best score 766.77 p 0.0012
+null quadratic 24 best score 766.77 p 0.0048
+null quadratic 48 best score 766.77 p 0.0036
+polar fixed hinge / width profile [np.float64(1.244), np.float64(1.2436), np.float64(1.2424), np.float64(1.238), np.float64(1.2228), np.float64(1.2021), np.float64(1.179), np.float64(1.1339), np.float64(1.0965), np.float64(1.047), np.float64(1.0112)]
+step/ramp free knot [(0.0, (np.float64(0.7484), np.float64(2007.0))), (0.125, (np.float64(0.7485), np.float64(2007.0))), (0.25, (np.float64(0.7488), np.float64(2007.0))), (0.5, (np.float64(0.7506), np.float64(2007.0))), (1.0, (np.float64(0.7602), np.float64(2007.0))), (1.5, (np.float64(0.7767), np.float64(2007.0))), (2.0, (np.float64(0.7966), np.float64(2007.0))), (3.0, (np.float64(0.8362), np.float64(2007.0))), (4.0, (np.float64(0.8682), np.float64(2007.0)))]
+holdout 2 year [np.float64(1.198), np.float64(1.4952), np.float64(1.4887), np.float64(1.4737), np.float64(1.4328), np.float64(1.3891), np.float64(1.2947)]
+holdout 3 year [np.float64(1.2986), np.float64(1.6162), np.float64(1.6092), np.float64(1.5939), np.float64(1.5537), np.float64(1.5095), np.float64(1.4079)]
+holdout 4 year [np.float64(1.4179), np.float64(1.7508), np.float64(1.7442), np.float64(1.7299), np.float64(1.6933), np.float64(1.65), np.float64(1.5407)]
+null quadratic 12 best score 142.27 p 0.0004
+null quadratic 24 best score 142.27 p 0.0024
+null quadratic 48 best score 142.27 p 0.0164
+CU_res fixed hinge / width profile [np.float64(3.1392), np.float64(3.14), np.float64(3.1424), np.float64(3.1515), np.float64(3.1811), np.float64(3.2157), np.float64(3.2496), np.float64(3.3082), np.float64(3.3534), np.float64(3.4118), np.float64(3.4546)]
+step/ramp free knot [(0.0, (np.float64(3.139), np.float64(2012.0833))), (0.125, (np.float64(3.1395), np.float64(2012.1667))), (0.25, (np.float64(3.1407), np.float64(2012.3333))), (0.5, (np.float64(3.1455), np.float64(2012.5833))), (1.0, (np.float64(3.1677), np.float64(2012.9167))), (1.5, (np.float64(3.1931), np.float64(2013.4167))), (2.0, (np.float64(3.2151), np.float64(2014.0833))), (3.0, (np.float64(3.2473), np.float64(2016.0))), (4.0, (np.float64(3.2807), np.float64(2016.0)))]
+holdout 2 year [np.float64(3.8786), np.float64(3.3486), np.float64(3.3639), np.float64(3.401), np.float64(3.4898), np.float64(3.5697), np.float64(3.7232)]
+holdout 3 year [np.float64(3.9743), np.float64(3.3701), np.float64(3.3872), np.float64(3.4286), np.float64(3.5278), np.float64(3.6178), np.float64(3.7935)]
+holdout 4 year [np.float64(4.0697), np.float64(3.4088), np.float64(3.4264), np.float64(3.4691), np.float64(3.573), np.float64(3.6696), np.float64(3.8647)]
+null quadratic 12 best score 905.18 p 0.0004
+null quadratic 24 best score 905.18 p 0.0032
+null quadratic 48 best score 905.18 p 0.0056
+NOAA_res fixed hinge / width profile [np.float64(3.0303), np.float64(3.0311), np.float64(3.0336), np.float64(3.0427), np.float64(3.0708), np.float64(3.1037), np.float64(3.1362), np.float64(3.1936), np.float64(3.2381), np.float64(3.2953), np.float64(3.3368)]
+step/ramp free knot [(0.0, (np.float64(3.0111), np.float64(2013.5))), (0.125, (np.float64(3.012), np.float64(2013.5))), (0.25, (np.float64(3.0133), np.float64(2013.3333))), (0.5, (np.float64(3.0174), np.float64(2013.25))), (1.0, (np.float64(3.0351), np.float64(2013.5833))), (1.5, (np.float64(3.055), np.float64(2014.1667))), (2.0, (np.float64(3.0726), np.float64(2015.0833))), (3.0, (np.float64(3.1054), np.float64(2016.0))), (4.0, (np.float64(3.15), np.float64(2016.0)))]
+holdout 2 year [np.float64(3.7959), np.float64(3.2572), np.float64(3.2722), np.float64(3.3073), np.float64(3.394), np.float64(3.4758), np.float64(3.636)]
+holdout 3 year [np.float64(3.9016), np.float64(3.2741), np.float64(3.2909), np.float64(3.3308), np.float64(3.4303), np.float64(3.5252), np.float64(3.7131)]
+holdout 4 year [np.float64(3.9958), np.float64(3.2973), np.float64(3.3147), np.float64(3.3567), np.float64(3.4647), np.float64(3.5704), np.float64(3.7829)]
+null quadratic 12 best score 889.71 p 0.0008
+null quadratic 24 best score 889.71 p 0.0024
+null quadratic 48 best score 889.71 p 0.0056

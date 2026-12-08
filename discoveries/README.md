@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Polar ice contribution to the sea-level rate shift](polar-ice-sea-level-rate-shift/): matching three decades of public records separates the polar share of steady acceleration from its smaller share of the fitted early-2010s change in rate.
+
 - [No genus-seven curve with 89 points over F₂₅](genus7-f25-89-exclusion/): exact lattice witnesses and independent section counts improve the interval to 84–88; the maximum is still open.
 
 - [Roman M13 commissioning photometry](roman-m13-commissioning-photometry/): across two detectors and epochs, the fitted stellar flux shifts about 10% relative to aperture estimates; direct image measurements confirm the mismatch.
