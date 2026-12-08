@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Why neutrino energy matters for the early-dark-energy comparison](neutrino-ede-fixed-mass-comparison/): for convex tracking solutions the combined energy falls relative to the matched fixed-mass reference; an independent fiducial background evolution checks the acoustic-horizon sign.
+
 - [Where prostate-biopsy detection improved by grade](prostate-biopsy-grade-resolution/): TRANSLATE’s increase was concentrated in Grade Group 2 even under every missing-result assignment; the newer repeat-biopsy trial’s public totals cannot distinguish it from higher grades.
 
 - [Reweighting the GW191204 eccentricity evidence](gw191204-eccentricity-prior-replay/): released samples recover the original result but give a larger central Bayes factor after the stated prior change than the paper’s separate run. Both still favor eccentricity in the tested model.
