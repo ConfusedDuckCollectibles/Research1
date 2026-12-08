@@ -1,0 +1,40 @@
+GIN fast first-50 means 15.455 13.917
+loss 0.5 PI/warm [378, 512] warm minus PI years (126, 143) n 36
+loss 4 PI/warm [669, 655] warm minus PI years (-42, -7) n 12
+loss 2 PI/warm [1056, 1134] warm minus PI years (73, 114) n 12
+recovery 8 PI/warm [3788, 3798] warm minus PI years (9, 13) n 12
+recovery 12 PI/warm [3808, 3819] warm minus PI years (9, 12) n 12
+recovery 0.8 PI/warm [3809, 3815] warm minus PI years (0, 6) n 36
+ramp-up mean at flux <=.15 Sv 8.691 9.4385
+GIN slow first-50 means 15.478 13.847
+loss 0.5 PI/warm [687, 979] warm minus PI years (282, 295) n 36
+loss 4 PI/warm [1394, 1226] warm minus PI years (-183, -157) n 12
+loss 2 PI/warm [1968, None] warm minus PI years None n 0
+recovery 8 PI/warm [3326, 3471] warm minus PI years (142, 145) n 12
+recovery 12 PI/warm [3365, 3505] warm minus PI years (138, 144) n 12
+recovery 0.8 PI/warm [3367, 3495] warm minus PI years (127, 133) n 36
+ramp-up mean at flux <=.15 Sv 8.5119 9.1366
+Arctic first-50 means 15.303 13.833
+loss 0.5 PI/warm [482, 601] warm minus PI years (69, 128) n 36
+loss 4 PI/warm [998, 944] warm minus PI years (-59, -40) n 12
+loss 2 PI/warm [1305, 1369] warm minus PI years (56, 72) n 12
+recovery 8 PI/warm [3589, 3606] warm minus PI years (11, 21) n 12
+recovery 12 PI/warm [3718, 3740] warm minus PI years (19, 26) n 12
+recovery 0.8 PI/warm [3723, 3722] warm minus PI years (-10, 3) n 36
+ramp-up mean at flux <=.15 Sv 10.1353 10.4954
+GIN hold first-50 means 15.373 13.803
+loss 0.5 PI/warm [212, 295] warm minus PI years (71, 85) n 36
+loss 4 PI/warm [366, 379] warm minus PI years (11, 16) n 12
+loss 2 PI/warm [568, None] warm minus PI years None n 0
+recovery 8 PI/warm [1438, 1446] warm minus PI years (7, 12) n 12
+recovery 12 PI/warm [1464, 1475] warm minus PI years (7, 14) n 12
+recovery 0.8 PI/warm [1466, 1468] warm minus PI years (1, 5) n 36
+ramp-up mean at flux <=.15 Sv 9.4285 10.2062
+North Atlantic first-50 means 15.677 13.899
+loss 0.5 PI/warm [5145, 5744] warm minus PI years (592, 955) n 36
+loss 4 PI/warm [5692, 7266] warm minus PI years (1454, 1653) n 12
+loss 2 PI/warm [6150, 7678] warm minus PI years (1489, 1579) n 12
+recovery 8 PI/warm [16083, 15090] warm minus PI years (-1029, -993) n 12
+recovery 12 PI/warm [16952, 17665] warm minus PI years (592, 1199) n 12
+recovery 0.8 PI/warm [17272, 16643] warm minus PI years (-845, -64) n 36
+ramp-up mean at flux <=.15 Sv 13.9304 12.8696

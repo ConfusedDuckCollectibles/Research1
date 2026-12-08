@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [AMOC freshwater recovery milestones](amoc-recovery-milestones/): warmer runs preserve half-strength longer, but the North Atlantic run rebounds earlier at 8 Sv and later at 12 Sv.
+
 - [ADORE survival endpoint and registry check](adore-survival-endpoints/): the 72-week respiratory-support composite is not a death count; a secondary registry standard error also differs tenfold.
 
 - [Genus-five S₄ ramification over F25](genus5-f25-s4-ramification/): five branch signatures cannot reach 72, and one other has forced quotient zeta functions.
