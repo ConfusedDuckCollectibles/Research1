@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Narrowing the genus-four question over F61](genus4-f61-stable-reduction/): rules out all but stable non-Galois cubic covers on three elliptic models. The 118–119 gap remains open.
+
 - [Why neutrino energy matters for the early-dark-energy comparison](neutrino-ede-fixed-mass-comparison/): for convex tracking solutions the combined energy falls relative to the matched fixed-mass reference; an independent fiducial background evolution checks the acoustic-horizon sign.
 
 - [Where prostate-biopsy detection improved by grade](prostate-biopsy-grade-resolution/): TRANSLATE’s increase was concentrated in Grade Group 2 even under every missing-result assignment; the newer repeat-biopsy trial’s public totals cannot distinguish it from higher grades.
