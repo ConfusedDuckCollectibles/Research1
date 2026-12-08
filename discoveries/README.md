@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Genus-four Serre bounds at discriminant −19](genus4-cm19-spectrum/): the upper bound is never attained. The lower bound is attained only over F₇₈₁₂₅, where an explicit curve has 75,890 points.
+
 - [A coefficient-3.44 bound for Erdős Problem #708](erdos-708-coefficient-344/): refines Lee’s 3.46 upper bound using an exact computer-assisted certificate. All 100 case groups checked; the conjectured coefficient 2 remains open.
 
 - [Venus pressure test also changed shortwave absorption](venus-spin-pressure-sensitivity/): the released inputs differ from the stated optical depth, and paired trajectories change duration while retaining a present-Venus-like spin. Not an inference about Venus's actual past.
