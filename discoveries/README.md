@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Genus-five closure monotonicity over F25](genus5-f25-closure-monotonicity/): two primitive A₄ cases would lose rational points in a field extension, so neither can reach 72.
+
 - [Atlantic–Pacific warming attribution order](atlantic-pacific-attribution-order/): both models warm with the Atlantic constraint, but they split the combined warming between basins differently.
 
 - [KEYNOTE-C93 progression timing and assessment check](keynote-c93-progression-timing/): a later progression advantage appears under both reviews, but their published counts do not reconcile as one table.

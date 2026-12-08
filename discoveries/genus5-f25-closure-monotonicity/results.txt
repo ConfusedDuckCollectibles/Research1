@@ -1,0 +1,11 @@
+fiber C,X,Z: 4 3 12   excess X-(C-1): 0
+fiber C,X,Z: 0 3 0   excess X-(C-1): 4
+fiber C,X,Z: 1 0 0   excess X-(C-1): 0
+fiber C,X,Z: 2 3 6   excess X-(C-1): 2
+fiber C,X,Z: 0 3 0   excess X-(C-1): 4
+fiber C,X,Z: 2 1 4   excess X-(C-1): 0
+b, n, bound on X2-X1: 2 40 668
+b, n, bound on X2-X1: 3 42 2144/3
+b, n, bound on X2-X1: 4 49 2875/4
+prior X1,X2,Z1,Z2: 44 668 164 68
+prior X1,X2,Z1,Z2: 54 618 174 18
