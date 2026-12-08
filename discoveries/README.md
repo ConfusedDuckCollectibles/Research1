@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Where prostate-biopsy detection improved by grade](prostate-biopsy-grade-resolution/): TRANSLATE’s increase was concentrated in Grade Group 2 even under every missing-result assignment; the newer repeat-biopsy trial’s public totals cannot distinguish it from higher grades.
+
 - [Reweighting the GW191204 eccentricity evidence](gw191204-eccentricity-prior-replay/): released samples recover the original result but give a larger central Bayes factor after the stated prior change than the paper’s separate run. Both still favor eccentricity in the tested model.
 
 - [Could earlier starts explain the HPV completion gap?](hpv-initiation-completion-timing/): one shared post-initiation delay model matches the two trial curves within 1.5 percentage points on the tested age bins. This does not identify the mechanism or long-term uptake.
