@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Three shared mergers in a combined expansion-rate estimate](agn-siren-event-overlap/): matches three gravitational-wave events across nominally independent samples. The overlap does not determine a corrected expansion rate or uncertainty.
+
 - [Replaying the one-source CASTOR dark-matter forecast](castor-pbh-rate-replay/): the printed crossing-rate equation yields far fewer events than the reported sensitivity requires, even without duration cuts. Existing observational limits are unchanged.
 
 - [A lower bound of 154 for nine real separated subset sums](nine-real-subset-sums-154/): exact replay of 201 cases raises the record lower bound from 153 to 154; the optimum is still open in [154, 161].

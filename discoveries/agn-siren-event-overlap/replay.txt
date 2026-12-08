@@ -1,0 +1,25 @@
+AGN: 13 Bom dark: 15 shared: 3 unique between the two: 25
+GW190412 = GW190412_053044
+S230922g = GW230922_020344
+S231206cc = GW231206_233901
+IGWN-GWTC2p1-v2-GW190412_053044_PEDataRelease_cosmo_reweight_C01:IMRPhenomXPHM.fits all-sky maximum lnB: 9.03180727563079
+IGWN-GWTC2p1-v2-GW190412_053044_PEDataRelease_cosmo_reweight_C01:Mixed.fits all-sky maximum lnB: 8.170639172060497
+IGWN-GWTC2p1-v2-GW190412_053044_PEDataRelease_cosmo_reweight_C01:SEOBNRv4PHM.fits all-sky maximum lnB: 6.887391488631324
+IGWN-GWTC2p1-v2-GW190412_053044_PEDataRelease_cosmo_reweight_C01:IMRPhenomXPHM.fits
+sky lnB at host, all-sky maximum lnB, credible rank, 90%-area deg^2 8.574928120980152 9.03180727563079 0.26491435629679105 24.719820644110154
+conditional 90% lnB at host, maximum conditional lnB, fraction of area as dense 1.2604158366530736 1.717294991303712 0.06989389920424403
+distance-conditional parameters at host 656.0847954841909 105.54449217561408 2.2645599381627773e-06
+IGWN-GWTC2p1-v2-GW190412_053044_PEDataRelease_cosmo_reweight_C01:Mixed.fits
+sky lnB at host, all-sky maximum lnB, credible rank, 90%-area deg^2 7.904538174413185 8.170639172060497 0.1401958790510014 152.3317966058268
+conditional 90% lnB at host, maximum conditional lnB, fraction of area as dense 2.408481527268573 2.6745825249158854 0.012289084022038566
+distance-conditional parameters at host 669.2253516335809 108.72269483346834 2.1754112603706135e-06
+IGWN-GWTC2p1-v2-GW190412_053044_PEDataRelease_cosmo_reweight_C01:SEOBNRv4PHM.fits
+sky lnB at host, all-sky maximum lnB, credible rank, 90%-area deg^2 5.932905645153306 6.887391488631324 0.3042929281639535 243.6049805225412
+conditional 90% lnB at host, maximum conditional lnB, fraction of area as dense 0.9063359648817891 1.8608218083598072 0.09302325581395347
+distance-conditional parameters at host 696.8909551075618 134.07194643373617 1.9855756269449635e-06
+5b50087d045684965bc2b88f03663cd87677e81ce2a7ec10889470a560af777a  IGWN-GWTC2p1-v2-GW190412_053044_PEDataRelease_cosmo_reweight_C01:IMRPhenomXPHM.fits
+c6b9b4f52e995f2972b7e420d0932b798a861b82488d307143e9a766175478b7  IGWN-GWTC2p1-v2-GW190412_053044_PEDataRelease_cosmo_reweight_C01:Mixed.fits
+d68fac6401d3f3ca5d6164daa6b39ad5c6489e4991480e3be11eb407eda74084  IGWN-GWTC2p1-v2-GW190412_053044_PEDataRelease_cosmo_reweight_C01:SEOBNRv4PHM.fits
+3bc6d4fc0515fd6655bdd177767af86a2c4ee896e00e9925224fdebee3889c39  2607.03672v2.pdf
+8fb8d91d41d3ce39076618de8c6c1221f867341a99c964b4032f438ace8bef8b  2607.03674v1.pdf
+959aaba822f1d99eb27e1fec00f75074af1be3b36829a675e8043ddc207affab  bom.pdf
