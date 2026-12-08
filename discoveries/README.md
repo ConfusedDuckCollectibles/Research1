@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Independent CMB lensing test of the JWST matter-power boost](jwst-matter-boost-lensing-reconstruction/): ACT, SPT, and Planck reconstructions do not independently exclude the proposed boost; a high-redshift-only version is much harder to distinguish.
+
 - [Quasar calibration checked on held-out high-redshift objects](quasar-calibration-holdout/): redshift evolution improves flux prediction in the full catalog, but the printed correlated calibration and figure labels do not replay as written.
 
 - [Checking the bepranemab clinical trajectory and tau subgroups](bepranemab-trajectory-and-subgroups/): the supplement’s clinical plot differs from the reported primary values, and a putative low-tau interaction is sensitive to shared controls.

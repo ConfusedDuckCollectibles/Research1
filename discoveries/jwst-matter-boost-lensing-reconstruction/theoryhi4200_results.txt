@@ -1,0 +1,55 @@
+Loading ACT DR6 lensing likelihood v1.2...
+act_baseline bins 10 base 14.189 profiled 13.67 A 1.0186
+global k<10             dchi   -0.061 profile    0.255 A  1.0115 bhat   0.677 b95  4.318 SNR  0.586 max-response   5.85%
+global k<30             dchi   -0.060 profile    0.256 A  1.0115 bhat   0.676 b95  4.316 SNR  0.586 max-response   5.85%
+global k<100            dchi   -0.060 profile    0.256 A  1.0115 bhat   0.676 b95  4.316 SNR  0.586 max-response   5.85%
+z>=6                    dchi   -0.093 profile    0.014 A  1.0165 bhat   1.955 b95  9.069 SNR  0.197 max-response   1.99%
+6<=z<=20                dchi   -0.082 profile   -0.014 A  1.0173 bhat   3.988 b95  9.434 SNR  0.117 max-response   1.16%
+6<=z<=20;k>=0.1 identically zero response
+global linear           dchi   -0.082 profile    0.222 A  1.0119 bhat   0.729 b95  4.571 SNR  0.555 max-response   5.52%
+z<6                     dchi   -0.120 profile    0.115 A  1.0137 bhat   1.029 b95  6.456 SNR  0.390 max-response   3.86%
+z>=20                   dchi   -0.030 profile    0.013 A  1.0178 bhat   3.288 b95  9.462 SNR  0.080 max-response   0.83%
+Loading ACT DR6 lensing likelihood v1.2...
+act_extended bins 13 base 18.481 profiled 17.753 A 1.0219
+global k<10             dchi   -2.373 profile   -1.924 A  1.0134 bhat   1.547 b95  3.170 SNR  1.185 max-response  17.62%
+global k<30             dchi   -2.374 profile   -1.924 A  1.0134 bhat   1.546 b95  3.167 SNR  1.186 max-response  17.64%
+global k<100            dchi   -2.374 profile   -1.924 A  1.0134 bhat   1.545 b95  3.167 SNR  1.186 max-response  17.64%
+z>=6                    dchi   -1.141 profile   -0.991 A  1.0195 bhat   4.513 b95  8.636 SNR  0.408 max-response   6.04%
+6<=z<=20                dchi   -0.724 profile   -0.632 A  1.0204 bhat   7.863 b95  9.594 SNR  0.239 max-response   3.48%
+6<=z<=20;k>=0.1         dchi   -0.447 profile   -0.448 A  1.0219 bhat   8.658 b95  9.595 SNR  0.178 max-response   3.48%
+global linear           dchi   -2.314 profile   -1.884 A  1.0139 bhat   1.645 b95  3.370 SNR  1.115 max-response  16.57%
+z<6                     dchi   -1.867 profile   -1.543 A  1.0162 bhat   2.348 b95  4.820 SNR  0.778 max-response  11.60%
+z>=20                   dchi   -0.499 profile   -0.441 A  1.0210 bhat  10.540 b95  9.651 SNR  0.170 max-response   2.56%
+Loading ACT DR6 lensing likelihood v1.2...
+actplanck_extended bins 22 base 23.93 profiled 23.587 A 1.0121
+global k<10             dchi   -2.189 profile   -1.929 A  1.0059 bhat   1.491 b95  3.136 SNR  1.172 max-response  17.62%
+global k<30             dchi   -2.190 profile   -1.929 A  1.0059 bhat   1.490 b95  3.134 SNR  1.173 max-response  17.64%
+global k<100            dchi   -2.190 profile   -1.929 A  1.0059 bhat   1.490 b95  3.134 SNR  1.173 max-response  17.64%
+z>=6                    dchi   -1.077 profile   -0.986 A  1.0104 bhat   4.395 b95  8.600 SNR  0.403 max-response   6.04%
+6<=z<=20                dchi   -0.682 profile   -0.626 A  1.0110 bhat   7.626 b95  9.577 SNR  0.236 max-response   3.48%
+6<=z<=20;k>=0.1         dchi   -0.433 profile   -0.432 A  1.0121 bhat   8.736 b95  9.595 SNR  0.175 max-response   3.48%
+global linear           dchi   -2.136 profile   -1.885 A  1.0062 bhat   1.584 b95  3.332 SNR  1.103 max-response  16.57%
+z<6                     dchi   -1.733 profile   -1.536 A  1.0078 bhat   2.251 b95  4.752 SNR  0.771 max-response  11.60%
+z>=20                   dchi   -0.474 profile   -0.438 A  1.0114 bhat  10.323 b95  9.642 SNR  0.167 max-response   2.56%
+Loading ACT DR6 lensing likelihood v1.2...
+actspt3g_extended bins 29 base 38.43 profiled 36.82 A 1.0248
+global k<10             dchi   -2.435 profile   -0.874 A  0.9958 bhat   0.722 b95  1.339 SNR  3.087 max-response  84.25%
+global k<30             dchi   -2.416 profile   -0.857 A  0.9957 bhat   0.720 b95  1.337 SNR  3.092 max-response  84.53%
+global k<100            dchi   -2.415 profile   -0.855 A  0.9957 bhat   0.720 b95  1.337 SNR  3.092 max-response  84.56%
+z>=6                    dchi   -3.099 profile   -2.154 A  1.0158 bhat   2.339 b95  4.232 SNR  1.005 max-response  24.12%
+6<=z<=20                dchi   -2.069 profile   -1.468 A  1.0196 bhat   4.084 b95  7.326 SNR  0.582 max-response  13.58%
+6<=z<=20;k>=0.1         dchi   -1.354 profile   -1.091 A  1.0227 bhat   4.166 b95  8.085 SNR  0.466 max-response  13.58%
+global linear           dchi   -2.679 profile   -1.088 A  0.9973 bhat   0.754 b95  1.405 SNR  2.930 max-response  81.71%
+z<6                     dchi   -3.499 profile   -1.973 A  1.0056 bhat   1.036 b95  1.949 SNR  2.090 max-response  60.44%
+z>=20                   dchi   -1.525 profile   -1.097 A  1.0212 bhat   5.454 b95  9.034 SNR  0.424 max-response  10.55%
+Loading ACT DR6 lensing likelihood v1.2...
+actplanckspt3g_extended bins 38 base 41.8 profiled 40.846 A 1.0171
+global k<10             dchi   -2.204 profile   -1.343 A  0.9948 bhat   0.716 b95  1.354 SNR  2.994 max-response  84.25%
+global k<30             dchi   -2.186 profile   -1.326 A  0.9948 bhat   0.715 b95  1.352 SNR  2.998 max-response  84.53%
+global k<100            dchi   -2.185 profile   -1.325 A  0.9948 bhat   0.715 b95  1.351 SNR  2.998 max-response  84.56%
+z>=6                    dchi   -2.890 profile   -2.286 A  1.0103 bhat   2.325 b95  4.280 SNR  0.974 max-response  24.12%
+6<=z<=20                dchi   -1.930 profile   -1.541 A  1.0131 bhat   4.056 b95  7.396 SNR  0.565 max-response  13.58%
+6<=z<=20;k>=0.1         dchi   -1.272 profile   -1.104 A  1.0155 bhat   4.175 b95  8.182 SNR  0.451 max-response  13.58%
+global linear           dchi   -2.436 profile   -1.537 A  0.9960 bhat   0.748 b95  1.421 SNR  2.842 max-response  81.71%
+z<6                     dchi   -3.228 profile   -2.292 A  1.0023 bhat   1.027 b95  1.970 SNR  2.027 max-response  60.44%
+z>=20                   dchi   -1.425 profile   -1.148 A  1.0143 bhat   5.429 b95  9.059 SNR  0.411 max-response  10.55%
