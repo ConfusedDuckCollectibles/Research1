@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Two fibers over every quadratic lift of the binary Fuglede base](fuglede-colle-quadratic-lifts/): every pair has a common linear spectrum across all 65,536 lifts, even in cases where no spectrum works for all complements at once.
+
 - [Greenland warm–wet extremes: reversal versus abrupt break](greenland-warm-wet-transition/): the early-to-late reversal and 59% trend decomposition replay, but a trend-adjusted test does not isolate an abrupt break.
 
 - [Four fibers over the dimension-eleven Fuglede base](fuglede-four-fibers-colle-base/): every four-fiber compression over that fixed quadratic tile has a linear spectrum.
