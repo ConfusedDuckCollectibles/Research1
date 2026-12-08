@@ -1,0 +1,23 @@
+S4 feasible (large-or-node+, interval-only) {(1, 2)} {(10, 7), (9, 8), (11, 6)}
+27m modified-ITT endpoint: 3/627 vs 17/652; RD/1000=-21.2889; Fisher p=0.0024811
+27m modified-ITT any diagnosis: 11/627 vs 40/652; RD/1000=-43.8058; Fisher p=0.0000478
+baseline-inclusive diagnoses, all randomized: 47/663 vs 40/652; RD/1000=+9.5402; Fisher p=0.5072177
+post-screen interval diagnoses per randomized: 2/663 vs 15/652; RD/1000=-19.9895; Fisher p=0.0011311
+baseline-inclusive node-positive, using S4: 4/663 vs 2/652; RD/1000=+2.9657; Fisher p=0.6868508
+baseline-inclusive node-positive, using S3 margins only as sensitivity: 4/663 vs 4/652; RD/1000=-0.1018; Fisher p=1.0000000
+baseline contributes 1 size-or-node events: most favorable RD/1000 -13.8546 least favorable control S4 overlap RD/1000 -10.7871 best-case Fisher 0.0118812
+baseline contributes 2 size-or-node events: most favorable RD/1000 -12.3463 least favorable control S4 overlap RD/1000 -9.2788 best-case Fisher 0.0328873
+baseline contributes 3 size-or-node events: most favorable RD/1000 -10.8380 least favorable control S4 overlap RD/1000 -7.7705 best-case Fisher 0.0729700
+baseline contributes 4 size-or-node events: most favorable RD/1000 -9.3297 least favorable control S4 overlap RD/1000 -6.2622 best-case Fisher 0.1380302
+baseline contributes 5 size-or-node events: most favorable RD/1000 -7.8214 least favorable control S4 overlap RD/1000 -4.7539 best-case Fisher 0.2312810
+baseline contributes 6 size-or-node events: most favorable RD/1000 -6.3131 least favorable control S4 overlap RD/1000 -3.2456 best-case Fisher 0.3522992
+baseline contributes 7 size-or-node events: most favorable RD/1000 -4.8048 least favorable control S4 overlap RD/1000 -1.7373 best-case Fisher 0.4970561
+baseline contributes 8 size-or-node events: most favorable RD/1000 -3.2965 least favorable control S4 overlap RD/1000 -0.2290 best-case Fisher 0.6587692
+baseline contributes 9 size-or-node events: most favorable RD/1000 -1.7882 least favorable control S4 overlap RD/1000 +1.2793 best-case Fisher 0.8292002
+Stage benefit cannot exceed 3.2965/1000 if 8 size-or-node cases are known at baseline.
+Best-case S4 advanced at +baseline p 0.658769162540863
+Baseline MRI cancers excluded from primary 36 not counted as missing
+False positives/assigned, false positives/scanned 88.9894419306184 105.54561717352415
+All-diagnosis Newcombe CI/1000: (-17.669443482762574, 36.81522972868088)
+Most favorable anatomical Newcombe CI/1000: (-24.431460375224376, 1.1217018451267369)
+Minimum feasible Fisher p in MRI-favorable direction: (0.07296997566858744, 4, 11)
