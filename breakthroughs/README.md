@@ -1,6 +1,7 @@
 # Breakthroughs
 
 Results that materially advance or resolve a major research question and withstand independent verification. Other publishable findings belong in [Discoveries](../discoveries/).
+- [The largest genus-four point count over F32 is 71](genus4-f32-maximum/): resolves the final open prime power below 100 in Howe’s table. Two exact cubic-cover scans agree; not externally peer reviewed.
 - [The largest genus-four point count over F89 is 160](genus4-f89-maximum/): closes the 160–162 range by excluding the final stable cubic covers. Not externally peer reviewed.
 - [The largest genus-four point count over F61 is 118](genus4-f61-maximum/): rules out 119 with exact replays of the remaining cubic covers. Not externally peer reviewed.
 - [The largest genus-four point count over F29 is 67](genus4-f29-maximum/): closes the published 67–68 gap using a Hermitian certificate and an exhaustive double-cover replay. Not externally peer reviewed.

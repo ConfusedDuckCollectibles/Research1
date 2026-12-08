@@ -1,0 +1,2 @@
+Full histograms match; no 72-point cubic cover.
+Base points: 44; rational simple poles: 3; genus 4; cover points: 71.
