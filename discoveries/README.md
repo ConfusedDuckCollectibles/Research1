@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Atlantic–Pacific attribution order](atlantic-pacific-attribution-order/): two warming simulations disagree on the larger basin contribution when both basins are compared on the same background.
+
 - [PROSPECT-ALZ same-week imaging and clinical discordance](prospect-alz-imaging-clinical-discordance/): less MRI volume loss and worse clinical scores occur at the same reported visit, even after a conservative comparison adjustment.
 
 - [Genus-five étale Prym obstruction](genus5-f25-s4-etale-mixed/): rules out the mixed rational–quadratic branch pattern using norm and Frobenius-rank tests.

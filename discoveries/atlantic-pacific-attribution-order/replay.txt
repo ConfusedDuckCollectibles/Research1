@@ -1,0 +1,18 @@
+CM2.1 2023 Atlantic alone 0.150 Pacific alone 0.038 Atlantic second 0.149 Pacific second 0.037
+interaction -0.001 Atlantic symmetric 0.1495 Pacific symmetric 0.0375 Atlantic share 79.95% same-background gap A−P 0.112
+rounding-safe gap lower (90% two-sided via marginal 95% intervals; no cross-run independence) 0.017397 direction 1
+independent-ensembles conservative two-sided p upper 0.002557 Bonferroni 4 upper 0.010226
+CM2.1 2024 Atlantic alone 0.210 Pacific alone 0.121 Atlantic second 0.166 Pacific second 0.077
+interaction -0.044 Atlantic symmetric 0.188 Pacific symmetric 0.099 Atlantic share 65.51% same-background gap A−P 0.089
+rounding-safe gap lower (90% two-sided via marginal 95% intervals; no cross-run independence) -0.033684 direction 1
+independent-ensembles conservative two-sided p upper 0.04911 Bonferroni 4 upper 0.196438
+MIROC6 2023 Atlantic alone 0.035 Pacific alone 0.073 Atlantic second 0.090 Pacific second 0.128
+interaction 0.055 Atlantic symmetric 0.0625 Pacific symmetric 0.1005 Atlantic share 38.34% same-background gap A−P -0.038
+rounding-safe gap lower (90% two-sided via marginal 95% intervals; no cross-run independence) -0.041158 direction -1
+independent-ensembles conservative two-sided p upper 0.202938 Bonferroni 4 upper 0.811753
+MIROC6 2024 Atlantic alone 0.036 Pacific alone 0.125 Atlantic second 0.124 Pacific second 0.213
+interaction 0.088 Atlantic symmetric 0.080 Pacific symmetric 0.169 Atlantic share 32.13% same-background gap A−P -0.089
+Atlantic/Pacific ratio mixing orders 0.992 matching both alone 0.288 matching both second 0.58216 symmetric 0.473373
+rounding-safe gap lower (90% two-sided via marginal 95% intervals; no cross-run independence) 0.003289 direction -1
+independent-ensembles conservative two-sided p upper 0.007692 Bonferroni 4 upper 0.030767
+All symmetric contributions, interaction terms and ranks agree with the integer replay.

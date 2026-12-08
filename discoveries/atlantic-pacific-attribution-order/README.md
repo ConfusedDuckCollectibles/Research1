@@ -1,31 +1,39 @@
-# North Atlantic and Pacific warming: what changes when attribution order is reversed?
+# How the basin-attribution ranking changes when the comparisons use the same background
 
-**Result.** Both climate models give a warmer 2023–2024 when observed North Atlantic sea-surface temperature anomalies are imposed alongside observed tropical-Pacific anomalies. But the two models do not give the same answer to *how much of that warming belongs to each basin*. In 2024, the change in the Atlantic contribution when the Pacific constraint is added is −0.044 °C in CM2.1 and +0.088 °C in MIROC6 (about +0.089 °C using the authors' rounded difference rows). For that year MIROC6's Atlantic-only contrast is only about 0.036 °C, whereas the Atlantic contrast conditional on the Pacific is 0.124 °C. This is an attribution sensitivity, not an estimate of a real-world interaction.
+**Result.** In Tsuchida et al.'s published simulations of the 2023–2024 temperature records, adding the North Atlantic signal after the tropical Pacific is active warms the model substantially. But whether the Atlantic or Pacific has the larger contribution differs between the two models when the comparison uses the same background. In **MIROC6 in 2024**, one comparison nearly ties the basins (0.124°C versus 0.125°C); averaging over both possible orders gives **0.080°C Atlantic versus 0.169°C Pacific**. This is a model-table result, not a new causal estimate for Earth's warming.
 
-## Calculation
+## What was compared
 
-Read the annual ensemble means from Supplementary Table 1 of [Tsuchida et al. (2026)](https://doi.org/10.1038/s41612-026-01598-z), in °C relative to 1991–2020 as specified by the paper. HIST is radiative forcing alone; TP and NA additionally constrain observed tropical Pacific and North Atlantic SST anomalies, respectively; BOTH imposes both constraints. The unconstrained basin is not held at a fixed or neutral temperature: it is free to respond to the imposed forcing.
+The [paper](https://doi.org/10.1038/s41612-026-01598-z) uses four model experiments: neither basin's observed sea-surface temperature variation is prescribed (`H`, historical radiative forcing), tropical Pacific only (`P`), North Atlantic only (`A`), or both (`B`). The paper's comparison uses the Atlantic increment `B−P` and the Pacific increment `P−H`. That ordering is useful for asking whether adding the Atlantic improves a Pacific-only model. It does not put the basins on the same background when comparing their magnitudes.
 
-The interaction of these *experimental constraints* is `BOTH − TP − NA + HIST`. It simultaneously measures the shift in the Atlantic marginal when the Pacific constraint is imposed and the shift in the Pacific marginal when the Atlantic constraint is imposed. It is not a model-free separation of the true effects of physical processes. A symmetric descriptive allocation averages the two possible orderings, splitting this interaction equally. It does not privilege one ordering as causal.
+We replayed the four published ensemble means in [Supplementary Table 1](https://static-content.springer.com/esm/art%3A10.1038%2Fs41612-026-01598-z/MediaObjects/41612_2026_1598_MOESM1_ESM.pdf), using both matched-background comparisons and a symmetric allocation:
 
-| Model and year | Atlantic first | Atlantic second | Pacific first | Pacific second | Joint increment | Interaction | Equal-order Atlantic / Pacific |
-|---|---:|---:|---:|---:|---:|---:|---:|
-| CM2.1 2023 | .150 | .149 | .038 | .037 | .187 | −.001 | .1495 / .0375 |
-| CM2.1 2024 | .210 | .166 | .121 | .077 | .287 | −.044 | .188 / .099 |
-| MIROC6 2023 | .035 | .090 | .073 | .128 | .163 | +.055 | .0625 / .1005 |
-| MIROC6 2024 | .036 | .124 | .125 | .213 | .249 | +.088 | .080 / .169 |
+- With the other basin inactive, compare `A−H` to `P−H`.
+- With the other basin active, compare `B−P` to `B−A`.
+- Average each basin's two increments. This gives an order-symmetric allocation of the combined warming `B−H`; it splits the fitted interaction `B−P−A+H` evenly. It is a convention, not an identification of which basin physically owns the interaction.
 
-Values are based on displayed absolute means; the published 2024 MIROC6 Atlantic-first difference is .035, not .036 from the displayed means (a difference of one unit in the last displayed decimal). In MIROC6's 2023 point estimates the basin ranked larger flips when the order is reversed. In CM2.1 both orders rank the Atlantic larger in both years. The 2024 interaction magnitudes are about 15% and 35% of the respective joint increments.
+Both matched-background comparisons have the same signed difference, **`A−P`**. The symmetric allocation also has that difference.
 
-A small global interaction need not mean every region behaved additively. Supplementary Table 2 yields CM2.1 2023 interactions of −.027 °C from the Northern extratropics, +.017 °C from the Southern extratropics, and +.010 °C from the tropics. Those are area-weighted **contributions to global mean**, not regional mean temperatures; they cancel at the displayed precision. In 2024 the respective terms are −.044, −.007, +.004 °C; they sum to −.047, close to but not exactly the separately printed −.044 global interaction. We leave that 0.003 °C mismatch visible rather than adjusting any component.
+| Model | Year | Atlantic second vs. Pacific first (°C) | Atlantic symmetric (°C) | Pacific symmetric (°C) | Atlantic share of combined simulated increment |
+|---|---:|---:|---:|---:|---:|
+| CM2.1 | 2023 | 0.149 vs. 0.038 | 0.1495 | 0.0375 | 80% |
+| CM2.1 | 2024 | 0.166 vs. 0.121 | 0.188 | 0.099 | 66% |
+| MIROC6 | 2023 | 0.090 vs. 0.073 | 0.0625 | 0.1005 | 38% |
+| MIROC6 | 2024 | 0.124 vs. 0.125 | 0.080 | 0.169 | 32% |
 
-## Uncertainty and limits
+In MIROC6 in 2024, the Atlantic/Pacific ratio is about **0.29** when both are evaluated as the first basin and **0.58** when both are evaluated as the second. The one near-equality comes from comparing across those contexts. Calculations use the displayed experiment means, so a derived number may differ by 0.001°C from a separately printed difference.
 
-Using displayed ensemble SDs and sample sizes, independent means, and a Welch–Satterthwaite approximation, illustrative 95% intervals for the interactions are [−.083, .081] and [−.144, .056] in CM2.1 and [−.017, .127] and [.005, .171] in MIROC6. The last lower endpoint is close to zero. Alternatively, combining the published MIROC6 2024 5th–95th-percentile half-widths on the two disjoint contrasts in quadrature gives about .103 °C, wider than the .089 °C interaction. That alternative is an illustration assuming normality and independent contrasts, not an exact reconstruction of the authors' uncertainty procedure. Unknown correlations between ensemble means and the larger question of model structural uncertainty are not settled by the table. Models also use different radiative-forcing scenarios. These results do not establish a common sign for a physical interaction or negate the study's positive joint-versus-Pacific-only point estimates.
+## How much of the rank difference survives ensemble uncertainty?
 
-## Reproduce
+Keeping the displayed rounding uncertainty, subtracting the two marginal 95% Student intervals gives a conservative **at least 90% interval for an individual signed gap** without needing cross-experiment independence. This supports Atlantic over Pacific in CM2.1 in 2023 (lower gap bound +0.017°C) and Pacific over Atlantic in MIROC6 in 2024 (+0.003°C). The other two such intervals include zero. These are individual intervals and assume the marginal Student intervals are calibrated within each ensemble.
 
-- Source: Tsuchida, Kosaka, Kataoka et al., *npj Climate and Atmospheric Science* 9, 251 (7 December 2026), [article](https://doi.org/10.1038/s41612-026-01598-z), [publisher supplement PDF](https://static-content.springer.com/esm/art%3A10.1038%2Fs41612-026-01598-z/MediaObjects/41612_2026_1598_MOESM1_ESM.pdf). The small numerical transcriptions are from Tables 1–2 of the [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) article; column names and format were changed.
-- `python check.py` (Python 3 and SciPy) reads the transcriptions in `model.csv` and `regions.csv` and reproduces `results.txt`.
-- Save the publisher PDF as `sup.pdf`; `python check_source.py sup.pdf` (Python 3 and Poppler `pdftotext`) checks the source hash and independently reconstructs the interaction from both the means and the authors' printed pairwise differences. See `source-results.txt`.
-- This is a replay of reported summaries, not of the simulations. The article says the full simulations and analysis code are not publicly released.
+As a separate sensitivity under independence of the Atlantic-only and Pacific-only ensemble means, a rounding-conservative Welch-style check yields four-comparison Bonferroni p-value upper bounds of 0.011 and 0.031 for the same two rows. It uses the smaller group's degrees of freedom as a conservative bound. Neither calculation measures structural uncertainty across climate models. The interaction point estimates vary, but the ranking calculation does not rely on declaring an interaction significant.
+
+The main combined-run observation is unchanged. Based on the table's GISTEMP anomalies (0.558°C and 0.665°C relative to 1991–2020), both combined-run means are closer to observations than their Pacific-only counterparts in both years. The audit narrows the separate claim about relative basin magnitude; it does not show that Atlantic warmth was unimportant. The authors' CM2.1 and MIROC6 monthly model outputs are not publicly supplied, so we do not reconstruct the simulations, attribute remote warming from observations, or extrapolate this ranking into a future forecast.
+
+## Reproduction
+
+- [Supplementary Table 1](https://static-content.springer.com/esm/art%3A10.1038%2Fs41612-026-01598-z/MediaObjects/41612_2026_1598_MOESM1_ESM.pdf), SHA-256 `098a5d963f92a218a46f34d251e0011ae4ee352dbe90797f8c263cf765c193a0`. The entries in [means.csv](means.csv) were verified visually and from extracted text.
+- Run `python3 allocate.py` (SciPy) and `python3 crosscheck.py` (standard library). The latter reconstructs the effects with a separate integer contrast matrix. See [the replay](replay.txt).
+
+This is an AI-assisted audit of published ensemble summaries, not externally peer reviewed.
