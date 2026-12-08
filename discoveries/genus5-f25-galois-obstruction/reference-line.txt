@@ -1,0 +1,6 @@
+maximal branch sets: genus2 130, genus3 0, elliptic split 1300, elliptic two pairs 3900
+0 0 0 0
+1 63700 52 0
+2 0 0 0
+3 12989600 64 0
+4 955500 68 0

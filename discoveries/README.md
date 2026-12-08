@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Galois obstruction for the 72-point genus-five candidate over F25](genus5-f25-galois-obstruction/): its required degree-four elliptic map cannot be geometrically Galois; the overall maximum remains open.
+
 - [Venus steam-tide sensitivity replay](venus-scem-steam-tide/): the two published nonzero steam-tide cases use an input the released steam solver never reads.
 
 - [PIPERS stroke-trial death and recurrence bounds](pipers-death-and-recurrence/): the observed recurrence difference survives counting every death; the public margins do not isolate stroke alone.
