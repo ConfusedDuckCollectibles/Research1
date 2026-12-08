@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Roman LMC repeat photometry](roman-lmc-repeat-photometry/): crowded-field aperture changes often exceed quoted errors in three commissioning detector pairs.
+
 - [ScreenTrustMRI baseline-inclusive outcome check](screentrustmri-baseline-inclusive/): counting cancers found at the first scan separates earlier detection from the overall and anatomical diagnosis comparisons.
 
 - [Genus-five S₄ reciprocity obstruction](genus5-f25-s4-reciprocity/): split line sections rule out two signatures without constructing the required double covers.
