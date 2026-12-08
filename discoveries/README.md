@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Pediatric anesthesia-recovery rescue bounds](pediatric-recovery-airway-rescue/): recorded airway rescues cannot account for the entire measured severe hypoxemia difference.
+
 - [Galois obstruction for the 72-point genus-five candidate over F25](genus5-f25-galois-obstruction/): its required degree-four elliptic map cannot be geometrically Galois; the overall maximum remains open.
 
 - [Venus steam-tide sensitivity replay](venus-scem-steam-tide/): the two published nonzero steam-tide cases use an input the released steam solver never reads.
