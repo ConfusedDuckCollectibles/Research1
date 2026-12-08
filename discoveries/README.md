@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Hot-Jupiter orbital alignment: a selection sensitivity check](hot-jupiter-alignment-selection/): a quantified edge-on bias can erase the population-model preference, but the actual bias is unmeasured.
+
 - [Primitive-map requirement for the 72-point genus-five candidate over F25](genus5-f25-primitive-obstruction/): every factorization through two double covers is excluded; primitive A₄ and S₄ cases remain.
 
 - [Soil-moisture swings and the partition of productivity losses](soil-swing-gpp-partition/): the global loss replays, with compound adjustments contributing roughly 11% inside the tropics and 23% outside.
