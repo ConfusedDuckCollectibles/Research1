@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Venus pressure test also changed shortwave absorption](venus-spin-pressure-sensitivity/): the released inputs differ from the stated optical depth, and paired trajectories change duration while retaining a present-Venus-like spin. Not an inference about Venus's actual past.
+
 - [A shape-relaxed reionization test with Planck polarization](cmb-reionization-shape-envelope/): brackets the best fit for high optical depth across bounded histories in the released five-mode likelihood. This is not a new fit to the Planck maps.
 
 - [Three shared mergers in a combined expansion-rate estimate](agn-siren-event-overlap/): matches three gravitational-wave events across nominally independent samples. The overlap does not determine a corrected expansion rate or uncertainty.
