@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Genus-five étale Prym obstruction](genus5-f25-s4-etale-mixed/): rules out the mixed rational–quadratic branch pattern using norm and Frobenius-rank tests.
+
 - [SYNSTAR01 progression-free landmark bounds](synstar01-landmark-bounds/): five-month benefit survives worst-case censoring in both reads; six months is assumption-sensitive.
 
 - [ROCKet thoracic durability bounds](rocket-thoracic-durability/): the early VATS direction survives missing outcomes, but neither persistence nor fading is established.

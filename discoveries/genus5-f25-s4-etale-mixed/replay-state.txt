@@ -1,0 +1,9 @@
+branch options (C,W,R,D,Z) over k, k2 {1: [((1, 1, 2, 0, 0), (3, 1, 2, 4, 12)), ((3, 1, 2, 4, 12), (3, 1, 2, 4, 12))], 2: [((0, 0, 1, 0, 0), (2, 2, 3, 4, 12)), ((0, 2, 3, 0, 0), (2, 2, 3, 4, 12)), ((2, 0, 1, 0, 0), (2, 2, 3, 4, 12)), ((2, 2, 3, 4, 12), (2, 2, 3, 4, 12))], 3: [((2, 0, 1, 0, 0), (2, 2, 1, 4, 8)), ((2, 2, 1, 4, 8), (2, 2, 1, 4, 8))], 4: [((1, 1, 2, 0, 0), (1, 1, 2, 2, 6)), ((1, 1, 2, 2, 6), (1, 1, 2, 2, 6))]}
+(0, 0) 17
+(0, 4) 14
+(1, 1) 11
+(2, 4) 11
+(4, 4) 11
+F25 nonsquare 2: 564 normalized labels; 116 after X3; 28 after X4; exclusions {((1, 1, 2), 'Torsion even block not twice integral'): 4, ((1, 1, 2), 'Torsion odd block rank'): 12, ((1, 1, 2), 'base not full 2-torsion'): 12}.
+F25 nonsquare 3: 564 normalized labels; 116 after X3; 28 after X4; exclusions {((1, 1, 2), 'Torsion even block not twice integral'): 4, ((1, 1, 2), 'Torsion odd block rank'): 12, ((1, 1, 2), 'base not full 2-torsion'): 12}.
+Both presentations agree on point-count histograms. No cases remain.
