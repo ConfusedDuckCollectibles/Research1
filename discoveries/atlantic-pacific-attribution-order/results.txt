@@ -1,0 +1,12 @@
+CM2.1 2023 NA: 0.150 0.149 TP: 0.038 0.037 joint: 0.187 interaction: -0.001 balanced NA and TP: 0.1495 0.0375
+CM2.1 2024 NA: 0.210 0.166 TP: 0.121 0.077 joint: 0.287 interaction: -0.044 balanced NA and TP: 0.188 0.099
+MIROC6 2023 NA: 0.035 0.090 TP: 0.073 0.128 joint: 0.163 interaction: 0.055 balanced NA and TP: 0.0625 0.1005
+MIROC6 2024 NA: 0.036 0.124 TP: 0.125 0.213 joint: 0.249 interaction: 0.088 balanced NA and TP: 0.080 0.169
+CM2.1 2023: delta, SE (independent), df, 95% CI, SE upper bound (unknown covariance): -0.00100 0.04135 82.86615 -0.08326 0.08126 0.08138
+CM2.1 2024: delta, SE (independent), df, 95% CI, SE upper bound (unknown covariance): -0.04400 0.05007 67.41083 -0.14394 0.05594 0.09751
+MIROC6 2023: delta, SE (independent), df, 95% CI, SE upper bound (unknown covariance): 0.05500 0.03625 64.16040 -0.01741 0.12741 0.06789
+MIROC6 2024: delta, SE (independent), df, 95% CI, SE upper bound (unknown covariance): 0.08800 0.04166 83.28240 0.00515 0.17085 0.07903
+MIROC6 minus CM2.1 2023: delta, SE (independent), df, 95% CI, SE upper bound (unknown covariance): 0.05600 0.05499 147.02431 -0.05267 0.16467 0.14927
+MIROC6 minus CM2.1 2024: delta, SE (independent), df, 95% CI, SE upper bound (unknown covariance): 0.13200 0.06514 139.08398 0.00321 0.26079 0.17654
+Regions 2023 -0.027 0.017 0.010 0.000
+Regions 2024 -0.044 -0.007 0.004 -0.044

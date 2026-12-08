@@ -1,0 +1,4 @@
+CM2.1 2023 interaction (m°C), means & explicit difference rows -1 -1
+CM2.1 2024 interaction (m°C), means & explicit difference rows -44 -44
+MIROC6 2023 interaction (m°C), means & explicit difference rows 55 55
+MIROC6 2024 interaction (m°C), means & explicit difference rows 88 89

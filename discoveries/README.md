@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Atlantic–Pacific warming attribution order](atlantic-pacific-attribution-order/): both models warm with the Atlantic constraint, but they split the combined warming between basins differently.
+
 - [KEYNOTE-C93 progression timing and assessment check](keynote-c93-progression-timing/): a later progression advantage appears under both reviews, but their published counts do not reconcile as one table.
 
 - [Four-branch cubic resolvents over F25](genus5-f25-four-branch-resolvents/): the required resolvent has one remaining Weil polynomial and cannot be hyperelliptic.
