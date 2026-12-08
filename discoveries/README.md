@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Quasar calibration checked on held-out high-redshift objects](quasar-calibration-holdout/): redshift evolution improves flux prediction in the full catalog, but the printed correlated calibration and figure labels do not replay as written.
+
 - [Checking the bepranemab clinical trajectory and tau subgroups](bepranemab-trajectory-and-subgroups/): the supplement’s clinical plot differs from the reported primary values, and a putative low-tau interaction is sensitive to shared controls.
 
 - [One remaining candidate for 162 points over F89](genus4-f89-unique-candidate/): excludes 161 and reduces 162 to a single polarized fourfold. The maximum is not yet settled.
