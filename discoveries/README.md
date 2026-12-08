@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [KEYNOTE-C93 progression timing and assessment check](keynote-c93-progression-timing/): a later progression advantage appears under both reviews, but their published counts do not reconcile as one table.
+
 - [Four-branch cubic resolvents over F25](genus5-f25-four-branch-resolvents/): the required resolvent has one remaining Weil polynomial and cannot be hyperelliptic.
 
 - [J1351+0039 velocity-window and gas-radius replay](j1351-window-and-radius/): matched windows change the core flux fraction; the published radial summaries allow different intrinsic extents.

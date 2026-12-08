@@ -1,0 +1,15 @@
+S8-as-overlap implies central-only 6 but S3 footnote gives at least 11
+same-cutoff max overlap from S3 52 compared with S8 row 57
+same-denominator investigator-only minimum, if comparable 19
+central additive interval 6 12 1.16 [-0.12, 2.44]
+central additive interval 6 36 7.15 [3.41, 10.89]
+central additive interval 12 36 5.99 [1.69, 10.29]
+central additive interval 18 36 4.31 [-0.575, 9.195]
+central additive interval 24 36 2.79 [-2.7, 8.28]
+planned progression treatment 75/88 off-study plus crossover all assigned 29/50
+('iPFS', 6) event counts 37 39 sharp empirical event RD pp -10.501118568232663 1.516778523489933
+('iPFS', 12) event counts 54 82 sharp empirical event RD pp -28.425055928411634 -14.398210290827741
+('iPFS', 36) event counts 78 98 sharp empirical event RD pp -38.98434004474273 11.847874720357941
+('PFS2', 6) event counts 16 15 sharp empirical event RD pp 0.738255033557047 1.4093959731543624
+('PFS2', 12) event counts 22 37 sharp empirical event RD pp -10.568232662192393 -9.230425055928412
+('PFS2', 36) event counts 45 66 sharp empirical event RD pp -44.46532438478747 19.758389261744966
