@@ -1,0 +1,5 @@
+classy==3.4.5.0
+planck-2020-lollipop==4.1.2
+cobaya==3.6.2
+numpy==2.5.5
+pymupdf>=1.25

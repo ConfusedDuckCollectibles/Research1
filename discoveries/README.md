@@ -2,7 +2,9 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
-- [Narrowing the genus-four question over F61](genus4-f61-stable-reduction/): rules out all but stable non-Galois cubic covers on three elliptic models. The 118–119 gap remains open.
+- [Does the early ionization flash fit Planck polarization?](planck-polarization-ionization-flash/): the published flash that can pass several kSZ limits fits both Planck polarization reductions substantially worse than its paired no-flash history, especially at multipoles 7–18.
+
+- [Narrowing the genus-four question over F61](genus4-f61-stable-reduction/): rules out all but stable non-Galois cubic covers on three elliptic models. This intermediate reduction was [subsequently completed](../breakthroughs/genus4-f61-maximum/).
 
 - [Why neutrino energy matters for the early-dark-energy comparison](neutrino-ede-fixed-mass-comparison/): for convex tracking solutions the combined energy falls relative to the matched fixed-mass reference; an independent fiducial background evolution checks the acoustic-horizon sign.
 
