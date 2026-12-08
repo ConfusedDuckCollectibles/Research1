@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Genus-five S₄ reciprocity obstruction](genus5-f25-s4-reciprocity/): split line sections rule out two signatures without constructing the required double covers.
+
 - [SIMPLAAFY effect-direction check](simplaafy-effect-direction/): corrects an inverted imaging comparison and separates the net clinical outcome from death or stroke.
 
 - [Genus-five S₄ maximal-elliptic gluing](genus5-f25-s4-maximal-gluing/): a rational 2-torsion restriction forces an impossible cubic-resolvent polarization for the (0,1,3,0) signature.
