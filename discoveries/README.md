@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Antarctic meltwater archive replay](antarctic-meltwater-archive-replay/): neither released raster level reproduces the published seasonal curve by direct integration; the figure's input remains unidentified.
+
 - [Drake Passage radiocarbon date recovery](drake-radiocarbon-dates/): trace 175 undated records to NOAA, conservatively restore 168 years, and recover missing coverage in a regional comparison.
 
 - [VESALIUS-CV mortality classification bounds](vesalius-mortality-classification/): cause reassignment cannot change all-cause mortality; the public margins do not identify the nonfatal-event pathway.
