@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Half-field Frobenius gluing bound](half-frobenius-gluing/): a field-uniform joining-degree bound rules out defect five in genus at least six and narrows defect six to one polynomial in genus at least seven.
+
 - [Euclid halo-shape consistency checks](euclid-halo-split/): the printed late-type sky split is 4.2 quoted errors, and the printed cross-shear phase differs from the derivation. The impact on the actual fits is unverified.
 
 - [Venus spin–climate opacity sensitivity](venus-scem-opacity/): holding shortwave opacity fixed as described extends a matched early temperate trajectory from 0.387 to 1.042 billion years. This is not evidence of a Venusian ocean.
