@@ -1,0 +1,31 @@
+Endpoint                        test control  diff /10,000  count RR [nominal 95% CI]
+
+12 cancers; emergency poster basket = 12 cancers
+IV total                        342  397  -55    -7.73  0.862 [0.746, 0.995]
+IV emergency                     55  108  -53    -7.45  0.509 [0.368, 0.705]
+IV remainder (aligned)          287  289   -2    -0.28  0.993 [0.844, 1.169]
+III/IV total                    706  688  +18    +2.54  1.026 [0.924, 1.139]
+III/IV emergency                 81  141  -60    -8.43  0.575 [0.437, 0.755]
+III/IV remainder (aligned)      625  547  +78   +10.97  1.143 [1.019, 1.281]
+Emergency total                 135  188  -53    -7.45  0.718 [0.576, 0.896]
+Emergency not at stage IV        80   80   +0    +0.00  1.000 [0.734, 1.363]
+IV or emergency (aligned)       422  477  -55    -7.73  0.885 [0.776, 1.008]
+
+all routinely staged; emergency poster basket = all cancers
+IV total                        503  563  -60    -8.43  0.894 [0.793, 1.007]
+IV emergency                     68  131  -63    -8.86  0.519 [0.387, 0.696]
+IV remainder (aligned)          435  432   +3    +0.43  1.007 [0.882, 1.150]
+III/IV total                   1266 1208  +58    +8.17  1.048 [0.969, 1.133]
+III/IV emergency                106  175  -69    -9.70  0.606 [0.476, 0.771]
+III/IV remainder (aligned)     1160 1033 +127   +17.87  1.123 [1.033, 1.220]
+Emergency total                 225  286  -61    -8.57  0.787 [0.661, 0.937]
+Emergency not at stage IV       157  155   +2    +0.28  1.013 [0.812, 1.264]
+IV or emergency (aligned)       660  718  -58    -8.15  0.919 [0.828, 1.021]
+
+Alternative 12-cancer highest-stage descriptive margins (sensitivity)
+IV remainder (aligned)          286  286   +0    +0.00  1.000 [0.849, 1.178]
+III/IV remainder (aligned)      620  540  +80   +11.25  1.148 [1.024, 1.288]
+
+Fewer emergency-stage-IV events by 53; fewer stage-IV events by 55 (first eligible) or 53 (highest stage).
+With a net differential crosswalk error of at most 5 or 10 events, the 12-cancer stage-IV remainder gap lies in [-7,+3] or [-12,+8].
+These are accounting sensitivities, not estimates of linkage error or causal effects within diagnosis routes.
