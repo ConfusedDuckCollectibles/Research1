@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Roman M13 commissioning photometry](roman-m13-commissioning-photometry/): across two detectors and epochs, the fitted stellar flux shifts about 10% relative to aperture estimates; direct image measurements confirm the mismatch.
+
 - [Defect six ruled out over square fields](square-field-defect-six/): a curve’s projection onto a dual abelian surface eliminates the final defect-six case and tightens the genus-seven bounds over 𝔽₁₆ and 𝔽₂₅.
 
 - [Half-field Frobenius gluing bound](half-frobenius-gluing/): a field-uniform joining-degree bound rules out defect five in genus at least six and narrows defect six to one polynomial in genus at least seven.
