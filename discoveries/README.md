@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [ScreenTrustMRI interval diagnoses and baseline accounting](screentrustmri-interval-diagnoses/): interval diagnoses explain 13 of 14 events separating the randomized arms; the initial MRI detections matter for interpreting total diagnosis counts.
+
 - [NHS-Galleri emergency diagnosis and stage overlap](nhs-galleri-emergency-stage-overlap/): matching published margins shows why the stage-IV and emergency-diagnosis reductions should not be counted as separate gains.
 
 - [Timing sensitivity of the GW250114 filter](gw250114-filter-time-locality/): a replay of the released reference waveform measures how later input changes the residual near merger.

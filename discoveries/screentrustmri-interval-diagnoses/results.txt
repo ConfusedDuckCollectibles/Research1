@@ -1,0 +1,20 @@
+27-month primary as published: 3/627 vs 17/652: -21.289 per 1000 (Newcombe 95% -36.895, -7.906)
+Primary-defined events, full denominators: 3/663 vs 17/652: -21.549 per 1000 (Newcombe 95% -37.121, -8.499)
+Interval diagnoses, full denominators: 2/663 vs 15/652: -19.990 per 1000 (Newcombe 95% -34.756, -7.993)
+Composite events outside interval: 1 vs 2
+Interval share of event-count difference: 13/14
+Cancer diagnoses, excluding index detections: 11/627 vs 40/652: -43.806 per 1000 (Newcombe 95% -66.287, -22.828)
+Cancer diagnoses, including index detections: 47/663 vs 40/652: +9.540 per 1000 (Newcombe 95% -17.669, +36.815)
+S2 printed groups total: 563
+Recalled during MRI, later diagnosis, implied if TN is correct: 4
+Conditional consistent recall-by-follow-up matrix, TP FP FN TN: 40 55 6 458
+Conditional 27-month recall sensitivity 0.8696, specificity 0.8928, PPV 0.4211, NPV 0.9871
+Non-interval-severity definition (size or nodes): baseline-excluded MRI 1, control [9, 11]
+  + 3 index size/node cases: MRI 6.033/1000; control 13.804–16.871/1000
+  + 8 index size/node cases: MRI 13.575/1000; control 13.804–16.871/1000
+  + 9 index size/node cases: MRI 15.083/1000; control 13.804–16.871/1000
+  +10 index size/node cases: MRI 16.591/1000; control 13.804–16.871/1000
+  +11 index size/node cases: MRI 18.100/1000; control 13.804–16.871/1000
+  +13 index size/node cases: MRI 21.116/1000; control 13.804–16.871/1000
+  +14 index size/node cases: MRI 22.624/1000; control 13.804–16.871/1000
+Observed-node sensitivity including at least 3 index node-positive MRI cases: 4/663 vs 2/652: +2.966 per 1000 (Newcombe 95% -5.885, +12.602)
