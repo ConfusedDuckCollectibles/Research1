@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Every 64-point binary tile in dimension ten is spectral](spectral-binary-tiles-64-d10/): exact cover and Fourier checks close the full 64-point case. The 32-point case remains open in the tile-to-spectral direction.
+
 - [Every 16-point binary tile has a linear complement](linear-binary-tiles-16/): independently checked all 5,983 perfect-code kernels to remove the affine-dimension restriction. The full Fuglede conjecture is not resolved.
 
 - [Genus-four Serre bounds at discriminant −19](genus4-cm19-spectrum/): the upper bound is never attained. The lower bound is attained only over F₇₈₁₂₅, where an explicit curve has 75,890 points.
