@@ -1,5 +1,7 @@
 # The 119-point genus-four question over F₆₁: remaining case
 
+**Follow-up:** [The stable cases have now been completed, proving the maximum is 118.](../../breakthroughs/genus4-f61-maximum/)
+
 The published bound is [118–119](https://manypoints.org/Details.aspx?g=4&q=61). **This does not settle the maximum.** We reduce a possible 119-point curve to a non-Galois cubic cover of one of three explicit elliptic curves, with a geometrically stable Tschirnhausen bundle. The stable cases are not exhausted here.
 
 ## Reduction
