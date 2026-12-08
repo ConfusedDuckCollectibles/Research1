@@ -1,0 +1,4 @@
+gaia 512 agree 481 max merge-time absolute delta 1.7763568394002505e-15
+nfw_total_03 512 agree 486 max merge-time absolute delta 1.7763568394002505e-15
+gaia_table4_both 512 agree 0 max merge-time absolute delta 0.0
+swap_dec_only 512 agree 0 max merge-time absolute delta 0.0

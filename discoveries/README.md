@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Matched replay of the Gaia DR4 Andromeda forecasts](andromeda-gaia-dr4-matched-replay/): changing only Andromeda’s north–south motion flips the four-galaxy result, unlike the tested halo and friction changes.
+
 - [RHAPSODY radiotherapy safety-design replay](rhapsody-safety-design-replay/): treated-group safety counts reproduce, but the printed power table does not follow from the registered fixed event rules.
 
 - [Independent CMB lensing test of the JWST matter-power boost](jwst-matter-boost-lensing-reconstruction/): ACT, SPT, and Planck reconstructions do not independently exclude the proposed boost; a high-redshift-only version is much harder to distinguish.
