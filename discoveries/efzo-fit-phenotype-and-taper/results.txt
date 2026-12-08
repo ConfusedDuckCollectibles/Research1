@@ -1,0 +1,9 @@
+Observed 46, randomized 88, ITT bounds (pp): 1.72328, 18.39411
+Observed 45, randomized 89, ITT bounds (pp): 0.01235, 24.48450
+Minimum differing participants in 44-person group: 8
+arm half-widths, start then end (mL): [91.1, 78.6] [209.9, 180.2]
+Independent-arm half-width lower bound: 156.4; with edge/scale tolerance: 143.3
+arm half-widths, start then end (mL): [91.1, 79.6] [209.9, 181.2]
+Independent-arm half-width lower bound: 156.4; with edge/scale tolerance: 143.3
+arm half-widths, start then end (mL): [91.1, 79.6] [210.9, 183.1]
+Independent-arm half-width lower bound: 158.3; with edge/scale tolerance: 145.2
