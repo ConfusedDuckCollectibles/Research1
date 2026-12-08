@@ -1,0 +1,6 @@
+early split |d|/s, Gaussian 95% interval, nominal p: 0.42857143 [-0.053599, 0.083599] 0.66823514
+late split |d|/s, Gaussian 95% interval, nominal p: 4.21568627 [0.230084, 0.629916] 2.4901975e-05
+Morphology contrast, independent and most favorable correlation: 0.84649897 1.25000000
+64 reference and printed (cos,sin) coefficients (0.0, 1.0) (0.7071067812, -0.7071067812)
+2048 reference and printed (cos,sin) coefficients (0.0, 1.0) (0.7071067812, -0.7071067812)
+65536 reference and printed (cos,sin) coefficients (-0.0, 1.0) (0.7071067812, -0.7071067812)
