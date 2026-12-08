@@ -1,6 +1,7 @@
 # Breakthroughs
 
 Results that materially advance or resolve a major research question and withstand independent verification. Other publishable findings belong in [Discoveries](../discoveries/).
+- [The largest genus-six point count over F25 is 80](genus6-f25-maximum/): closes the documented 80–82 gap, with the last candidate ruled out on its characteristic-five torsion. Not externally peer reviewed.
 - [The largest genus-five point count over F25 is 71](genus5-f25-maximum/): settles the published 71–72 gap using a Frobenius constraint on the final candidate. Not externally peer reviewed.
 - [The largest genus-four point count over F32 is 71](genus4-f32-maximum/): resolves the final open prime power below 100 in Howe’s table. Two exact cubic-cover scans agree; not externally peer reviewed.
 - [The largest genus-four point count over F89 is 160](genus4-f89-maximum/): closes the 160–162 range by excluding the final stable cubic covers. Not externally peer reviewed.
