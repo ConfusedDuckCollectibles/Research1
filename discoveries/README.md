@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Cubic-resolvent restrictions for the 72-point genus-five candidate](genus5-f25-cubic-resolvents/): mixed arithmetic monodromy is excluded and the smaller constant A₄ resolvents have forced Weil polynomials.
+
 - [Hot-Jupiter orbital alignment: a selection sensitivity check](hot-jupiter-alignment-selection/): a quantified edge-on bias can erase the population-model preference, but the actual bias is unmeasured.
 
 - [Primitive-map requirement for the 72-point genus-five candidate over F25](genus5-f25-primitive-obstruction/): every factorization through two double covers is excluded; primitive A₄ and S₄ cases remain.
