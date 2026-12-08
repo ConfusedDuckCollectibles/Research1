@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [SIMPLAAFY effect-direction check](simplaafy-effect-direction/): corrects an inverted imaging comparison and separates the net clinical outcome from death or stroke.
+
 - [Genus-five S₄ maximal-elliptic gluing](genus5-f25-s4-maximal-gluing/): a rational 2-torsion restriction forces an impossible cubic-resolvent polarization for the (0,1,3,0) signature.
 
 - [Drought synchronization null test](drought-synchrony-null/): keeping drought runs intact changes detections in simulations and an independent precipitation proxy.

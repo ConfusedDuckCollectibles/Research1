@@ -1,0 +1,13 @@
+aspirin/NOAC imaging ratio range using all rounded-rate denominator pairs: 2.7966832504145938 3.2329896907216495
+inverse of printed RR & confidence endpoints 3.2258064516129035 1.1904761904761905 9.090909090909092
+DAPT death or stroke feasible (14, 19)
+NOAC death or stroke feasible (15, 17)
+non-bleeding RD range pp -0.7003572740325219 0.4702438590047525
+largest post-hoc death/stroke score upper pp 2.3801507819581027
+worst missing assignment: test score at original margin and upper bound pp -3.8706681524501714 4.096153214093359
+independent Wilson/Newcombe upper pp 4.085369055405579
+aspirin death or stroke feasible (10, 12)
+non-bleeding RD range pp -1.515678660411663 -0.3423043253799017
+largest post-hoc death/stroke score upper pp 1.399576059974524
+worst missing assignment: test score at original margin and upper bound pp -5.297802025516504 1.854276557387338
+independent Wilson/Newcombe upper pp 1.856465601636945
