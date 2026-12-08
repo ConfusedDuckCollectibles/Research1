@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Four fibers over the dimension-eleven Fuglede base](fuglede-four-fibers-colle-base/): every four-fiber compression over that fixed quadratic tile has a linear spectrum.
+
 - [Matched replay of the Gaia DR4 Andromeda forecasts](andromeda-gaia-dr4-matched-replay/): changing only Andromeda’s north–south motion flips the four-galaxy result, unlike the tested halo and friction changes.
 
 - [RHAPSODY radiotherapy safety-design replay](rhapsody-safety-design-replay/): treated-group safety counts reproduce, but the printed power table does not follow from the registered fixed event rules.

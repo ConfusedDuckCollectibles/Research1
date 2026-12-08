@@ -1,0 +1,8 @@
+census nodes 59648 leaves 12096 support masks 1788 complete 1
+Independent exact cover nodes 59644 solutions 12096 distinct zero masks 1788
+Minimal masks: 606 [(154, 96), (164, 36), (184, 24), (198, 72), (204, 162), (216, 216)]
+The two complete minimal-mask catalogues agree.
+group 3072 orbits 32
+triple charts 4833456 tested quartets 2929074336 no linear 0
+group 3072 orbits 32 and every action checked on B
+triple charts 5846720 tested quartets 1175190720 no linear 0
