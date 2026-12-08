@@ -1,0 +1,16 @@
+Only differing configuration fields: steam shortwave optical depth min/max.
+Field values (baseline, qsteam_500, qsteam_4000): 10.0 1.8 0.95
+Steam RHS uses that argument zero times.
+Exact equality, complete trajectory: 10 30 0.1
+Exact equality, complete trajectory: 10 30 1.4
+Exact equality, complete trajectory: 10 140 0.1
+Exact equality, complete trajectory: 10 140 1.4
+Exact equality, complete trajectory: 100 30 0.1
+Exact equality, complete trajectory: 100 30 1.4
+Exact equality, complete trajectory: 100 140 0.1
+Exact equality, complete trajectory: 100 140 1.4
+Exact equality, complete trajectory: 250 30 0.1
+Exact equality, complete trajectory: 250 30 1.4
+Exact equality, complete trajectory: 250 140 0.1
+Exact equality, complete trajectory: 250 140 1.4
+Confirmed bit-for-bit (array values): 12 matched sets of three runs.

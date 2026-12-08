@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Venus steam-tide sensitivity replay](venus-scem-steam-tide/): the two published nonzero steam-tide cases use an input the released steam solver never reads.
+
 - [PIPERS stroke-trial death and recurrence bounds](pipers-death-and-recurrence/): the observed recurrence difference survives counting every death; the public margins do not isolate stroke alone.
 
 - [Two fibers over every quadratic lift of the binary Fuglede base](fuglede-colle-quadratic-lifts/): every pair has a common linear spectrum across all 65,536 lifts, even in cases where no spectrum works for all complements at once.
