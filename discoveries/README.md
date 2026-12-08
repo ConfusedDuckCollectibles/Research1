@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [SYNSTAR01 progression-free landmark bounds](synstar01-landmark-bounds/): five-month benefit survives worst-case censoring in both reads; six months is assumption-sensitive.
+
 - [ROCKet thoracic durability bounds](rocket-thoracic-durability/): the early VATS direction survives missing outcomes, but neither persistence nor fading is established.
 
 - [Genus-five S₄ elliptic quotient obstruction](genus5-f25-s4-involution/): two signatures force an elliptic quotient with conflicting traces.

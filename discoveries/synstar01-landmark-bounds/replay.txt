@@ -1,0 +1,34 @@
+Assessor, Month, RD lower (pp), RD upper (pp), nonpositive allocations, total allocations
+IRC, 0, +0.0000, +0.0000, 1, 1
+IRC, 1, -0.5176, +6.9925, 3, 60
+IRC, 2, +2.4372, +12.4523, 0, 105
+IRC, 3, +3.9070, +16.9322, 0, 187
+IRC, 4, +6.4020, +20.4322, 0, 221
+IRC, 5, +10.8668, +27.9121, 0, 323
+IRC, 6, -0.2538, +49.8945, 1, 2520
+IRC, 7, -4.3040, +54.8744, 45, 3456
+IRC, 8, -10.3543, +58.8618, 231, 4611
+IRC, 9, -18.9045, +58.8417, 741, 5742
+IRC, 10, -21.9372, +63.8367, 990, 6930
+IRC, 11, -23.4472, +63.3291, 1128, 7104
+IRC, 12, -23.9548, +64.3266, 1176, 7345
+IRC, 13, -32.5000, +63.3166, 2146, 8382
+Investigator, 0, +0.0000, +0.0000, 1, 1
+Investigator, 1, -0.0176, +7.4925, 1, 60
+Investigator, 2, +1.9397, +11.4548, 0, 98
+Investigator, 3, +1.4020, +12.9246, 0, 150
+Investigator, 4, +3.8970, +15.9221, 0, 165
+Investigator, 5, +10.8693, +24.9045, 0, 225
+Investigator, 6, -6.7638, +41.3744, 105, 2352
+Investigator, 7, -9.3116, +48.3568, 190, 3332
+Investigator, 8, -13.8543, +53.3442, 406, 4480
+Investigator, 9, -18.3894, +56.8367, 703, 5551
+Investigator, 10, -24.4347, +59.8241, 1225, 6864
+Investigator, 11, -25.4422, +59.8191, 1326, 7035
+Investigator, 12, -27.4548, +60.3116, 1540, 7490
+Investigator, 13, -36.0000, +60.8040, 2629, 8906
+
+Treatment-related grade 3 or higher, +27.8241, +32.8291
+Treatment-emergent grade 3 or higher, +20.8417, +25.8467
+Treatment-related serious adverse event, +12.6281, +17.6332
+Month 6 IRC reverses only for SYS completion 0/59 and control completion 41/41.
