@@ -1,0 +1,12 @@
+Joint match, exact noaa dates and agreement on year: 175 153
+Year counts: [(2006, 28), (2008, 35), (2009, 78), (2010, 34)]
+Patch rules: {'cruise_year_conflict': 7, 'day_conflict': 21, 'full_date_agreement': 147}
+Conflicting days by cruise: [('LMG06-03', 21), ('LMG10-06', 1)]
+<= 20 m; all QC; 2000s; old=17,-68.571; safe=85,-46.846; all NOAAs=92,-44.920
+<= 20 m; all QC; 2010s; old=0,NA; safe=34,-33.962; all NOAAs=34,-33.962
+<= 20 m; QC2; 2000s; old=17,-68.571; safe=69,-48.462; all NOAAs=74,-47.028
+<= 20 m; QC2; 2010s; old=0,NA; safe=28,-30.779; all NOAAs=28,-30.779
+<= 50 m; all QC; 2000s; old=27,-64.556; safe=104,-49.202; all NOAAs=111,-47.457
+<= 50 m; all QC; 2010s; old=0,NA; safe=34,-33.962; all NOAAs=34,-33.962
+<= 50 m; QC2; 2000s; old=27,-64.556; safe=87,-51.110; all NOAAs=92,-49.813
+<= 50 m; QC2; 2010s; old=0,NA; safe=28,-30.779; all NOAAs=28,-30.779

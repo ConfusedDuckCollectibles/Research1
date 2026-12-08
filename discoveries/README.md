@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Drake Passage radiocarbon date recovery](drake-radiocarbon-dates/): trace 175 undated records to NOAA, conservatively restore 168 years, and recover missing coverage in a regional comparison.
+
 - [VESALIUS-CV mortality classification bounds](vesalius-mortality-classification/): cause reassignment cannot change all-cause mortality; the public margins do not identify the nonfatal-event pathway.
 
 - [Genus-five S₄ sign-cover obstruction over F25](genus5-f25-s4-sign-cover/): enumerating the genus-two sign quotient and its cubic extensions rules out another branch signature.
