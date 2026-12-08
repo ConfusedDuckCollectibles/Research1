@@ -1,0 +1,17 @@
+15 fractions 52 4 planned denominator 1.3699% 9.3057% 39.5441% 88.2576%
+   tail limit 10.0000% allows 4 events; power 88.2576%
+   tail limit 5.0000% allows 3 events; power 73.8317%
+15 fractions 51 4 literal alternative in protocol 1.5928% 10.2196% 41.3108% 88.9584%
+   tail limit 10.0000% allows 3 events; power 74.9414%
+   tail limit 5.0000% allows 3 events; power 74.9414%
+25 fractions 26 1 planned denominator 2.2667% 8.1690% 25.1264% 90.5197%
+   tail limit 10.0000% allows 1 events; power 90.5197%
+   tail limit 5.0000% allows 0 events; power 59.1395%
+15 treated 53 3 at 15% 3.3059% central 90% upper 13.9849%
+25 treated 28 0 at 15% 1.0562% central 90% upper 10.1466%
+15 all events 54 4 at 15% 7.6904% central 90% upper 16.1545%
+25 all events 30 2 at 15% 15.1401% central 90% upper 19.5326%
+15 treated plus one event 53 4 at 15% 8.4641% central 90% upper 16.4442%
+25 treated plus one event 28 1 at 15% 6.2748% central 90% upper 15.8507%
+Logical randomized risk-difference range for three untreated outcomes: -1.1111% to 7.4074%
+Approximate four-year DFS contrast and independent-arm delta interval: -5.5000% -30.4737% 19.4737%

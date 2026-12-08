@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [RHAPSODY radiotherapy safety-design replay](rhapsody-safety-design-replay/): treated-group safety counts reproduce, but the printed power table does not follow from the registered fixed event rules.
+
 - [Independent CMB lensing test of the JWST matter-power boost](jwst-matter-boost-lensing-reconstruction/): ACT, SPT, and Planck reconstructions do not independently exclude the proposed boost; a high-redshift-only version is much harder to distinguish.
 
 - [Quasar calibration checked on held-out high-redshift objects](quasar-calibration-holdout/): redshift evolution improves flux prediction in the full catalog, but the printed correlated calibration and figure labels do not replay as written.
