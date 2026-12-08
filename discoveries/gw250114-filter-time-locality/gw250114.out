@@ -1,0 +1,51 @@
+mass spin mu predicted_shift trace_shift 67.92799070256376 0.6725092294422927 0.0003345787032969379 8.33726558303752 8.337265583037539
+fourfold-interpolated peak replay error FFT, TD, between 0.00501545918183332 0.005050071493899681 0.0006360861160312595
+fourfold-interpolated 0 1 rel_L2_change=0.962955 between=0.000777
+fourfold-interpolated 0 2 rel_L2_change=0.953972 between=0.000733
+fourfold-interpolated 0 4 rel_L2_change=0.935055 between=0.000722
+fourfold-interpolated 5 1 rel_L2_change=0.794506 between=0.000856
+fourfold-interpolated 5 2 rel_L2_change=0.788750 between=0.000852
+fit 5 -1.0 (0.2, 0.1203523475, 0.3518774097)
+fit 5 0.0 (0.3835069953, 0.1638886599, 0.3666268111)
+fit 5 0.1 (0.4003460593, 0.1505740498, 0.3597771712)
+fourfold-interpolated 5 4 rel_L2_change=0.774947 between=0.000825
+fourfold-interpolated 10 1 rel_L2_change=0.686612 between=0.000719
+fourfold-interpolated 10 2 rel_L2_change=0.680414 between=0.000704
+fit 10 -1.0 (0.2189062577, 0.1318135354, 0.3617718996)
+fit 10 0.0 (0.3835069953, 0.1638886599, 0.3666268111)
+fit 10 0.1 (0.4031024515, 0.1484927766, 0.3697660666)
+fourfold-interpolated 10 4 rel_L2_change=0.667757 between=0.000669
+fourfold-interpolated 20 1 rel_L2_change=0.274692 between=0.000281
+fourfold-interpolated 20 2 rel_L2_change=0.275570 between=0.000283
+fit 20 -1.0 (0.3121156727, 0.1337047022, 0.2261413869)
+fit 20 0.0 (0.3835069953, 0.1638886599, 0.3666268111)
+fit 20 0.1 (0.3985182928, 0.1537864866, 0.3976160699)
+fourfold-interpolated 20 4 rel_L2_change=0.279191 between=0.000288
+fourfold-interpolated 30 1 rel_L2_change=0.052344 between=0.000055
+fourfold-interpolated 30 2 rel_L2_change=0.053275 between=0.000056
+fourfold-interpolated 30 4 rel_L2_change=0.055120 between=0.000057
+eightfold-interpolated peak replay error FFT, TD, between 0.005015459631737434 0.005016578091754981 0.00015906847600427826
+eightfold-interpolated 0 1 rel_L2_change=0.962946 between=0.000194
+eightfold-interpolated 0 2 rel_L2_change=0.953966 between=0.000183
+eightfold-interpolated 0 4 rel_L2_change=0.935066 between=0.000180
+eightfold-interpolated 5 1 rel_L2_change=0.794703 between=0.000214
+eightfold-interpolated 5 2 rel_L2_change=0.788945 between=0.000213
+fit 5 -1.0 (0.2, 0.1203513117, 0.3520352764)
+fit 5 0.0 (0.3836418569, 0.1638070966, 0.3665912066)
+fit 5 0.1 (0.4004591188, 0.1505043404, 0.3597197034)
+eightfold-interpolated 5 4 rel_L2_change=0.775136 between=0.000206
+eightfold-interpolated 10 1 rel_L2_change=0.686781 between=0.000180
+eightfold-interpolated 10 2 rel_L2_change=0.680576 between=0.000176
+fit 10 -1.0 (0.218899378, 0.1318420786, 0.3619438638)
+fit 10 0.0 (0.3836418569, 0.1638070966, 0.3665912066)
+fit 10 0.1 (0.403218421, 0.1484165625, 0.3697064879)
+eightfold-interpolated 10 4 rel_L2_change=0.667904 between=0.000167
+eightfold-interpolated 20 1 rel_L2_change=0.274738 between=0.000070
+eightfold-interpolated 20 2 rel_L2_change=0.275617 between=0.000071
+fit 20 -1.0 (0.3121420603, 0.1337553538, 0.2261750748)
+fit 20 0.0 (0.3836418569, 0.1638070966, 0.3665912066)
+fit 20 0.1 (0.3986537737, 0.1536917296, 0.3975583459)
+eightfold-interpolated 20 4 rel_L2_change=0.279241 between=0.000072
+eightfold-interpolated 30 1 rel_L2_change=0.052353 between=0.000014
+eightfold-interpolated 30 2 rel_L2_change=0.053284 between=0.000014
+eightfold-interpolated 30 4 rel_L2_change=0.055129 between=0.000014

@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Timing sensitivity of the GW250114 filter](gw250114-filter-time-locality/): a replay of the released reference waveform measures how later input changes the residual near merger.
+
 - [Polar ice contribution to the sea-level rate shift](polar-ice-sea-level-rate-shift/): matching three decades of public records separates the polar share of steady acceleration from its smaller share of the fitted early-2010s change in rate.
 
 - [No genus-seven curve with 89 points over F₂₅](genus7-f25-89-exclusion/): exact lattice witnesses and independent section counts improve the interval to 84–88; the maximum is still open.
