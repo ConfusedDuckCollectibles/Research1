@@ -1,0 +1,13 @@
+Released extended-LRG bin 1, interpolated support endpoints: 0.050000 1.070000
+Released extended-LRG bin 2, interpolated support endpoints: 0.050000 1.410000
+Released extended-LRG bin 3, interpolated support endpoints: 0.030000 1.430000
+Released extended-LRG bin 4, interpolated support endpoints: 0.070000 1.450000
+Toy bin 1: fixed mean 1.560000, high component moved to 2.645833; all three weighted integrals identical
+Toy bin 2: fixed mean 1.640000, high component moved to 2.679167; all three weighted integrals identical
+Toy bin 3: fixed mean 1.720000, high component moved to 2.712500; all three weighted integrals identical
+Equal-amplitude ridge at epsilon=.20: 0.614000 -> 0.767500
+Theoretical epsilon at f=0.7: 0.122857
+Theoretical epsilon at f=0.8: 0.232500
+Theoretical epsilon at f=0.9: 0.317778
+Theoretical epsilon at f=1.0: 0.386000
+Local derivatives in (f, epsilon) at epsilon=0 are t and -f*t (Fisher rank one).
