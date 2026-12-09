@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Reconciled the MONALEESA quality-of-life denominators](monaleesa-qol-denominator/): trial eligibility explains the apparent entry imbalance; missing observations during follow-up remain a separate question.
+
 - [Tested whether Greenland’s warm–wet melt crossover was abrupt](greenland-warm-wet-crossover/): the sign change and roughly 60% trend share reproduced, but fitting a dated break did not improve held-out predictions.
 
 - [Compared three satellite fire records in the Congo swamps](congo-swamp-burned-area/): the western swamps’ steep mapped burned-area trend appears in one product, but is much smaller and less stable in two others.

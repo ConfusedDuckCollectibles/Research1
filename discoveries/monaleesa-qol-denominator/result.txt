@@ -1,0 +1,7 @@
+Randomized within eligible strata: (819, 709)
+Outside target cohort: (334, 204)
+Fraction of all randomized in analysis (%): 71.0321 77.6561
+Eligible population unexplained difference: [0, 0]
+Censored by 12 mo at least (count): [72, 124] at least (%): [8.7912, 17.4894]
+Censored by 24 mo at least (count): [206, 272] at least (%): [25.1526, 38.3639]
+Observed events over all follow-up (%; not a fixed-time risk): [35.0427, 35.1199]
