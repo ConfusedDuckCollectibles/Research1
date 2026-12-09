@@ -1,0 +1,8 @@
+x**5*(x - 4)**2 ['involution2', 'surface4']
+x**4*(x - 1)*(x**2 - 7*x + 9) ['quaternion4-d3']
+x**4*(x**3 - 8*x**2 + 17*x - 9) ['quaternion4-d3']
+x**4*(x - 3)*(x**2 - 5*x + 3) ['quaternion4-d3']
+x**4*(x - 4)*(x - 2)**2 ['involution2', 'elliptic4']
+x**3*(x - 3)**2*(x - 1)**2 ['split-cover']
+x**3*(x - 2)**4 ['involution2', 'two-primary4']
+184 {'determinant': 63, 'elliptic-resultant': 23, 'elliptic4': 1, 'involution2': 24, 'quaternion4-d3': 3, 'split': 69, 'split-cover': 1, 'surface-small': 1, 'surface4': 1, 'two-primary4': 1}

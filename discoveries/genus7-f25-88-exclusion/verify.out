@@ -1,0 +1,17 @@
+principal 0 aut 31104 spectrum 0,24,288,2256,12912,0,0,0,0,0,
+hyperplanes 3280 0 0
+principal 1 aut 115200 spectrum 0,0,240,480,15600,0,0,0,0,0,
+hyperplanes 3280 0 0
+principal 2 aut 17280 spectrum 0,12,192,1944,12816,0,0,0,0,0,
+hyperplanes 3280 0 0
+principal 3 aut 384 spectrum 0,0,96,1632,12720,0,0,0,0,0,
+hyperplanes 3088 192 0
+principal 4 aut 2304 spectrum 0,0,144,1248,13680,0,0,0,0,0,
+hyperplanes 3088 192 0
+principal 5 aut 2016 spectrum 0,6,144,1788,12768,0,0,0,0,0,
+hyperplanes 3280 0 0
+principal 6 aut 720 spectrum 0,0,60,1920,12000,0,0,0,0,0,
+hyperplanes 2440 840 0
+principal 7 aut 1296 spectrum 0,0,108,1536,12960,0,0,0,0,0,
+hyperplanes 2956 324 0
+mass 126139/21772800

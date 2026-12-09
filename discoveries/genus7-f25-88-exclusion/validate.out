@@ -1,0 +1,9 @@
+G Matrix([[2, -1, 0, 0], [-1, 2, 0, 1], [0, 0, 10, 5], [0, 1, 5, 4]]) det= 25 O Matrix([[1, 0, 0, 1/3], [0, 1, 0, 2/3], [0, 0, 0, 1/3], [0, 0, 1, 2/3]])
+valid principal hermitian lattice 0
+valid principal hermitian lattice 1
+valid principal hermitian lattice 2
+valid principal hermitian lattice 3
+valid principal hermitian lattice 4
+valid principal hermitian lattice 5
+valid principal hermitian lattice 6
+valid principal hermitian lattice 7
