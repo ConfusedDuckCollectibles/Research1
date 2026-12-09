@@ -1,0 +1,87 @@
+fitted color locus from spectroscopic stars outside 6 arcmin [-0.16327946  4.21248644]
+centre Munoz (260.0684, 57.9185)
+Gaia RGB <19.5 423 profile [4, 25, 29, 43, 34, 31, 53, 52, 35, 46, 25, 32, 9, 5]
+  1/2 arcmin: 4/25 central-to-annular density 0.480, 95% 0.121–1.390, flat p=0.200860
+  2/4 arcmin: 29/72 central-to-annular density 1.208, 95% 0.757–1.884, flat p=0.420843
+  3/6 arcmin: 58/108 central-to-annular density 1.611, 95% 1.150–2.237, flat p=0.004053
+  4/8 arcmin: 101/118 central-to-annular density 2.568, 95% 1.949–3.378, flat p=0.000000
+Gaia RGB <20.25 817 profile [15, 46, 56, 77, 69, 64, 101, 103, 60, 76, 47, 64, 26, 11]
+  1/2 arcmin: 15/46 central-to-annular density 0.978, 95% 0.507–1.784, flat p=1.000000
+  2/4 arcmin: 61/133 central-to-annular density 1.376, 95% 0.999–1.877, flat p=0.046156
+  3/6 arcmin: 117/210 central-to-annular density 1.671, 95% 1.322–2.105, flat p=0.000017
+  4/8 arcmin: 194/234 central-to-annular density 2.487, 95% 2.045–3.022, flat p=0.000000
+Gaia astrometry all colors 2159 profile [27, 74, 110, 141, 142, 136, 242, 200, 160, 199, 120, 226, 194, 144]
+  1/2 arcmin: 27/74 central-to-annular density 1.095, 95% 0.677–1.722, flat p=0.730230
+  2/4 arcmin: 101/251 central-to-annular density 1.207, 95% 0.949–1.527, flat p=0.109843
+  3/6 arcmin: 211/419 central-to-annular density 1.511, 95% 1.274–1.787, flat p=0.000002
+  4/8 arcmin: 352/520 central-to-annular density 2.031, 95% 1.769–2.329, flat p=0.000000
+Geha spectroscopy 710 profile [16, 49, 69, 89, 86, 81, 138, 85, 57, 33, 1, 6, 0, 0]
+  1/2 arcmin: 16/49 central-to-annular density 0.980, 95% 0.520–1.752, flat p=1.000000
+  2/4 arcmin: 65/158 central-to-annular density 1.234, 95% 0.910–1.657, flat p=0.163675
+  3/6 arcmin: 134/256 central-to-annular density 1.570, 95% 1.265–1.943, flat p=0.000039
+  4/8 arcmin: 223/305 central-to-annular density 2.193, 95% 1.837–2.615, flat p=0.000000
+Walker spectroscopy 375 profile [2, 19, 23, 29, 32, 19, 42, 49, 32, 49, 28, 40, 7, 4]
+  1/2 arcmin: 2/19 central-to-annular density 0.316, 95% 0.036–1.309, flat p=0.130670
+  2/4 arcmin: 21/52 central-to-annular density 1.212, 95% 0.693–2.047, flat p=0.498801
+  3/6 arcmin: 44/80 central-to-annular density 1.650, 95% 1.115–2.413, flat p=0.009269
+  4/8 arcmin: 73/93 central-to-annular density 2.355, 95% 1.709–3.234, flat p=0.000000
+Gaia RGB thickness sensitivity at 3/6 arcmin
+0.12 (94, 171, np.float64(1.6491228070175437), (1.2682932950973846, 2.1333094037964524), np.float64(0.0001572217862993294))
+0.18 (117, 210, np.float64(1.6714285714285715), (1.3215920113504342, 2.1054032974193575), np.float64(1.679218563423032e-05))
+0.24 (134, 239, np.float64(1.6820083682008369), (1.351023498245141, 2.0868637892247652), np.float64(2.7547453714745168e-06))
+centre alternative (260.0517, 57.9153)
+Gaia RGB <19.5 423 profile [7, 25, 29, 33, 37, 33, 54, 58, 33, 41, 26, 33, 9, 5]
+  1/2 arcmin: 7/25 central-to-annular density 0.840, 95% 0.307–1.998, flat p=0.838959
+  2/4 arcmin: 32/62 central-to-annular density 1.548, 95% 0.978–2.409, flat p=0.055662
+  3/6 arcmin: 61/103 central-to-annular density 1.777, 95% 1.273–2.462, flat p=0.000562
+  4/8 arcmin: 94/124 central-to-annular density 2.274, 95% 1.721–2.997, flat p=0.000000
+Gaia RGB <20.25 817 profile [19, 45, 57, 65, 75, 62, 102, 107, 66, 68, 46, 66, 26, 11]
+  1/2 arcmin: 19/45 central-to-annular density 1.267, 95% 0.700–2.210, flat p=0.387607
+  2/4 arcmin: 64/122 central-to-annular density 1.574, 95% 1.144–2.147, flat p=0.003926
+  3/6 arcmin: 121/202 central-to-annular density 1.797, 95% 1.422–2.262, flat p=0.000001
+  4/8 arcmin: 186/239 central-to-annular density 2.335, 95% 1.917–2.840, flat p=0.000000
+Gaia astrometry all colors 2159 profile [33, 68, 117, 120, 148, 135, 243, 210, 166, 188, 127, 222, 190, 148]
+  1/2 arcmin: 33/68 central-to-annular density 1.456, 95% 0.930–2.238, flat p=0.084282
+  2/4 arcmin: 101/237 central-to-annular density 1.278, 95% 1.003–1.620, flat p=0.044183
+  3/6 arcmin: 218/403 central-to-annular density 1.623, 95% 1.370–1.918, flat p=0.000000
+  4/8 arcmin: 338/526 central-to-annular density 1.928, 95% 1.677–2.214, flat p=0.000000
+Geha spectroscopy 710 profile [22, 51, 63, 81, 90, 79, 136, 92, 59, 29, 1, 7, 0, 0]
+  1/2 arcmin: 22/51 central-to-annular density 1.294, 95% 0.747–2.173, flat p=0.343443
+  2/4 arcmin: 73/144 central-to-annular density 1.521, 95% 1.131–2.029, flat p=0.004625
+  3/6 arcmin: 136/250 central-to-annular density 1.632, 95% 1.315–2.019, flat p=0.000007
+  4/8 arcmin: 217/305 central-to-annular density 2.134, 95% 1.785–2.549, flat p=0.000000
+Walker spectroscopy 375 profile [2, 20, 17, 27, 32, 21, 44, 53, 32, 47, 27, 42, 7, 4]
+  1/2 arcmin: 2/20 central-to-annular density 0.300, 95% 0.034–1.235, flat p=0.135238
+  2/4 arcmin: 22/44 central-to-annular density 1.500, 95% 0.856–2.557, flat p=0.119442
+  3/6 arcmin: 39/80 central-to-annular density 1.462, 95% 0.971–2.170, flat p=0.056415
+  4/8 arcmin: 66/97 central-to-annular density 2.041, 95% 1.470–2.820, flat p=0.000017
+Gaia RGB thickness sensitivity at 3/6 arcmin
+0.12 (102, 159, np.float64(1.9245283018867925), (1.4858884689915197, 2.483286126686912), np.float64(6.317583015987331e-07))
+0.18 (121, 202, np.float64(1.7970297029702968), (1.422463894932426, 2.2622668671235986), np.float64(8.582094210559072e-07))
+0.24 (138, 230, np.float64(1.7999999999999998), (1.4468157939962565, 2.2325775741740577), np.float64(1.303652421819281e-07))
+
+(260.0684, 57.9185) False 1 {'Plummer': (np.int64(15), np.float64(14.5814), np.float64(0.8944), np.float64(7.4033), np.float64(0.0007)), 'exponential': (np.int64(15), np.float64(18.6583), np.float64(0.4805), np.float64(4.1184), np.float64(0.002)), 'Gaussian': (np.int64(15), np.float64(9.8199), np.float64(0.1071), np.float64(8.2198), np.float64(0.01))}
+(260.0684, 57.9185) False 2 {'Plummer': (np.int64(61), np.float64(53.383), np.float64(0.3227), np.float64(7.5267), np.float64(0.0006)), 'exponential': (np.int64(61), np.float64(63.5725), np.float64(0.8441), np.float64(4.1254), np.float64(0.002)), 'Gaussian': (np.int64(61), np.float64(35.53), np.float64(0.0001), np.float64(8.4591), np.float64(0.0104))}
+(260.0684, 57.9185) False 3 {'Plummer': (np.int64(117), np.float64(112.5502), np.float64(0.6848), np.float64(7.4763), np.float64(0.0006)), 'exponential': (np.int64(117), np.float64(125.3447), np.float64(0.5252), np.float64(4.0855), np.float64(0.002)), 'Gaussian': (np.int64(117), np.float64(71.7794), np.float64(0.0), np.float64(8.6895), np.float64(0.0108))}
+(260.0684, 57.9185) False 4 {'Plummer': (np.int64(194), np.float64(164.4752), np.float64(0.047), np.float64(7.8201), np.float64(0.0004)), 'exponential': (np.int64(194), np.float64(177.7189), np.float64(0.2907), np.float64(4.2321), np.float64(0.002)), 'Gaussian': (np.int64(194), np.float64(103.5605), np.float64(0.0), np.float64(9.2246), np.float64(0.0118))}
+(260.0684, 57.9185) True 1 {'Plummer': (np.int64(11), np.float64(10.9883), 1.0, np.float64(8.5755), np.float64(0.0006)), 'exponential': (np.int64(11), np.float64(14.6819), np.float64(0.4267), np.float64(4.6706), np.float64(0.0025)), 'Gaussian': (np.int64(11), np.float64(7.8868), np.float64(0.2783), np.float64(9.107), np.float64(0.0128))}
+(260.0684, 57.9185) True 2 {'Plummer': (np.int64(41), np.float64(42.6238), np.float64(0.8748), np.float64(8.5402), np.float64(0.0006)), 'exponential': (np.int64(41), np.float64(53.0887), np.float64(0.1149), np.float64(4.5865), np.float64(0.0025)), 'Gaussian': (np.int64(41), np.float64(30.0938), np.float64(0.0638), np.float64(9.2022), np.float64(0.013))}
+(260.0684, 57.9185) True 3 {'Plummer': (np.int64(95), np.float64(85.4804), np.float64(0.3325), np.float64(8.7575), np.float64(0.0004)), 'exponential': (np.int64(95), np.float64(102.1436), np.float64(0.5578), np.float64(4.6277), np.float64(0.0025)), 'Gaussian': (np.int64(95), np.float64(60.2788), np.float64(0.0001), np.float64(9.4918), np.float64(0.0137))}
+(260.0684, 57.9185) True 4 {'Plummer': (np.int64(147), np.float64(144.6497), np.float64(0.8541), np.float64(8.6321), np.float64(0.0005)), 'exponential': (np.int64(147), np.float64(164.2451), np.float64(0.2325), np.float64(4.5515), np.float64(0.0025)), 'Gaussian': (np.int64(147), np.float64(98.1547), np.float64(0.0), np.float64(9.6634), np.float64(0.0141))}
+(260.0517, 57.9153) False 1 {'Plummer': (np.int64(19), np.float64(14.229), np.float64(0.2269), np.float64(7.4922), np.float64(0.0006)), 'exponential': (np.int64(19), np.float64(18.2472), np.float64(0.8125), np.float64(4.1647), np.float64(0.002)), 'Gaussian': (np.int64(19), np.float64(9.6287), np.float64(0.0085), np.float64(8.288), np.float64(0.0101))}
+(260.0517, 57.9153) False 2 {'Plummer': (np.int64(64), np.float64(52.2619), np.float64(0.118), np.float64(7.6086), np.float64(0.0005)), 'exponential': (np.int64(64), np.float64(62.3796), np.float64(0.8432), np.float64(4.1678), np.float64(0.002)), 'Gaussian': (np.int64(64), np.float64(34.9172), np.float64(0.0), np.float64(8.5238), np.float64(0.0104))}
+(260.0517, 57.9153) False 3 {'Plummer': (np.int64(121), np.float64(108.2842), np.float64(0.2586), np.float64(7.6264), np.float64(0.0005)), 'exponential': (np.int64(121), np.float64(121.6225), 1.0, np.float64(4.1523), np.float64(0.002)), 'Gaussian': (np.int64(121), np.float64(69.9245), np.float64(0.0), np.float64(8.7873), np.float64(0.0109))}
+(260.0517, 57.9153) False 4 {'Plummer': (np.int64(186), np.float64(175.9049), np.float64(0.4964), np.float64(7.5957), np.float64(0.0005)), 'exponential': (np.int64(186), np.float64(186.0125), 1.0, np.float64(4.1574), np.float64(0.002)), 'Gaussian': (np.int64(186), np.float64(107.8114), np.float64(0.0), np.float64(9.112), np.float64(0.0114))}
+(260.0517, 57.9153) True 1 {'Plummer': (np.int64(15), np.float64(10.7036), np.float64(0.2151), np.float64(8.6914), np.float64(0.0003)), 'exponential': (np.int64(15), np.float64(14.3187), np.float64(0.7896), np.float64(4.7326), np.float64(0.0023)), 'Gaussian': (np.int64(15), np.float64(7.7309), np.float64(0.0172), np.float64(9.1818), np.float64(0.0129))}
+(260.0517, 57.9153) True 2 {'Plummer': (np.int64(43), np.float64(41.933), np.float64(0.8738), np.float64(8.6186), np.float64(0.0004)), 'exponential': (np.int64(43), np.float64(52.2703), np.float64(0.2487), np.float64(4.6288), np.float64(0.0024)), 'Gaussian': (np.int64(43), np.float64(29.7014), np.float64(0.0252), np.float64(9.2565), np.float64(0.0131))}
+(260.0517, 57.9153) True 3 {'Plummer': (np.int64(97), np.float64(83.6833), np.float64(0.1686), np.float64(8.8647), np.float64(0.0001)), 'exponential': (np.int64(97), np.float64(100.2176), np.float64(0.8302), np.float64(4.6818), np.float64(0.0024)), 'Gaussian': (np.int64(97), np.float64(59.3507), np.float64(0.0), np.float64(9.559), np.float64(0.0137))}
+(260.0517, 57.9153) True 4 {'Plummer': (np.int64(149), np.float64(140.2841), np.float64(0.5159), np.float64(8.7874), np.float64(0.0002)), 'exponential': (np.int64(149), np.float64(160.2463), np.float64(0.4491), np.float64(4.621), np.float64(0.0024)), 'Gaussian': (np.int64(149), np.float64(96.298), np.float64(0.0), np.float64(9.7481), np.float64(0.0142))}
+
+independent csv loops 817 117 210
+(260.0684, 57.9185) False held count 117 fitted outside prediction 112.55018937836418 fit uncertainty (bootstrap percentiles) [ 95.98318278 132.5652799 ] P replicated count >= observed 0.4033333333333333
+(260.0684, 57.9185) True held count 95 fitted outside prediction 85.48035740409102 fit uncertainty (bootstrap percentiles) [ 73.2097419 101.7659094] P replicated count >= observed 0.2633333333333333
+(260.0517, 57.9153) False held count 121 fitted outside prediction 108.28421165135674 fit uncertainty (bootstrap percentiles) [ 91.64530815 130.2444533 ] P replicated count >= observed 0.24
+(260.0517, 57.9153) True held count 97 fitted outside prediction 83.68334383399755 fit uncertainty (bootstrap percentiles) [ 72.1191989  100.62117987] P replicated count >= observed 0.12333333333333334
+1 61 illustrative one-sided power 0.10865235278071483
+2 194 illustrative one-sided power 0.23409663135253578
+3 327 illustrative one-sided power 0.32250023072114
