@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Separated shape from radial motion in the new Gaia dwarf measurements](dwarf-fixed-axis-mixing/): a fixed-axis ellipse nearly reproduces Ursa Minor’s central value but falls short of Fornax’s without strong angular weighting.
+
 - [Calibrated the local likelihood score for the LZ recoil](lz-recoil-local-calibration/): a projected 3.62 score has an exact Poisson equivalent near 3.48σ in the fixed high-energy template; the experiment’s global result is unchanged.
 
 - [Checked response without severe infection in MagnetisMM-32](magnetismm32-response-safety/): the complete-response advantage survives a conservative infection-and-fatal-event stress test, but not every broader measure of harm.
