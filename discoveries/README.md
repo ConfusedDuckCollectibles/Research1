@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Checked response without severe infection in MagnetisMM-32](magnetismm32-response-safety/): the complete-response advantage survives a conservative infection-and-fatal-event stress test, but not every broader measure of harm.
+
 - [Checked the Lunar Crater Radio Telescope's noise budget](lunar-crater-radiometer/): the 100,000 K benchmark needs 514 live days to reach 15 mK per 1 MHz channel; simulated fitted-spectrum error is a different metric.
 
 - [Checked whether the TOI-1130 b atmosphere numbers describe one mixture](toi1130b-composition-closure/): the printed mass fractions imply a mean molecular weight below the reported central value, even with the most favorable helium assumption.
