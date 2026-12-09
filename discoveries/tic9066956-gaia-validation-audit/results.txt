@@ -1,0 +1,8 @@
+ESA Gaia DR4: 30 transits, method 2, external apparent Grvs 13.344896, raw CCF uncertainty 2.068170, calibrated uncertainty 2.692560 km/s
+Method-1 inversion applied to this method-2 row would return 11.757 km/s, K=16.627 km/s; neither is a valid bound
+Longest tabulated orbit: 2.068 AU -> 23.024 mas at 89.82 pc; innermost direct contrast radius: 118 mas -> 10.599 AU in projection
+Target planet 98.85947%; any host 99.95614%; FPP 1.14053%; bound-secondary planet 1.09666% (96.154% of FPP)
+Bound-secondary weight factor to reach the 1.5% FPP cutoff: 1.332781; doubling would give FPP 2.21292%
+Archived timings: 30 rows, no sector 92, 5.139 years; linear P=0.713447882 d; RMS 7.564 min
+Quadratic period derivative +58.26 ± 155.80 ms/year; linear-minus-quadratic BIC -3.261
+Published six sector-binned timings: 3430 cycles; linear P=0.713447845 d; RMS 0.697 min; reduced chi-square 0.338

@@ -1,0 +1,5 @@
+DET_FLUX: 30 full windows; depth 4593.0 ppm; shift +0.840 min; diagonal-data S/N 4.35; residual-rescaled S/N 4.41; fixed-epoch depth 4559.7 ppm
+Fixed-epoch leave-one-window-out depths: 4039.6 to 4985.4 ppm
+Largest nominal fixed-epoch single-event scores: [(3.399425065600503, 1365), (2.4090067111186517, 1395), (2.2587822631733547, 1375), (2.1276207031306504, 1393)]
+DET_FLUX_SML: 30 full windows; depth 3864.7 ppm; shift +0.480 min; diagonal-data S/N 3.66; residual-rescaled S/N 6.06; fixed-epoch depth 3856.2 ppm
+DET_FLUX_LAG: 30 full windows; depth 5284.8 ppm; shift +12.960 min; diagonal-data S/N 5.00; residual-rescaled S/N 3.86; fixed-epoch depth 4597.6 ppm

@@ -1,0 +1,5 @@
+SELECT source_id, rv_single_method_used, external_apparent_grvs,
+       raw_rad_vel_single_error, radial_velocity_single,
+       radial_velocity_single_error, rv_nb_transits
+FROM gaiadr4.all_source_rvs
+WHERE source_id = 2432763248476007296
