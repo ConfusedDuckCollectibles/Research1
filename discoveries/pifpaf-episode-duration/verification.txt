@@ -1,0 +1,27 @@
+descending episode categories [8, 1, 1, 17, 8, 16, 51] [15, 6, 4, 14, 10, 14, 41] pooled [23, 7, 5, 31, 18, 30, 92]
+30 s 51 63 raw difference -10.5769 pp; Fisher two-sided 0.160932
+1 h 35 49 raw difference -12.8017 pp; Fisher two-sided 0.066805
+6 h 27 39 raw difference -11.0294 pp; Fisher two-sided 0.101679
+1 d 10 25 raw difference -14.2345 pp; Fisher two-sided 0.008836
+2 d 9 21 raw difference -11.3688 pp; Fisher two-sided 0.028794
+7 d 8 15 raw difference -6.5799 pp; Fisher two-sided 0.184022
+exact two-sided max-|Z| sweep of 5 secondary cutoffs 0.024601094237801005
+exact two-sided max-|Z| sweep including primary cutoff 0.02773028319184525
+one-day binomial sensitivity with extra event(s) among censored intervention histories, none in control
+0 -14.2345 0.008836
+1 -13.2541 0.016451
+2 -12.2738 0.028792
+3 -11.2934 0.047673
+4 -10.3130 0.075085
+5 -9.3326 0.113012
+6 -8.3522 0.163209
+7 -7.3718 0.226962
+8 -6.3914 0.304882
+early & late recorder recurrence overlap (deduced from union) 31 36
+
+0 1 exact five cutoff range: 0.024601094237801005 0.024601094237801005 maximizer (8, 1, 1, 17, 8, 16, 51)
+1 12 exact five cutoff range: 0.03618822260034205 0.046207914070112634 maximizer (9, 1, 1, 17, 8, 16, 50)
+2 60 exact five cutoff range: 0.06002007684088242 0.07942287081323518 maximizer (10, 1, 1, 16, 7, 16, 51)
+
+secondary Monte Carlo global estimate 0.024911666666666665 SE 0.0001999828342637764 exact 0.024601094237801005
+all Monte Carlo global estimate 0.028043333333333333 SE 0.00021198000922235298 exact 0.02773028319184525

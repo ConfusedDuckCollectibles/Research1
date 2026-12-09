@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Checked the longer-episode signal in PIFPAF-PFA](pifpaf-episode-duration/): it survived an exploratory five-cutoff adjustment, but two differently classified records would tip the check.
+
 - [Checked the temperature behind AMORE6’s oxygen estimate](amore6-oxygen-temperature/): two calibrations place the stated two-noise-level test near 21,500 K, not 32,500 K; the gas temperature itself was not measured.
 
 - [Cross-checked the two MINERVA candidate redshifts](minerva-candidate-redshift-crosscheck/): older catalogs give lower estimates at the same positions; a UDS line-emission alternative remains testable with spectroscopy.
