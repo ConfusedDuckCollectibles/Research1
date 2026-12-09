@@ -1,0 +1,7 @@
+Export sets both interval endpoints to zero below the 0.40 rain gate.
+wet rows 21: validation 5, calibration 3, overlap 3
+wet rows 137: validation 28, calibration 14, overlap 14
+wet rows 10000: validation 2000, calibration 1000, overlap 1000
+wet rows 100003: validation 20001, calibration 10001, overlap 10001
+Uniform example: archive rule gives [10.00,90.00], coverage 80.00%.
+For comparison, 95th-percentile offsets per side give [5.00,95.00].

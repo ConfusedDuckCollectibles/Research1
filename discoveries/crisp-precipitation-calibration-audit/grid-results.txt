@@ -1,0 +1,24 @@
+2019 grid shape 365 200 400
+ valid: 29,200,000
+ predicted dry: 19,599,020
+ zero-width [0,0]: 19,599,020
+ dry with [0,0]: 19,599,020
+ p from .30 to below .40: 1,319,802
+ near .40 but [0,0]: 1,319,802
+ dry with positive best: 0
+ non-dry with zero best: 0
+ violated nonnegative ordering: 0
+ wet positive best violating 1.2x upper floor: 0
+ fraction with [0,0]: 67.119932%
+2022 grid shape 365 200 400
+ valid: 29,200,000
+ predicted dry: 20,047,215
+ zero-width [0,0]: 20,047,215
+ dry with [0,0]: 20,047,215
+ p from .30 to below .40: 1,168,193
+ near .40 but [0,0]: 1,168,193
+ dry with positive best: 0
+ non-dry with zero best: 0
+ violated nonnegative ordering: 0
+ wet positive best violating 1.2x upper floor: 0
+ fraction with [0,0]: 68.654846%
