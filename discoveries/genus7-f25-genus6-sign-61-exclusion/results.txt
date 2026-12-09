@@ -1,0 +1,13 @@
+Normalized geometric tasks per field: 5601
+Raw sections per field: 4248584
+Smooth sections per field: 4131670
+Canonical section multiset distinct keys: 1984683
+Same SHA-256 in both fields: a1858d435c58dff7fe9b1b76f03cae13b97a1f788cd16fc39249319e13064d10
+Admissible real polynomial vectors: 1524367
+One-branch arithmetic table rows: 485018
+Compatible polynomial/branch-pattern pairs: 774893
+Arithmetic signatures / early keys: 4824 / 71
+Smooth / degree-two-pass / matched raw: 4131670 / 1379138 / 456014
+Matched canonical sections: 219045
+Candidate total places per schedule: 6571350
+Surviving assignments per schedule: 0
