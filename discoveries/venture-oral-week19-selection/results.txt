@@ -1,0 +1,11 @@
+Week-19 figure covers 89 of 236 mITT or 89 of 240 randomized in the six main arms.
+placebo: week 19 drawn from 12/40 randomized (30.0%); completion+response cannot exceed 33/40 (82.5%); reported model response 10%
+15 mg: week 19 drawn from 17/40 randomized (42.5%); completion+response cannot exceed 32/40 (80.0%); reported model response 28%
+30 mg: week 19 drawn from 16/40 randomized (40.0%); completion+response cannot exceed 32/40 (80.0%); reported model response 63%
+60 mg: week 19 drawn from 14/40 randomized (35.0%); completion+response cannot exceed 29/40 (72.5%); reported model response 76%
+90 mg: week 19 drawn from 18/40 randomized (45.0%); completion+response cannot exceed 30/40 (75.0%); reported model response 85%
+120 mg: week 19 drawn from 12/40 randomized (30.0%); completion+response cannot exceed 25/40 (62.5%); reported model response 97%
+90 mg: week 13 about -10.65%, week 19 -9.2%; change after stopping +1.45 pp, digitization range +1.22 to +1.68
+120 mg: week 13 about -11.98%, week 19 -8.9%; change after stopping +3.08 pp, digitization range +2.85 to +3.31
+Illustrative 120 mg versus placebo mixture: break-even unrepresented contrast +3.4286 pp
+Illustrative 120 mg whole-arm baseline break-even: unrepresented participants change +3.8143%

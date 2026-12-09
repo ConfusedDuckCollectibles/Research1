@@ -1,0 +1,14 @@
+{
+  "group": ["placebo", "15 mg", "30 mg", "60 mg", "90 mg", "120 mg"],
+  "randomized_per_group": 40,
+  "mitt": [40, 40, 40, 38, 39, 39],
+  "treatment_completed": [33, 32, 32, 29, 30, 25],
+  "study_completed": [38, 36, 35, 35, 37, 35],
+  "week19_returners": [12, 17, 16, 14, 18, 12],
+  "week19_change_percent": ["-0.9", "-3.3", "-6.8", "-7.4", "-9.2", "-8.9"],
+  "week13_model_5pct_response_n": [4, 11, 25, 29, 33, 38],
+  "week13_model_5pct_response_percent": [10, 28, 63, 76, 85, 97],
+  "fig4b_axes_y_pixels": {"zero": 350.0, "minus14": 582.0},
+  "fig4b_week13_marker_y_pixels": {"90 mg": 526.5, "120 mg": 548.5},
+  "figure_sha256": "4dc939784d2690519ffd7fdf83fce57d31c470e6c53cca46bc6b70a2b23a7aab"
+}
