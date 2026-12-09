@@ -1,0 +1,20 @@
+participants
+observed exact three-choice P: 0.90295789
+observed sham-guess difference, sham minus active: 0.04024768
+observed sham-guess binary Fisher P: 1.00000000
+all completion differences: -0.15527950 to 0.20910973
+all completion total variation distances: 0.01242236 to 0.27122153
+all completion exact three-choice P: 0.13509891 to 1.00000000
+all completion binary Fisher P: 0.13681143 to 1.00000000
+completions with P < .05 (descriptive): 0 0
+
+caregivers
+observed exact three-choice P: 0.10458072
+observed sham-guess difference, sham minus active: 0.34984520
+observed sham-guess binary Fisher P: 0.04113801
+all completion differences: 0.10144928 to 0.46583851
+all completion total variation distances: 0.10144928 to 0.46583851
+all completion exact three-choice P: 0.00446825 to 0.80437642
+all completion binary Fisher P: 0.00206193 to 0.54774347
+completions with P < .05 (descriptive): 53 110
+
