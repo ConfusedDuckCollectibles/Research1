@@ -1,0 +1,11 @@
+BMI relative to the 95th-percentile reference: nominal p=0.08; Holm p=0.16
+relative weight: nominal p=0.03; Holm p=0.09
+absolute weight: nominal p=0.11; Holm p=0.16
+Holm interval for smallest p allowing two-decimal rounding: [0.075, 0.105)
+Weight missing fractions early/late: 0.2292, 0.1957
+Weight point-estimate tipping shift (opposite shifts in both arms): 4.308 pp
+Weight point-estimate tipping shift (early arm alone): 7.985 pp
+Weight point-estimate tipping shift (late arm alone): 9.353 pp
+Weight point-estimate tipping shift (opposite shifts among scheduling withdrawals alone): 14.535 pp
+Weight contrast range with missing-arm mean shifts bounded by ±2 pp: 0.980 to 2.680 pp
+BMI point-estimate tipping shift across allowable arm observation splits: 4.351 to 4.381 pp

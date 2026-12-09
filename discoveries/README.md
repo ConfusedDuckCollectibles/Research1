@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [How much evidence did the youth trial find for earlier versus later eating?](youth-eating-window-outcome-sensitivity/): the main result was inconclusive, and the nominal relative-weight signal did not survive a three-outcome multiplicity check.
+
 - [A genus-five sign cover would need exactly 54 points](genus7-f25-genus5-sign-54-required/): all higher point counts are excluded for this branch of the 86-point problem; the 54-point case remains.
 
 - [More extreme days or worse extreme days in Greenland?](greenland-extremes-frequency-impact/): the change in mass balance per warm–wet day explains 82–90% of the pre/post shift across alternate splits and counts.
