@@ -1,0 +1,19 @@
+randomized: observed fractions 0.3778, 0.4106
+  Null if only higher-arm missing mean shifts: +0.1238 SDS
+  Null if only standard-arm missing mean shifts: -0.1173 SDS
+  Null if shifts are equal and opposite: 0.0602 SDS each
+  Range if each missing mean within 0.10 SDS of its observed mean: [-0.0482, +0.1942]
+longitudinal_analysis: observed fractions 0.3824, 0.4156
+  Null if only higher-arm missing mean shifts: +0.1249 SDS
+  Null if only standard-arm missing mean shifts: -0.1182 SDS
+  Null if shifts are equal and opposite: 0.0607 SDS each
+  Range if each missing mean within 0.10 SDS of its observed mean: [-0.0472, +0.1932]
+senior_followup_invited: observed fractions 0.4606, 0.4833
+  Null if only higher-arm missing mean shifts: +0.1413 SDS
+  Null if only standard-arm missing mean shifts: -0.1353 SDS
+  Null if shifts are equal and opposite: 0.0691 SDS each
+  Range if each missing mean within 0.10 SDS of its observed mean: [-0.0326, +0.1786]
+Complete-case standard-minus-higher displayed mean subtraction: +0.073 SDS
+Longitudinal visit-specific 95% intervals containing zero: 4
+Printed vitamin-level fraction 93/275 evaluates to 33.82%, not 38.8%.
+Denominator compatible with that numerator and percentage rounding: [240]
