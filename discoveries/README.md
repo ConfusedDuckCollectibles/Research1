@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Separated first events from repeat events in CARDIO-TTRansform](cardio-ttransform-repeat-events/): the excess in patients taking a baseline stabilizer was entirely events beyond the first; the extra observed time at risk cannot explain that count under a common crude rate.
+
 - [An explicit large-amplitude family in the DESI DR1 CIP fit](desi-cip-amplitude-witness/): the released galaxy fit tightly constrains a product, while its likelihood remains near the best fit even at large primordial amplitudes when the galaxy responses can vary.
 
 - [Stress-tested missing outcomes in the mebufotenin trial](mebufotenin-day29-followup/): the day-29 response advantage survives worst-case missing outcomes, but the unadjusted mean difference can reverse and masking remains a separate issue.

@@ -1,0 +1,15 @@
+off drug events/people/repeats (172, 105, 67) placebo (221, 124, 97)
+difference in counts (-49, -19, -30) per 100 enrolled [-15.3598, -5.83351, -9.52629]
+person weeks (38000, 38770) (36730, 37710) exposure ratio bounds 1.0076903 1.0555404
+crude event rate ratio bounds 0.7373290 0.7723410
+on drug events/people/repeats (209, 105, 104) placebo (171, 107, 64)
+difference in counts (38, -2, 40) per 100 enrolled [9.16632, -0.55161, 9.71793]
+person weeks (53040, 53700) (50940, 51780) exposure ratio bounds 1.0243337 1.0541814
+crude event rate ratio bounds 1.1594041 1.1931875
+observed minus equal-rate expectation at the largest exposure ratio 28.7349823 and extra placebo counts needed at that ratio 27.2581006
+all drug events/people/repeats (381, 210, 171) placebo (392, 231, 161)
+difference in counts (-11, -21, 10) per 100 enrolled [-1.38553, -2.84694, 1.46141]
+on minus off, events/people/repeats per 100 24.5261229 5.2818977 19.2442253
+proportion of raw additive interaction in repeats 0.7846420
+crude first-event odds ratio-of-ratios (nominal Wald, no censoring adjustment) 1.2472605 0.7926875 1.9625123
+Both public PDF transcriptions verified.
