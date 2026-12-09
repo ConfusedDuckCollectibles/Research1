@@ -1,0 +1,9 @@
+Observed secondary outcome: 8/61 vs 14/58; RD -11.023 pp; RR 0.5433; approximate log-RR CI 0.2464 to 1.1981
+Among 3-month survivors in the paper's analysis set: 8/65 vs 14/61; unclassified 4/3; RD -15.561 pp to -4.489 pp
+Death-inclusive outcome in the paper's analysis set: 12/69 vs 16/63; unclassified 4/3; RD -12.767 pp to -2.208 pp
+Death or early graft loss added, all randomized transplant recipients: 13/71 vs 17/70; unclassified 5/9; RD -18.833 pp to +1.066 pp
+Raw Cl=30: as printed 29.6868; standard 28.6271; difference 1.0597 mL/min
+Raw Cl=40: as printed 39.5824; standard 37.6823; difference 1.9001 mL/min
+Raw Cl=50: as printed 49.4780; standard 46.4939; difference 2.9841 mL/min
+Raw Cl=60: as printed 59.3736; standard 55.0619; difference 4.3117 mL/min
+Illustrative 30 mL/min cutoff: raw Cl 30.3165 vs 31.4990 mL/min

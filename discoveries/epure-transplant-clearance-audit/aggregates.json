@@ -1,0 +1,4 @@
+{
+  "eplerenone": {"randomized":77,"no_transplant":6,"early_nephrectomy":1,"withdrew":1,"no_clearance_test":0,"mitt":69,"valid_clearance":60,"invalid_clearance":4,"death_3m":4,"dialysis_3m":1,"secondary_event":8,"secondary_observed":61},
+  "placebo": {"randomized":76,"no_transplant":6,"early_nephrectomy":1,"withdrew":1,"no_clearance_test":5,"mitt":63,"valid_clearance":57,"invalid_clearance":3,"death_3m":2,"dialysis_3m":1,"secondary_event":14,"secondary_observed":58}
+}
