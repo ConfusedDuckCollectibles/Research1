@@ -1,0 +1,31 @@
+gas shear over 7.78 years in degrees 8.324826774882606
+10.0 profiled grid rigid cap 1.88599 Keplerian cap 2.01092 example maximal on azimuth grid 0.09209 0.13066
+10.0 profiled analytic rigid cap 4.80525 Keplerian cap 4.97955 example maximal on azimuth grid 0.36288 0.17682
+10.0 separate rings+spiral rigid cap 6.56388 Keplerian cap 7.15566 example maximal on azimuth grid 0.5482 0.36263
+10.0 axisymmetric fits rigid cap 12.59796 Keplerian cap 12.96812 example maximal on azimuth grid 0.46285 1.03353
+11.5 profiled grid rigid cap 1.64269 Keplerian cap 1.76762 example maximal on azimuth grid 0.34459 0.43969
+11.5 profiled analytic rigid cap 4.18534 Keplerian cap 4.35965 example maximal on azimuth grid 1.35808 1.48328
+11.5 separate rings+spiral rigid cap 5.7171 Keplerian cap 6.30888 example maximal on azimuth grid 2.02634 2.60034
+11.5 axisymmetric fits rigid cap 10.97274 Keplerian cap 11.3429 example maximal on azimuth grid 1.65567 1.3464
+15.0 profiled grid rigid cap 1.26536 Keplerian cap 1.39029 example maximal on azimuth grid 0.65686 0.69068
+15.0 profiled analytic rigid cap 3.22396 Keplerian cap 3.39827 example maximal on azimuth grid 2.58201 2.54972
+15.0 separate rings+spiral rigid cap 4.40387 Keplerian cap 4.99565 example maximal on azimuth grid 3.73424 3.75751
+15.0 axisymmetric fits rigid cap 8.45228 Keplerian cap 8.82244 example maximal on azimuth grid 2.82268 2.90599
+20.0 profiled grid rigid cap 0.95754 Keplerian cap 1.08248 example maximal on azimuth grid 0.58042 0.58615
+20.0 profiled analytic rigid cap 2.43969 Keplerian cap 2.614 example maximal on azimuth grid 2.28038 2.1857
+20.0 separate rings+spiral rigid cap 3.33257 Keplerian cap 3.92435 example maximal on azimuth grid 3.22676 2.98771
+20.0 axisymmetric fits rigid cap 6.39614 Keplerian cap 6.7663 example maximal on azimuth grid 2.31908 2.5908
+
+Broader forward-model calculations:
+joint profiled grid orientation-only apparent shear [-0.342, 0.3446] range of spurious shift on genuine Keplerian winding [-0.4009, 0.4397]
+joint profiled analytic orientation-only apparent shear [-1.3579, 1.39] range of spurious shift on genuine Keplerian winding [-1.4833, 1.482]
+joint separate rings+spiral orientation-only apparent shear [-2.0366, 2.0263] range of spurious shift on genuine Keplerian winding [-2.1896, 2.6003]
+joint axisymmetric fits orientation-only apparent shear [-1.6555, 1.6021] range of spurious shift on genuine Keplerian winding [-1.5658, 2.0263]
+gas profiled grid orientation-only apparent shear [-0.1095, 0.0891] range of spurious shift on genuine Keplerian winding [-0.7049, 0.816]
+gas profiled analytic orientation-only apparent shear [-1.4079, 1.3009] range of spurious shift on genuine Keplerian winding [-1.332, 1.717]
+gas separate rings+spiral orientation-only apparent shear [-2.1537, 2.1944] range of spurious shift on genuine Keplerian winding [-2.278, 3.2552]
+gas axisymmetric fits orientation-only apparent shear [-1.8111, 1.7044] range of spurious shift on genuine Keplerian winding [-1.8772, 2.862]
+profiled grid maximum shifts for rigid +/- pitch, Keplerian +/- pitch: [1.31943, 1.38679, 1.19313, 1.566] vs true shear 8.324826774882606
+profiled analytic maximum shifts for rigid +/- pitch, Keplerian +/- pitch: [3.51578, 3.80016, 3.40473, 3.64977] vs true shear 8.324826774882606
+separate rings+spiral maximum shifts for rigid +/- pitch, Keplerian +/- pitch: [4.36541, 4.4631, 4.4212, 4.46027] vs true shear 8.324826774882606
+axisymmetric fits maximum shifts for rigid +/- pitch, Keplerian +/- pitch: [3.60042, 3.88382, 3.79799, 3.77786] vs true shear 8.324826774882606

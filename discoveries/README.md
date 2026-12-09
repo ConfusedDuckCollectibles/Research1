@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Bounded how much a viewing-angle error can hide WaOph 6's spiral winding](waoph6-projection-winding-bound/): the published profiled geometries cannot erase the expected 8.32-degree twist in a planar logarithmic-spiral model.
+
 - [Rechecked the early-stopped INSIST-IT stroke trial](insist-it-interim-safety/): a six-cutoff exact benchmark weakens the nominal recovery result; the public interim details do not identify later outcomes, and unobserved bleeding assessments allow either direction.
 
 - [Tested how long asteroid 2024 YM5 can stay in step with Venus](venus-coorbital-ym5-window/): about 26–31% of sampled orbits pass the two-sided millennium check across three integrations, versus every tested orbit for the stronger candidate 2026 LO4.
