@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Separated cold outbreaks from their grid footprints](cold-outbreak-footprint-bias/): ten January longitude records represented four days, and early events returned when each cold spell counted once.
+
 - [Reconstructed the RIBOLARIS interim checks](ribolaris-futility-check/): the protocol benchmark would pass both continuation checks about 76% of the time at nominal follow-up; this does not establish safe chemotherapy omission.
 
 - [Checked Antarctic intermediate-water change-point curves](aaiw-change-point-check/): two traces violate the range of the captioned statistic near the end of the record; the fixed-window salinity trends were not retested.
