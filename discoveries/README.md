@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Calibrated the local likelihood score for the LZ recoil](lz-recoil-local-calibration/): a projected 3.62 score has an exact Poisson equivalent near 3.48σ in the fixed high-energy template; the experiment’s global result is unchanged.
+
 - [Checked response without severe infection in MagnetisMM-32](magnetismm32-response-safety/): the complete-response advantage survives a conservative infection-and-fatal-event stress test, but not every broader measure of harm.
 
 - [Checked the Lunar Crater Radio Telescope's noise budget](lunar-crater-radiometer/): the 100,000 K benchmark needs 514 live days to reach 15 mK per 1 MHz channel; simulated fitted-spectrum error is a different metric.
