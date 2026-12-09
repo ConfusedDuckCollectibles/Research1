@@ -1,0 +1,95 @@
+Planck PR3 QML TT: full-sky-statistic value 6776.840 uK^4 from tabulated power.
+Planck full-sky mean spectrum S (L=100) = 34516.993; thresholds = 1388, 6776 uK^4.
+RNG seed 20261209, draws per model 1000000
+Model                             tail1388     tail6776    avg Monte Carlo    avg analytic
+marginals fixed rho=0                0.2218%     7.7355%          61412.1         61429.9
+marginals fixed rho=0.35             0.2560%     8.3828%          60769.3         60795.0
+marginals fixed rho=0.7              0.4128%    10.5340%          58859.7         58890.2
+marginals fixed rho=0.9              0.5998%    12.3777%          57205.3         57231.6
+marginals fixed rho=1                0.6027%    13.1231%          56225.5         56246.8
+rank 1 independent                   2.6101%    24.3264%         166936.9        167488.0
+rank 1 shared                        3.1935%    38.1050%         130969.4        131206.1
+rank 2 independent                   1.4049%    16.5512%         102155.8        102311.9
+rank 2 shared                        1.7772%    27.9133%          84071.7         84170.9
+rank 3 independent                   0.7916%    12.4787%          80474.6         80586.5
+rank 3 shared                        1.0076%    21.6846%          68416.6         68492.5
+rank 5 independent                   0.2519%     7.8083%          63190.0         63206.1
+rank 5 shared                        0.3393%    13.9893%          55926.6         55949.8
+low rank one plus 0.01 SI            2.6857%    24.3867%         164834.0        165377.5
+low rank one plus 0.05 SI            2.7930%    24.4198%         156633.9        157147.4
+low rank one plus 0.1 SI             2.5744%    24.0134%         146860.0        147337.0
+low rank one plus 0.2 SI             1.8695%    21.9015%         128899.7        129307.1
+low rank one plus 0.5 SI             0.6017%    13.3761%          87717.9         87944.5
+fixed D2 common-mask                 5.6325%    46.5906%          12927.7         12925.4
+fixed D3 common-mask                 1.0853%    13.7985%          62076.6         62106.1
+fixed both common-mask              30.8268%    88.9001%           3347.9          3341.1
+fixed both QML                       0.0015%    43.8187%           7427.9          7423.5
+SI C2 and C3 at or below observed cut-sky powers: analytic 0.0867%
+Among SI low-S skies, both individually at or below observed powers: 265/2218 = 11.95%
+Among SI skies with both low powers, low S: 265/889 = 29.81%
+Planck full-sky mean spectrum S (L=100) = 34516.993; thresholds = 1388, 6776 uK^4.
+RNG seed 205291, draws per model 1000000
+Model                             tail1388     tail6776    avg Monte Carlo    avg analytic
+marginals fixed rho=0                0.2092%     7.7148%          61502.0         61429.9
+marginals fixed rho=0.35             0.2491%     8.3734%          60873.7         60795.0
+marginals fixed rho=0.7              0.3995%    10.5345%          58966.8         58890.2
+marginals fixed rho=0.9              0.6026%    12.3496%          57301.6         57231.6
+marginals fixed rho=1                0.6057%    13.1208%          56312.0         56246.8
+rank 1 independent                   2.6130%    24.2880%         167389.5        167488.0
+rank 1 shared                        3.2242%    38.0619%         131137.5        131206.1
+rank 2 independent                   1.3911%    16.5386%         102485.6        102311.9
+rank 2 shared                        1.7992%    27.9099%          84302.4         84170.9
+rank 3 independent                   0.7637%    12.4883%          80657.8         80586.5
+rank 3 shared                        1.0154%    21.7082%          68516.6         68492.5
+rank 5 independent                   0.2457%     7.7896%          63287.6         63206.1
+rank 5 shared                        0.3410%    13.9813%          56021.3         55949.8
+low rank one plus 0.01 SI            2.6822%    24.3534%         165281.3        165377.5
+low rank one plus 0.05 SI            2.7707%    24.3781%         157060.7        157147.4
+low rank one plus 0.1 SI             2.5777%    23.9846%         147261.8        147337.0
+low rank one plus 0.2 SI             1.8701%    21.8330%         129253.9        129307.1
+low rank one plus 0.5 SI             0.5941%    13.3326%          87948.8         87944.5
+fixed D2 common-mask                 5.6300%    46.6116%          12912.0         12925.4
+fixed D3 common-mask                 1.0883%    13.7766%          62181.2         62106.1
+fixed both common-mask              30.9251%    88.9889%           3335.6          3341.1
+fixed both QML                       0.0008%    43.7812%           7424.8          7423.5
+SI C2 and C3 at or below observed cut-sky powers: analytic 0.0867%
+Among SI low-S skies, both individually at or below observed powers: 230/2092 = 10.99%
+Among SI skies with both low powers, low S: 230/858 = 26.81%
+Planck full-sky mean spectrum S (L=20) = 34622.768; thresholds = 1336, 6776 uK^4.
+RNG seed 20261209, draws per model 1000000
+Model                             tail1336     tail6776    avg Monte Carlo    avg analytic
+marginals fixed rho=0                0.1925%     7.6649%          61485.0         61507.5
+marginals fixed rho=0.35             0.2261%     8.3328%          60843.0         60872.5
+marginals fixed rho=0.7              0.3703%    10.4856%          58933.2         58967.7
+marginals fixed rho=0.9              0.5381%    12.3341%          57277.8         57309.1
+marginals fixed rho=1                0.5523%    13.1072%          56296.3         56324.3
+rank 1 independent                   2.4445%    24.3128%         167013.3        167565.5
+rank 1 shared                        2.9836%    38.1034%         131032.2        131283.7
+rank 2 independent                   1.3159%    16.5563%         102226.4        102389.4
+rank 2 shared                        1.6502%    27.8769%          84138.6         84248.4
+rank 3 independent                   0.7295%    12.4360%          80543.5         80664.0
+rank 3 shared                        0.9351%    21.6614%          68483.4         68570.0
+rank 5 independent                   0.2301%     7.7643%          63261.2         63283.7
+rank 5 shared                        0.3137%    13.9654%          55995.0         56027.3
+low rank one plus 0.01 SI            2.5026%    24.3704%         164910.3        165455.0
+low rank one plus 0.05 SI            2.5994%    24.3915%         156710.1        157224.9
+low rank one plus 0.1 SI             2.3899%    23.9872%         146936.1        147414.5
+low rank one plus 0.2 SI             1.7181%    21.8384%         128975.4        129384.6
+low rank one plus 0.5 SI             0.5390%    13.2963%          87792.6         88022.0
+fixed D2 common-mask                 5.1039%    46.4271%          12970.2         12970.6
+fixed D3 common-mask                 0.9874%    13.7914%          62112.1         62148.0
+fixed both common-mask              28.9166%    88.9051%           3353.0          3350.6
+fixed both QML                       0.0005%    43.0329%           7470.0          7470.9
+SI C2 and C3 at or below observed cut-sky powers: analytic 0.0867%
+Among SI low-S skies, both individually at or below observed powers: 247/1925 = 12.83%
+Among SI skies with both low powers, low S: 247/889 = 27.78%
+L=100, threshold 1388, seed 9132026, N=1000000
+Rank-one all multipoles: exact tail 34.57062%, mean 103550.980
+Independent rank-one even and odd multipoles: exact tail 13.96937%, mean 176376.220
+Parity quadratic: A=53047.039294 B=17882.574256 C=-18206.310102
+eta=0 parity=False: empirical tail 34.5363%; mean 103412.7, analytic 103551.0
+eta=0 parity=True: empirical tail 13.9625%; mean 176129.7, analytic 176376.2
+eta=0.05 parity=False: empirical tail 30.4393%; mean 99358.5, analytic 99444.2
+eta=0.05 parity=True: empirical tail 12.3349%; mean 164964.6, analytic 165169.0
+eta=0.2 parity=False: empirical tail 13.5983%; mean 88374.9, analytic 88387.4
+eta=0.2 parity=True: empirical tail 5.6650%; mean 134885.5, analytic 134995.6
