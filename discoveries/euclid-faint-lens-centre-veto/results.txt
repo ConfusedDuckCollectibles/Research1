@@ -1,0 +1,15 @@
+Known A+B catalogue rows: 15072
+Decoded offsets agreeing with published rounded offset: 15046 of 15046
+Recorded centers that pass 5 arcsec exclusion despite their known system: 24
+Among those, system within nominal 20.1 arcsec cutout inscribed circle: 23
+Grades inside: [('A', 13), ('B', 10)]
+Large-system flag inside: 12
+Largest case inside: 9.973113
+Offset of case outside 10 arcsec: 12.309038
+Pre-dedup shortlist yield bounds (%) by brightness interval:
+  20.5771 to 23.2398
+  8.4258 to 9.7258
+  5.3226 to 6.5506
+Usable/missing PHZ assignment bounds, faint-search probable: 52.3469 to 61.1224%
+Usable/missing PHZ assignment bounds, prior grade A: 13.9964 to 23.8103%
+Minimum gap: 28.5366 percentage points
