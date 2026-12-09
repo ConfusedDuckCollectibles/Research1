@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Does shuffling galaxy brightness preserve dipole noise?](desi-dipole-mark-shuffle/): a Gaussian nested-split bound isolates the effect of erased clustering-bias contrasts and quantifies how large that term could be in the idealized model.
+
 - [What drove the narrower glucose-range signal in a gestational diabetes trial?](gestational-diabetes-cgm-thresholds/): about four-fifths of the exploratory gain came from moving the lower cutoff; the published summaries cannot recover significance for that band alone.
 
 - [Four candidates for an 86-point genus-seven curve excluded](genus7-f25-86-four-types/): polarization and exact lattice checks rule out four shifted Weil-polynomial types over F25; the overall range remains 84–86.

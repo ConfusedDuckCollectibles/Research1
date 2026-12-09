@@ -1,0 +1,12 @@
+Model-limited maximum sigma inflation; brightest quintile contrast r; high-density limit
+Scatter ratio from printed A and sigma A/sigma=3.930
+Centered Gaussian z=3.630; one-sided Gaussian p=0.000142
+Permutation rank-tail p (+1 convention)=0.000200
+r=1.0: inflation <= 1.0000; centered z >= 3.630
+r=1.5: inflation <= 1.0164; centered z >= 3.572
+r=2.0: inflation <= 1.0541; centered z >= 3.444
+r=3.0: inflation <= 1.1518; centered z >= 3.152
+r=4.0: inflation <= 1.2500; centered z >= 2.904
+One bright quintile requires r >= 1.799 to reach z=3.5 via this term alone (ideal limit)
+One bright quintile requires r >= 3.584 to reach z=3.0 via this term alone (ideal limit)
+Generic draw, P=1: sigma ratio exact=1.0323, raw tracer MC=1.0335, fixed-parent MC=1.0324
