@@ -2,6 +2,7 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Exact maximum for genus-seven cyclic cubic elliptic covers over F25](genus7-f25-cyclic-elliptic-cover-maximum/): 84 points are attained, and an exhaustive census across all eligible elliptic bases rules out every higher count in this family.
 - [Hothouse rainfall contrast survives matching the clock](hothouse-cyclone-matched-windows/): the weaker-rotation run is more episodic in every matched 5–20 day window, even though the archived runs end on different days.
 - [What missing measurements could change in PREDICOP](predicop-missing-weight-outcomes/): the crude weight-control advantage holds if unmeasured participants in both arms have the same success rate, but not under unrestricted assumptions.
 

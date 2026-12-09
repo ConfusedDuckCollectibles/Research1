@@ -1,0 +1,6 @@
+elliptic classes by point count: 29:2 30:4 31:2 32:4 33:2 34:3 35:1 36:1
+normalized uniform sections: 376383462
+ordered mixed section pairs: 536955867
+rejected 85–96 scores: 628 uniform cubes, 724 mixed repeated rational zeros
+no surviving 85–96 scores in either field presentation
+finite fibres [(0, 8), (3, 27)] infinite fibre 3 points 84
