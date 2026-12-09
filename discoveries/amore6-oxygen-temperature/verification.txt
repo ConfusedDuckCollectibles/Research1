@@ -1,0 +1,16 @@
+1 sigma: F=1.033, R=0.013983, NKS=14825 K, Izotov=14761 K
+2 sigma: F=2.067, R=0.027966, NKS=21545 K, Izotov=21312 K
+3 sigma: F=3.100, R=0.041949, NKS=29363 K, Izotov=28639 K
+10000 K: auroral F=0.352/0.352, significance=0.34/0.34, 12+log(O++/H+)=6.952, O/H % solar if +0.075 ICF=2.170
+12000 K: auroral F=0.611/0.614, significance=0.59/0.59, 12+log(O++/H+)=6.697, O/H % solar if +0.075 ICF=1.207
+15000 K: auroral F=1.061/1.071, significance=1.03/1.04, 12+log(O++/H+)=6.431, O/H % solar if +0.075 ICF=0.654
+20000 K: auroral F=1.837/1.866, significance=1.78/1.81, 12+log(O++/H+)=6.146, O/H % solar if +0.075 ICF=0.340
+25000 K: auroral F=2.551/2.604, significance=2.47/2.52, 12+log(O++/H+)=5.961, O/H % solar if +0.075 ICF=0.222
+30000 K: auroral F=3.175/3.279, significance=3.07/3.17, 12+log(O++/H+)=5.827, O/H % solar if +0.075 ICF=0.163
+32500 K: auroral F=3.454/3.606, significance=3.34/3.49, 12+log(O++/H+)=5.772, O/H % solar if +0.075 ICF=0.144
+denominator sensitivity 73.9 21545.08520852944 21312.267076029166
+denominator sensitivity 60.598000000000006 24773.3872486438 24404.377680048296
+denominator sensitivity 87.202 19435.80670670649 19267.49002425631
+denominator sensitivity 55.3 26612.356372734102 26131.708027905923
+NKS implied nebular flux needed for 2sigma to correspond to 32500 K: 44.21623006426777
+Table 9 independent: 2sigma 21583 K, 3sigma 29426 K, 32500 K flux 3.443

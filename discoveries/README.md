@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Checked the temperature behind AMORE6’s oxygen estimate](amore6-oxygen-temperature/): two calibrations place the stated two-noise-level test near 21,500 K, not 32,500 K; the gas temperature itself was not measured.
+
 - [Cross-checked the two MINERVA candidate redshifts](minerva-candidate-redshift-crosscheck/): older catalogs give lower estimates at the same positions; a UDS line-emission alternative remains testable with spectroscopy.
 
 - [Tested what confidence predicted in the RaDaR trial](radar-confidence-discrimination/): AI improved overall vignette scores, but only half of high-confidence responses were correct in either arm.
