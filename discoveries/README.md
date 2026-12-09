@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [A genus-five sign cover would need exactly 54 points](genus7-f25-genus5-sign-54-required/): all higher point counts are excluded for this branch of the 86-point problem; the 54-point case remains.
+
 - [More extreme days or worse extreme days in Greenland?](greenland-extremes-frequency-impact/): the change in mass balance per warm–wet day explains 82–90% of the pre/post shift across alternate splits and counts.
 
 - [What the MONALEESA quality-of-life counts say about censoring](monaleesa-quality-of-life-censoring/): at least 206 and 272 participants were censored before month 24; the direction of a completed-data risk difference depends on what is assumed after censoring.
