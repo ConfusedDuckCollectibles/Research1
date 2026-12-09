@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Four candidates for an 86-point genus-seven curve excluded](genus7-f25-86-four-types/): polarization and exact lattice checks rule out four shifted Weil-polynomial types over F25; the overall range remains 84–86.
+
 - [Can surviving moons explain Quaoar’s fossil spin?](quaoar-surviving-moons-budget/): an eccentric-orbit bound puts a prograde equatorial swarm below the required spin transfer for starts above a conditional 775 km crossover.
 
 - [IUD pain meta-analysis scale audit](iud-pain-meta-analysis-scale-audit/): three standard deviations exceed the possible range for the scores; average insertion pain remains lower in the sensitivity analysis without the affected trial.

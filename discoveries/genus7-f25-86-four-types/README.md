@@ -1,0 +1,46 @@
+# Four Weil-polynomial types excluded for a genus-seven curve with 86 points over F25
+
+The [known lower bound of 84](https://manypoints.org/Details.aspx?g=7&q=25) and [previous exclusion of 87](../genus7-f25-87-exclusion/) still leave the exact maximum **84–86**. This note eliminates four candidate types for 86, not 86 itself. The reductions use polarization degrees and exact lattice searches. This is AI-assisted research and has not been externally peer reviewed.
+
+Write (x=T+10), where (T=F_q+V_q). Thus a real Weil root (x) corresponds to elliptic Frobenius trace (x-10). To avoid overloading (T), below (x) also denotes the corresponding real endomorphism. The four types are:
+
+| Shifted real Weil polynomial | Exclusion |
+|---|---|
+| `x^4(x−4)(x−3)^2` | Two-primary polarization degrees cannot agree |
+| `(x−1)^5(x²−5x+1)` | Projection to an abelian surface forces genus at most four |
+| `(x−1)^4(x³−6x²+9x−1)` | Exact ordinary Hermitian lattice exclusion |
+| `x³(x²−5x+5)^2` | Exact ramified quaternionic lattice exclusion |
+
+## Common reductions
+
+For distinct real Weil factors use the corresponding complementary abelian subvarieties and the restrictions of the Jacobian polarization. For a complementary pair the two restriction kernels identify with the same finite intersection, of order (d^2). An integral Bézout identity for the squarefree factors kills their intersection. If the intersection is trivial the principal polarization splits, which is impossible for the Jacobian of a smooth geometrically connected curve. For a multiplicity-one elliptic factor the polarization degree (d^2) gives a curve map of degree (d). These are the standard [Howe–Lauter gluing arguments](https://aif.centre-mersenne.org/articles/10.5802/aif.1990/).
+
+We use the following pair test in both lattice calculations. If two independent maps to the same elliptic curve have degree (a,b) and cross term (c), the image in the product surface is birational to the curve unless its normalization has a common generic degree (e>1). Such an (e) divides both degrees, and divides the Hermitian cross term because all entries of the matrix for the pushed-forward cycle scale by (e). If one resulting projection has degree 1 the normalized image is elliptic and the two vectors are dependent, so only (e<a,b) need be tested. When birational, the image has arithmetic genus (1+ab−N(c)) by adjunction and the degree/polarization matrix of a divisor on an abelian surface. Thus a positive determinant (ab−N(c)≤5) rules out genus seven. See the proof and arithmetic conventions in the [88-point exclusion](../genus7-f25-88-exclusion/).
+
+## Two obstructions without lattice enumeration
+
+**The (x^4(x-4)(x-3)^2) type.** Call the (x^4)-factor (A), the multiplicity-one (x-4) factor (E), and the ((x-3)^2)-factor (D). Isolating (E) gives reduced resultant (4) since (x(x-3)) evaluates to (4) at (x=4). An elliptic curve of trace (-6) has 32 points; degree at most 2 cannot give 86, so the restriction degree on (E) is 16. On the other hand, the (x^4)-factor has a restriction degree whose 2-part is at most 4: its common kernel with the complementary factor has order (d^2) dividing (|(0-4)(0-3)^2|=36), by the maximal-factor divisibility argument in the [88-point exclusion](../genus7-f25-88-exclusion/). Equivalently, at 2 the common kernel is killed by (F_q+5) on the complement, whose degree has 2-part 4.
+
+To compare these restrictions, put (B=A+E) inside the Jacobian. Its intersection with (D) has odd order: the reduced resultant is 3, since (3(3-4)=-3). Hence the restriction polarization of (B) is principal at 2. Within (B), the forms on (A) and (E) are orthogonal rationally, as their distinct real factors are eigenspaces of a self-adjoint endomorphism. In the self-dual 2-adic Tate lattice of (B) they are complementary primitive sublattices. Their polarization discriminant groups at 2 must therefore have equal order: each rational orthogonal projection identifies the same gluing quotient (T₂B/(T₂A ⊕ T₂E)) with the corresponding discriminant group. The group of order 16 from E cannot match the order at most 4 on (A).
+
+**The ((x-1)^5(x^2-5x+1)) type.** On the intersection (x-1) acts as zero from the (x=1) factor. On the complementary surface the degree of (x-1) is (|1^2-5+1|^2=9). Thus the restriction degree is 9 (it cannot be 1). Its polarization type is ((1,3)). The map from the curve to the dual abelian surface induced by the quotient of the Jacobian is birational onto its image: the pushed-forward divisor class has primitive type ((1,3)), the adjugate of the inclusion polarization, so its generic degree cannot have a factor greater than 1. Adjunction gives arithmetic genus (1+3=4), impossible.
+
+## Ordinary rank four, determinant three
+
+In the third type the cubic evaluates to 3 at (x=1). The same degree argument on the complementary threefold forces restriction type ((1,1,1,3)) on the (x=1) side. It is isogenous to (E_1^4) for an ordinary trace (-9) elliptic curve. Its Frobenius order is already the full ring of integers O = ℤ[w], (w^2-w+5=0) (discriminant (-19), class number one). Under the [ordinary elliptic-factor correspondence](https://arxiv.org/abs/1202.6308), the polarization yields an integral rank-four Hermitian (O)-lattice (L) of determinant 3, with elliptic map degrees equal to Hermitian norms.
+
+There is an integral unimodular rank-five lattice (P) in which (L) is the perpendicular complement of a norm-three vector. Indeed 3 is inert, so the discriminant group (L^#/L) is a one-dimensional space over O/(3) = F₉, with a nonsingular Hermitian form valued in ((1/3)O/O). It has an anti-isometry to the discriminant form of the rank-one lattice (⟨3⟩): the norm F₉× → F₃× is surjective. The graph gives the unimodular overlattice of (L ⊕ ⟨3⟩); it meets the rational span of (L) precisely in (L).
+
+We use the [32 rank-five unimodular representatives tabulated by Alexander Schiemann](https://www.math.uni-sb.de/ag/schulze/Hermitian-lattices/D-19/dim5), with total mass (2959/2304), from his [classification](https://www.sciencedirect.com/science/article/pii/S0747717198902255). The checker tests every norm-three vector up to sign in these representatives. It compares short-vector shell sizes through norm four to the table and checks unimodularity from the trace Gram determinant. In **361** complements a vector of degree 1 or 2 suffices (the elliptic target has 35 points, so at most 70 upstairs). All other **62** tested complements contain a pair with degrees at most 10 passing the birational genus test above. Some complements are isometric and are deliberately counted more than once. An exact replay with reversed basis order gives the same counts.
+
+## Ramified quaternionic rank three, determinant five
+
+For the fourth type take (A) to be the (x^3)-factor, maximal with (F_q=-5); its complement has constant term 25. The [maximal-factor divisibility argument](../genus7-f25-88-exclusion/) forces (d^2=25) and the restriction type ((1,1,5)). In the integral Dieudonné module of (A) we have (F=-V). On its restriction kernel of order 25 (local-local and killed by 5) there is a stable one-dimensional submodule killed by (F,V), yielding an (α₅) subgroup. This subgroup is isotropic for the alternating kernel pairing, so quotienting by it gives a principally polarized maximal threefold.
+
+As in the previous exclusion, the maximal isotypic category is the category of superspecial lattices over the discriminant-5 maximal quaternion order (O_5) locally at 5. The degree-five isogeny embeds the original Hom lattice in the principal lattice with index 25: the local quaternionic uniformizer has reduced norm 5, and its residue field has size 25 (equivalently, local elementary divisors give index equal to isogeny degree squared). The quotient is therefore simple and killed by the uniformizer, so the embedded lattice is the preimage of a hyperplane over (F₂₅).
+
+The full principal rank-four quaternionic census was certified by mass in the [88-point package](../genus7-f25-88-exclusion/). Every principal rank-three class occurs as the orthogonal complement of a norm-one line there by adjoining a principal elliptic factor. Distinct norm-one lines in one lattice are orthogonal: otherwise the cross norm is an integer strictly between zero and one by positive definiteness. In the product of these orthogonal norm-one factors, permutations act transitively on their lines. It therefore suffices to take one complement from each of representatives 0, 2, 5 with a norm-one vector. The code obtains the residue field via the quaternion uniformizer, enumerates all 651 hyperplanes in dimension 3 per representative, and tests the elliptic vectors of degree at most 6. It finds zero surviving hyperplanes. The cross-term divisibility test uses necessary trace divisibility; a nondivisible trace rules out the proposed common degree.
+
+## Replay
+
+From this directory run `sh replay.sh` (Python 3, GCC with C++20, and curl). It uses the existing checked-in quaternionic tables and downloads Schiemann's public table at its pinned SHA-256 (or pass a local copy of that table). The calculations use rational Gram–Schmidt bounds and integer square roots, not floating-point pruning. Neither script is an enumeration of curves or a proof that 86 points are impossible.
