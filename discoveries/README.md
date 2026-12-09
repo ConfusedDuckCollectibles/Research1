@@ -2,6 +2,7 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Rechecked Dome A’s million-year ice clearance](dome-a-physical-bed-clearance/): 254 archive rows appear at least 200 m above the model base, but only 13 clear the physical rock by that much, and none pass the radar-age fit screen.
 - [Checked how VISIONARY’s kidney result holds up](visionary-kidney-endpoint-bounds/): the combined outcome retains an advantage under a worst-case follow-up check, but replacement alone is sensitive to one event.
 - [Checked TIC 9066956’s Gaia validation and transit timings](tic9066956-gaia-validation-audit/): the transit repeats, but the catalog uses a different velocity error model from the one used to infer the companion mass ceiling.
 - [Checked EFZO-FIT’s steroid-free and symptom results](efzo-fit-steroid-free-bounds/): missing outcomes cannot reverse the week-48 comparison in this sample but can nearly erase the lower-dose difference; the two symptom composites were distinct.
