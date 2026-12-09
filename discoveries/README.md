@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Put the TAILORx AI chemotherapy estimates on a common age mix](tailorx-ctx-sensitivity/): the positive five-year difference remains imprecise, and excluded participants’ scores and outcomes are not reported together.
+
 - [Tested the suspect redshift slice in the DESI gas measurement](lrg-redshift-amplitude/): replacing its southern-sky profile or dropping the slice changes the fitted amplitude too little to close the central gap.
 
 - [Separated shape from radial motion in the new Gaia dwarf measurements](dwarf-fixed-axis-mixing/): a fixed-axis ellipse nearly reproduces Ursa Minor’s central value but falls short of Fornax’s without strong angular weighting.
