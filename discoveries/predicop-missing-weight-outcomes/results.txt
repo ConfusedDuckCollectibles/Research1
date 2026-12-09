@@ -1,0 +1,30 @@
+composite, 644-person analysis set
+counts: treatment 164/270/321; control 95/208/323
+observed-only difference, pp: 15.068
+arbitrary missing assignments, pp: -13.925 to 37.566
+common missing success rate, pp: 1.963 to 21.679
+control missing success needed if no intervention missing successes, %: 60.889
+control missing success needed if intervention missing mirrors observed, %: 87.994 (at least 102/115)
+smallest integer-assignment gap in missing success rates at null/reversal, pp: 13.725 (44/51 intervention, 115/115 control)
+maximum intervention missing successes under null/reversal if all missing controls succeed: 44/51
+
+composite, 699 originally randomized
+counts: treatment 164/270/360; control 95/208/339
+observed-only difference, pp: 15.068
+arbitrary missing assignments, pp: -21.111 to 42.532
+common missing success rate, pp: 3.889 to 17.532
+control missing success needed if no intervention missing successes, %: 45.369
+control missing success needed if intervention missing mirrors observed, %: 84.665 (at least 111/131)
+smallest integer-assignment gap in missing success rates at null/reversal, pp: 15.556 (76/90 intervention, 131/131 control)
+maximum intervention missing successes under null/reversal if all missing controls succeed: 76/90
+
+any weight loss, baseline BMI at least 25
+counts: treatment 117/165/202; control 48/112/177
+observed-only difference, pp: 28.052
+arbitrary missing assignments, pp: -5.921 to 49.119
+common missing success rate, pp: 12.396 to 30.802
+control missing success needed if no intervention missing successes, %: 83.877
+control missing success needed if intervention missing mirrors observed, %: 119.245 (at least 78/65)
+smallest integer-assignment gap in missing success rates at null/reversal, pp: 70.270 (11/37 intervention, 65/65 control)
+maximum intervention missing successes under null/reversal if all missing controls succeed: 11/37
+
