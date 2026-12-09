@@ -1,0 +1,9 @@
+pdftocairo late-2023 upper bound under the figure caption 747
+EN4 616 RGB [11, 11, 11]
+IAP -1552 RGB [90, 109, 213]
+RG-ARGO 3147 RGB [217, 133, 122]
+pdftoppm late-2023 upper bound under the figure caption 747
+EN4 556 RGB [5, 5, 5]
+IAP -1613 RGB [82, 105, 215]
+RG-ARGO 3006 RGB [219, 127, 115]
+date span in the plotted panel: 8 months

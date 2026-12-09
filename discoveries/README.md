@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Checked Antarctic intermediate-water change-point curves](aaiw-change-point-check/): two traces violate the range of the captioned statistic near the end of the record; the fixed-window salinity trends were not retested.
+
 - [Reconciled the MONALEESA quality-of-life denominators](monaleesa-qol-denominator/): trial eligibility explains the apparent entry imbalance; missing observations during follow-up remain a separate question.
 
 - [Tested whether Greenland’s warm–wet melt crossover was abrupt](greenland-warm-wet-crossover/): the sign change and roughly 60% trend share reproduced, but fitting a dated break did not improve held-out predictions.
