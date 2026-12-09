@@ -2,7 +2,7 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
-- [Cubic-cover obstruction for an 86-point genus-seven candidate](genus7-f25-86-cubic-cover/): cyclic covers are impossible for one remaining Weil type; the non-Galois case has only two possible discriminant-branch patterns.
+- [Cubic-cover obstruction for an 86-point genus-seven candidate](genus7-f25-86-cubic-cover/): both remaining Weil types force non-Galois cubic maps to elliptic curves; the sign covers obey restrictive branching and zeta congruences.
 
 - [Does shuffling galaxy brightness preserve dipole noise?](desi-dipole-mark-shuffle/): a Gaussian nested-split bound isolates the effect of erased clustering-bias contrasts and quantifies how large that term could be in the idealized model.
 
