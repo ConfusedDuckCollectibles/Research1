@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Tested whether Greenland’s warm–wet melt crossover was abrupt](greenland-warm-wet-crossover/): the sign change and roughly 60% trend share reproduced, but fitting a dated break did not improve held-out predictions.
+
 - [Compared three satellite fire records in the Congo swamps](congo-swamp-burned-area/): the western swamps’ steep mapped burned-area trend appears in one product, but is much smaller and less stable in two others.
 
 - [Ruled out the 58-point type-A sign cover](genus7-f25-genus6-sign-58-exclusion/): four exact scans exclude every proposed total branch in this family; the overall genus-seven bound is unchanged.

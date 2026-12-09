@@ -1,0 +1,22 @@
+released SMB period 1979.0 2023.0
+OLS annual slopes total / wet / dry / residual / share -5.9362 -1.27784 -2.22388 -2.43448 0.58989
+regression identity 8.881784197001252e-16
+selected raw labels [(1997, np.float64(5.603), np.float64(5.221)), (2001, np.float64(-22.258), np.float64(-18.397)), (2012, np.float64(-147.821), np.float64(-146.336)), (2019, np.float64(-33.599), np.float64(-284.599)), (2023, np.float64(-114.092), np.float64(-24.937))]
+leave-one min/max shares 0.5552353517191738 0.6234067481372227
+window 1979 2023 [] -5.9362 -3.5017 0.5899
+window 1979 2023 [2012, 2019] -4.9816 -2.6594 0.5338
+window 1979 2018 [] -6.263 -3.3672 0.5376
+window 1979 2011 [] -7.3456 -3.2219 0.4386
+window 1990 2023 [] -6.3091 -4.2321 0.6708
+window 1999 2023 [] -4.6989 -4.065 0.8651
+window 2004 2023 [] -1.0363 -1.9069 1.8401
+fixed split wet pre/post [(1995, np.float64(3.148), np.float64(-24.139)), (1997, np.float64(3.384), np.float64(-26.411)), (1999, np.float64(2.42), np.float64(-28.05)), (2001, np.float64(1.142), np.float64(-29.484)), (2003, np.float64(-0.069), np.float64(-31.033))]
+linear+step best split 2012 SSE linear 35421.799151852545 SSE linear/step 33738.821094863946
+linear-null max step bootstrap block 1 0.70294
+linear-null max step bootstrap block 3 0.75785
+linear-null max step bootstrap block 5 0.77485
+linear-null max step bootstrap block 8 0.77719
+holdout SSE no break / screened break 41502.10341684645 51046.646934221484
+Pettitt raw date/distance/approx iid p: (1997, 316.0, np.float64(0.003218624161897149))
+Pettitt after linear detrend date/distance (no p): (1992, -116.0)
+holdout SSE screened continuous hinge 59764.74241955138
