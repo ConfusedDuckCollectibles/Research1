@@ -1,4 +1,4 @@
-# Euclid’s five-arcsecond veto can miss a lens visible in the cutout
+# Euclid’s five-arcsecond veto can miss a known candidate inside the cutout
 
 **Finding.** Apply the new faint-lens search’s five-arcsecond exclusion rule to the recorded original cutout centres of the **15,072 known grade-A/B ECLIPSE candidates**. The rule would keep **24** centres despite each being associated with an ECLIPSE candidate. In **23** cases, the catalogue centre of the known system sits inside a nominal 20.1-arcsecond square cutout, irrespective of the square’s orientation. This demonstrates a real positional failure mode, not 23 established overlaps with the new 4,432-object catalogue.
 
