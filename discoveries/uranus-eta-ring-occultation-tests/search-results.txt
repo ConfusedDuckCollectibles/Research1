@@ -1,0 +1,66 @@
+main
+ring 1 55 unique dates 23 max f 14.58308
+ring 2 73 unique dates 26 max f 8.95605
+ring 3 68 unique dates 25 max f 15.12181
+ring 4 87 unique dates 30 max f 13.05138
+ring 5 84 unique dates 30 max f 10.42094
+ring 6 65 unique dates 25 max f 21.12726
+target (21.127260208129883, 6, -17, 1232.0417190100277, 0.405301570892334)
+target 0/3999 plus-one 0.00025
+family at target 111/3999 plus-one 0.028
+family at maximum 111/3999 plus-one 0.028
+wide1
+ring 1 55 unique dates 23 max f 17.25792
+ring 2 73 unique dates 26 max f 9.09811
+ring 3 68 unique dates 25 max f 15.18248
+ring 4 87 unique dates 30 max f 16.70874
+ring 5 84 unique dates 30 max f 12.67273
+ring 6 65 unique dates 25 max f 21.12726
+target (21.127260208129883, 6, -17, 1232.0417190100277, 0.405301570892334)
+target 1/1999 plus-one 0.001
+family at target 87/1999 plus-one 0.044
+family at maximum 87/1999 plus-one 0.044
+weighted
+ring 1 55 unique dates 23 max f 15.07589
+ring 2 73 unique dates 26 max f 17.93521
+ring 3 68 unique dates 25 max f 18.39366
+ring 4 87 unique dates 30 max f 19.8235
+ring 5 84 unique dates 30 max f 14.56508
+ring 6 65 unique dates 25 max f 23.54067
+target (23.540668487548828, 6, -17, 1232.0417190100277, 0.43161681294441223)
+target 2/1999 plus-one 0.0015
+family at target 279/1999 plus-one 0.14
+family at maximum 279/1999 plus-one 0.14
+alt-df
+ring 1 55 unique dates 23 max f 5.79842
+ring 2 73 unique dates 26 max f 5.893
+ring 3 68 unique dates 25 max f 6.22555
+ring 4 87 unique dates 30 max f 6.37184
+ring 5 84 unique dates 30 max f 4.85503
+ring 6 65 unique dates 25 max f 8.35314
+target (8.353140830993652, 6, -17, 1232.0417190100277, 0.43161681294441223)
+target 2/1999 plus-one 0.0015
+family at target 172/1999 plus-one 0.0865
+family at maximum 172/1999 plus-one 0.0865
+within
+ring 1 55 unique dates 23 max f 12.86386
+ring 2 73 unique dates 26 max f 9.36063
+ring 3 68 unique dates 25 max f 11.30987
+ring 4 87 unique dates 30 max f 10.08327
+ring 5 84 unique dates 30 max f 10.2297
+ring 6 65 unique dates 25 max f 19.65697
+target (9.236763000488281, 6, -17, 1231.893219010028, 0.3271183371543884)
+target 2356/3999 plus-one 0.58925
+family at target 3999/3999 plus-one 1.0
+family at maximum 176/3999 plus-one 0.04425
+fine2
+ring 1 55 unique dates 23 max f 16.51036
+ring 2 73 unique dates 26 max f 9.13286
+ring 3 68 unique dates 25 max f 16.08435
+ring 4 87 unique dates 30 max f 13.18826
+ring 5 84 unique dates 30 max f 10.65574
+ring 6 65 unique dates 25 max f 21.68075
+target (21.680753707885742, 6, -17, 1232.041594010028, 0.41154977679252625)
+target 0/1999 plus-one 0.0005
+family at target 55/1999 plus-one 0.028
+family at maximum 55/1999 plus-one 0.028

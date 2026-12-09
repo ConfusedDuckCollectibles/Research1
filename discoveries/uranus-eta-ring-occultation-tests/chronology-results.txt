@@ -1,0 +1,21 @@
+         all rows: 65 fit rows; 1232.0416277 deg/day, fit RMS 0.2449 km, amp 0.3099 km
+At Fig. 3 annotated speed: RMS=0.24560, amplitude=0.31150 km
+ Earth -> Voyager: 62 fit rows; 1232.0416343 deg/day, fit RMS 0.2486 km, amp 0.3045 km;  3 test rows,  1 dates, RMS 0.1569 vs 0.2859 km, MSE reduction +69.88%
+   Earth 1990 cut: 38 fit rows; 1231.9686866 deg/day, fit RMS 0.2150 km, amp 0.3251 km; 24 test rows, 10 dates, RMS 0.4634 vs 0.3428 km, MSE reduction -82.76%
+   Earth 1993 cut: 47 fit rows; 1232.0412892 deg/day, fit RMS 0.2318 km, amp 0.2968 km; 15 test rows,  6 dates, RMS 0.3455 vs 0.3483 km, MSE reduction +1.60%
+   Earth 1995 cut: 49 fit rows; 1232.0415957 deg/day, fit RMS 0.2418 km, amp 0.2920 km; 13 test rows,  5 dates, RMS 0.2743 vs 0.3512 km, MSE reduction +38.99%
+   Earth 1996 cut: 51 fit rows; 1232.0414809 deg/day, fit RMS 0.2386 km, amp 0.2898 km; 11 test rows,  4 dates, RMS 0.3072 vs 0.3711 km, MSE reduction +31.48%
+   Earth 1997 cut: 55 fit rows; 1232.0414614 deg/day, fit RMS 0.2370 km, amp 0.2947 km;  7 test rows,  2 dates, RMS 0.3555 vs 0.4028 km, MSE reduction +22.11%
+   Earth 2025 cut: 57 fit rows; 1232.0415272 deg/day, fit RMS 0.2343 km, amp 0.3006 km;  5 test rows,  1 dates, RMS 0.3899 vs 0.4180 km, MSE reduction +12.97%
+  1995 wider scan: 49 fit rows; 1232.0415957 deg/day, fit RMS 0.2418 km, amp 0.2920 km; 13 test rows,  5 dates, RMS 0.2743 vs 0.3512 km, MSE reduction +38.99%
+Within-date 1232.0416240: R2=0.307525, amp=0.2745 km
+Within-date 1232.0417190: R2=0.300608, amp=0.2772 km
+Within-date 1231.8932190: R2=0.327118, amp=0.2486 km
+Global-intercept exact LS check of scan projection: R2=0.405301
+Held-out date 1995-09-09: 2 rows, RMS 0.1590 vs 0.2193 km
+Held-out date 1996-03-16: 2 rows, RMS 0.2888 vs 0.3477 km
+Held-out date 1996-04-10: 2 rows, RMS 0.1297 vs 0.2697 km
+Held-out date 2002-07-29: 2 rows, RMS 0.1154 vs 0.3639 km
+Held-out date 2025-04-08: 5 rows, RMS 0.3743 vs 0.4135 km
+1995+ equal-date-weight test MSE reduction +48.83%
+Within-date demeaning retains 60.3% of the global fit's predicted squared variation
