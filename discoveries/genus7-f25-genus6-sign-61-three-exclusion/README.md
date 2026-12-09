@@ -1,0 +1,21 @@
+# Three rational simple branches are impossible for the 61-point sign cover
+
+For the [maximal-elliptic cubic case](../genus7-f25-86-cubic-cover/) of a hypothetical genus-seven curve with 86 rational points over F₂₅, suppose its quadratic sign cover has genus six and 61 rational points. The [previous branch cap](../genus7-f25-genus6-sign-61-branch-cap/) left one or three rational simple branch places. **This calculation excludes three, leaving only one in this 61-point case.** It does not exclude 61 points itself or change the unrestricted 84–86 range established in this project. The [external table](https://manypoints.org/Details.aspx?g=7&q=25) documents an explicit 84-point curve.
+
+## Exhaustive reduction
+
+The base elliptic curve `E: y² = x³ + 1` has 36 rational points. The sign cover loses `72 − 61 = 11` points relative to two per fibre. Three rational simple branch places account for three losses and four inert fibres account for the other eight; 29 fibres split. The nonrational portion of the degree-ten simple branch divisor has degrees 7, 5+2, 4+3, or 3+2+2.
+
+As in the earlier calculation, translate the degree-five line bundle to `5O`. Write its quadratic section as `A(x) + yB(x)`, with degrees at most five and three. Normalize B using square scaling, cube-root rotations and field conjugation, retaining both square classes. Interpolate `A` from all choices of its values at six distinct abscissae, with nonnegative loss bounds used for pruning. The two field presentations and independent traversal orders recover the same full multiset of canonical sections. Of 743,860 raw reduced records, 680,136 are smooth, occupying 326,741 section orbits.
+
+Arithmetic filters use the shifted real polynomial `xG(x)` described in the previous branch cap. They use the root interval, modulo-three congruence, simple-place parity, and joint cubic/sign orbit counts through degree eight. We enumerated all 1,524,367 admissible real coefficient vectors before joint filtering, with exact Sturm tests. A second enumerator first bounds the constant term from the signs at the critical points using rational intervals. It falls back to the full interval when it cannot bracket four distinct critical points; its output was byte-identical to the original. No full list of algebraic curves is assumed.
+
+To accelerate point counts, this release checks one base point per degree-two or degree-three Frobenius orbit. The quadratic character and whether the section vanishes are constant on the orbit. Rational points contribute 69 to the degree-two extension (because every nonzero base-field value becomes square) and 61 to the degree-three extension. The remaining terms have multiplicity two or three. A separate direct Horner calculation agrees on all 226,200 degree-two passes and independently verifies the degree-three profile of every retained representative. The final 35,912 orbit representatives also match the earlier all-base-points evaluator with arithmetic seeded from the census.
+
+## Cubic-lift check
+
+The unique rational total branch of the cubic must be one of the 29 split places. The rational-count identity `61 = 52 + 3u` gives three unramified rational three-cycle places. Normalize the nonzero Kummer exponent at the proposed total branch to `+1` by inversion. The rational cubic residue logs therefore need ternary weight three away from that place. As in the [reciprocity reduction](../genus7-f25-genus6-sign-67-exclusion/), use only relations that are units at the proposed place, and enumerate every feasible free assignment of weight at most three after exact elimination. Each schedule rejects all **1,041,448** total-place choices. The full scalar replay agrees with the second schedule. This is a necessary-condition check; no sufficiency claim is made for the sampled relations.
+
+## Reproduce
+
+Run `bash replay.sh` with curl, Python 3, a C++20 compiler supporting OpenMP, and standard Unix tools. The wrapper retrieves the unchanged source files from pinned public ancestors. It checks [file hashes](checksums.txt) and [aggregate results](results.txt). Set `OMP_NUM_THREADS` to control parallelism. Two full field censuses and the independent scalar replay can take several minutes. This is a computer-assisted conditional result, not externally peer reviewed.

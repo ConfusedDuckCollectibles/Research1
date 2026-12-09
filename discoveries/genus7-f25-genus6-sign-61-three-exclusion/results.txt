@@ -1,0 +1,12 @@
+raw sections under one B per orbit 743860
+smooth sections under one B per orbit 680136 section orbits 326741
+exact real polynomial vectors 1524367
+arithmetic polynomial rows 291849
+arithmetic rows 388686
+arithmetic low-degree profiles 2857 degree-two keys 55
+independent degree-two passes 226200
+full profile matches 74908 orbit representatives 35912
+direct Horner recheck 35912 representatives
+schedule A: 35912 orbits, 1041448 total-place choices, 0 surviving
+schedule B: 35912 orbits, 1041448 total-place choices, 0 surviving
+full scalar schedule B agrees

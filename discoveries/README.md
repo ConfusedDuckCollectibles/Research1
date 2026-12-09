@@ -2,6 +2,7 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Ruled out three rational branches in the 61-point sign-cover case](genus7-f25-genus6-sign-61-three-exclusion/): two exact cubic-lift schedules eliminate all 1,041,448 choices each, leaving only the one-rational-branch case. The unrestricted maximum remains open.
 - [Checked the Venus-SCEM reflectivity table](venus-scem-albedo-domain/): one impossible value flips a bright-orbit stress test but lies outside the published Venus baseline’s flux range.
 - [Checked EPURE’s kidney-filtration outcome](epure-transplant-clearance-audit/): the printed protocol omits an exponent, and a secondary comparison can reverse after restoring excluded transplant recipients.
 - [Checked Webb’s roll and sensitivity on HD 181327](hd181327-roll-detection-limits/): a sky source at the candidate radius shifts only 0.56 detector pixels between rolls, and a nominal two-Jupiter-mass model is not ruled out at all angles.
