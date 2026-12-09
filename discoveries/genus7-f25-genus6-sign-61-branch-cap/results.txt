@@ -1,0 +1,26 @@
+Rational simple branch places: 7
+raw sections under one B per orbit 630
+smooth sections under one B per orbit 514 section orbits 238
+exact real polynomials 31419
+arithmetic rows 7925
+arithmetic low-degree profiles 14 degree-two keys 5
+tested complete profiles 514 passed 50
+distinct matching profiles 14
+rational simple-place distribution [(7, 50)]
+full profile matches 50 orbit representatives 22
+direct Horner recheck 22 representatives
+ray cap 190 orbits 22 total-place choices 594 surviving lifts 0
+ray cap 150 orbits 22 total-place choices 594 surviving lifts 0
+Rational simple branch places: 5
+raw sections under one B per orbit 27710
+smooth sections under one B per orbit 24438 section orbits 11712
+exact real polynomials 309456
+arithmetic rows 78426
+arithmetic low-degree profiles 199 degree-two keys 26
+tested complete profiles 24438 passed 2688
+distinct matching profiles 199
+rational simple-place distribution [(5, 2688)]
+full profile matches 2688 orbit representatives 1301
+direct Horner recheck 1301 representatives
+ray cap 170 orbits 1301 total-place choices 36428 surviving lifts 0
+ray cap 125 orbits 1301 total-place choices 36428 surviving lifts 0
