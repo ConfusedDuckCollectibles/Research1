@@ -2,6 +2,7 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Checked how VISIONARY’s kidney result holds up](visionary-kidney-endpoint-bounds/): the combined outcome retains an advantage under a worst-case follow-up check, but replacement alone is sensitive to one event.
 - [Checked TIC 9066956’s Gaia validation and transit timings](tic9066956-gaia-validation-audit/): the transit repeats, but the catalog uses a different velocity error model from the one used to infer the companion mass ceiling.
 - [Checked EFZO-FIT’s steroid-free and symptom results](efzo-fit-steroid-free-bounds/): missing outcomes cannot reverse the week-48 comparison in this sample but can nearly erase the lower-dose difference; the two symptom composites were distinct.
 - [Ruled out three rational branches in the 61-point sign-cover case](genus7-f25-genus6-sign-61-three-exclusion/): two exact cubic-lift schedules eliminate all 1,041,448 choices each, leaving only the one-rational-branch case. The unrestricted maximum remains open.
