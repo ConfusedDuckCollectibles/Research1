@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Compared three satellite fire records in the Congo swamps](congo-swamp-burned-area/): the western swamps’ steep mapped burned-area trend appears in one product, but is much smaller and less stable in two others.
+
 - [Ruled out the 58-point type-A sign cover](genus7-f25-genus6-sign-58-exclusion/): four exact scans exclude every proposed total branch in this family; the overall genus-seven bound is unchanged.
 
 - [Checked the slower Ross 458c pattern against Webb visit offsets](ross458-visit-robustness/): the 4.2–4.6 μm result still improves held-out predictions after allowing the shorter pattern to change by visit.

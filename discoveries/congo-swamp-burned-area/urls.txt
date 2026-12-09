@@ -1,0 +1,4 @@
+viirs https://zenodo.org/api/records/21262381/files/State_of_Wildfires_2025-26_Burned_Area_annual_data_with_anomalies_SUPPLEMENT_VNP64A1.csv/content md5:2efda93717515bdc7916e1e6716306ff
+blend https://zenodo.org/api/records/21262381/files/State_of_Wildfires_2025-26_Burned_Area_annual_data_with_anomalies_SUPPLEMENT_MRBA60.csv/content md5:92b0880f27f26ee05a8c32d0700dcd94
+atlas https://zenodo.org/api/records/21262381/files/State_of_Wildfires_2025-26_Global_Fire_Atlas_annual_data_with_anomalies.csv/content md5:f2df1a4d163a8fad91dda12715267fa5
+modis https://zenodo.org/api/records/21262381/files/State_of_Wildfires_2025-26_Burned_Area_annual_data_with_anomalies.csv/content md5:852822be47f7fffa4f8eeaf8a03ae4f5

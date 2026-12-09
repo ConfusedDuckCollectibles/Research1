@@ -1,0 +1,61 @@
+modis classes ['Forest (>=30% tree cover)', 'Non-forest (<30% tree cover)', 'Total']
+viirs classes ['']
+blend classes ['']
+atlas classes ['']
+modis central congolian lowland forests:Forest (>=30% tree cover) (2002, 2025) [(5.413, 5.967, 0.614), (1.352, 1.158, 0.154), (3.629, 0.255, 0.091)] [(2023, 1348), (2024, 2299), (2025, 1090)]
+modis central congolian lowland forests:Non-forest (<30% tree cover) (2002, 2025) [(2.527, 2.011, 0.287), (-1.01, -0.906, -0.077), (-1.051, -1.572, -0.127)] [(2023, 703), (2024, 1170), (2025, 809)]
+modis central congolian lowland forests:Total (2002, 2025) [(4.022, 4.258, 0.497), (0.872, 0.388, 0.051), (0.809, -0.406, 0.055)] [(2023, 2051), (2024, 3469), (2025, 1899)]
+modis eastern congolian swamp forests:Forest (>=30% tree cover) (2002, 2025) [(4.638, 5.049, 0.31), (10.696, 8.611, 0.41), (6.559, 6.409, 0.382)] [(2023, 277), (2024, 762), (2025, 189)]
+modis eastern congolian swamp forests:Non-forest (<30% tree cover) (2002, 2025) [(-1.518, -1.502, -0.193), (-4.168, -5.318, -0.231), (-4.173, -5.754, -0.236)] [(2023, 66), (2024, 176), (2025, 124)]
+modis eastern congolian swamp forests:Total (2002, 2025) [(2.156, 2.388, 0.158), (2.849, 3.189, 0.205), (2.327, 1.348, 0.164)] [(2023, 342), (2024, 938), (2025, 313)]
+modis western congolian swamp forests:Forest (>=30% tree cover) (2002, 2025) [(4.09, 3.441, 0.263), (3.975, 4.541, 0.179), (2.381, 2.883, 0.164)] [(2023, 508), (2024, 1325), (2025, 447)]
+modis western congolian swamp forests:Non-forest (<30% tree cover) (2002, 2025) [(0.341, 0.369, 0.053), (1.893, 0.548, 0.077), (2.26, 0.677, 0.091)] [(2023, 617), (2024, 2053), (2025, 1246)]
+modis western congolian swamp forests:Total (2002, 2025) [(1.157, 1.278, 0.158), (1.676, 1.867, 0.051), (0.13, 1.363, 0.018)] [(2023, 1125), (2024, 3379), (2025, 1693)]
+viirs central congolian lowland forests (2013, 2025) [(1.384, 0.701, 0.111), (2.556, 2.114, 0.359), (1.837, 1.179, 0.2)] [(2023, 7906), (2024, 8967), (2025, 7375)]
+viirs eastern congolian swamp forests (2013, 2025) [(8.715, 8.999, 0.667), (4.822, 5.754, 0.436), (4.139, 4.887, 0.455)] [(2023, 1179), (2024, 2819), (2025, 1712)]
+viirs western congolian swamp forests (2013, 2025) [(6.014, 5.096, 0.167), (1.71, 1.821, 0.077), (0.578, 1.444, 0.018)] [(2023, 2120), (2024, 3504), (2025, 2465)]
+blend central congolian lowland forests (2013, 2025) [(6.355, 4.886, 0.667), (5.755, 5.858, 0.667), (5.681, 5.069, 0.673)] [(2023, 11149), (2024, 18897), (2025, 14566)]
+blend eastern congolian swamp forests (2013, 2025) [(6.658, 7.027, 0.5), (7.5, 7.49, 0.564), (6.424, 5.822, 0.527)] [(2023, 2587), (2024, 4554), (2025, 2228)]
+blend western congolian swamp forests (2013, 2025) [(7.811, 6.504, 0.556), (6.868, 4.86, 0.59), (7.232, 5.75, 0.709)] [(2023, 3379), (2024, 6888), (2025, 5868)]
+atlas central congolian lowland forests (2002, 2025) [(3.392, 4.11, 0.251), (5.537, 1.205, 0.128), (7.015, 3.361, 0.2)] [(2023, 335), (2024, 3367), (2025, 2532)]
+atlas eastern congolian swamp forests (2002, 2025) [(-0.791, 0.914, -0.006), (3.628, 5.255, 0.103), (4.158, 4.749, 0.091)] [(2023, 30), (2024, 598), (2025, 234)]
+atlas western congolian swamp forests (2002, 2025) [(-1.518, -1.207, -0.058), (5.822, 6.455, 0.218), (1.214, 4.287, 0.145)] [(2023, 413), (2024, 1984), (2025, 1022)]
+products central congolian lowland forests 13 2025 / 2024 0.822 0.771 abs output ratio median blend/viirs 1.463
+products eastern congolian swamp forests 13 2025 / 2024 0.607 0.489 abs output ratio median blend/viirs 1.485
+products western congolian swamp forests 13 2025 / 2024 0.704 0.852 abs output ratio median blend/viirs 1.786
+sensor-ratio drift central congolian lowland forests blend vs VIIRS 3.739 3.64 half medians 1.342 1.833
+sensor-ratio drift central congolian lowland forests modis vs VIIRS -2.139 -2.001 half medians 0.385 0.387
+sensor-ratio drift eastern congolian swamp forests blend vs VIIRS 0.622 -0.849 half medians 1.405 1.616
+sensor-ratio drift eastern congolian swamp forests modis vs VIIRS -1.582 -2.182 half medians 0.25 0.333
+sensor-ratio drift western congolian swamp forests blend vs VIIRS 2.098 3.299 half medians 1.786 1.966
+sensor-ratio drift western congolian swamp forests modis vs VIIRS 0.718 0.71 half medians 0.794 0.687
+MRBA60 bridge diagnostic central congolian lowland forests {(2013, 2017): ([-10.961, -5.83, 5.327], 1.342), (2019, 2025): ([1.844, 2.868, 5.062], 1.596)}
+MRBA60 bridge diagnostic eastern congolian swamp forests {(2013, 2017): ([4.321, -0.921, -5.016], 1.405), (2019, 2025): ([5.908, 7.446, 1.668], 1.616)}
+MRBA60 bridge diagnostic western congolian swamp forests {(2013, 2017): ([-4.616, 8.166, 8.74], 1.786), (2019, 2025): ([-2.295, 4.834, 5.394], 1.966)}
+delete-one central congolian lowland forests viirs all (2.132, 3.69)
+delete-one central congolian lowland forests viirs no2023/24 (0.938, 2.55)
+delete-one central congolian lowland forests viirs post19 (0.126, 3.82)
+delete-one central congolian lowland forests blend all (4.88, 6.706)
+delete-one central congolian lowland forests blend no2023/24 (4.738, 6.315)
+delete-one central congolian lowland forests blend post19 (1.32, 5.194)
+delete-one central congolian lowland forests modis all (-0.65, 3.087)
+delete-one central congolian lowland forests modis no2023/24 (-1.402, 3.256)
+delete-one central congolian lowland forests modis post19 (-6.804, 3.384)
+delete-one eastern congolian swamp forests viirs all (3.563, 5.51)
+delete-one eastern congolian swamp forests viirs no2023/24 (3.216, 5.574)
+delete-one eastern congolian swamp forests viirs post19 (4.139, 15.212)
+delete-one eastern congolian swamp forests blend all (5.265, 8.798)
+delete-one eastern congolian swamp forests blend no2023/24 (4.677, 7.644)
+delete-one eastern congolian swamp forests blend post19 (-0.331, 14.566)
+delete-one eastern congolian swamp forests modis all (2.102, 7.27)
+delete-one eastern congolian swamp forests modis no2023/24 (0.265, 9.603)
+delete-one eastern congolian swamp forests modis post19 (-3.603, 16.052)
+delete-one western congolian swamp forests viirs all (-0.34, 4.222)
+delete-one western congolian swamp forests viirs no2023/24 (-0.993, 4.108)
+delete-one western congolian swamp forests viirs post19 (-2.465, 1.532)
+delete-one western congolian swamp forests blend all (5.907, 7.768)
+delete-one western congolian swamp forests blend no2023/24 (6.494, 7.83)
+delete-one western congolian swamp forests blend post19 (2.975, 7.949)
+delete-one western congolian swamp forests modis all (-1.255, 4.521)
+delete-one western congolian swamp forests modis no2023/24 (-1.887, 4.713)
+delete-one western congolian swamp forests modis post19 (-4.015, 10.139)
