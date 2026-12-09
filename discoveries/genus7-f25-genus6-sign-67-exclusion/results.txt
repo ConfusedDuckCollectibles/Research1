@@ -1,0 +1,12 @@
+exact real polynomials 35904
+arithmetic rows 35653
+arithmetic low-degree profiles 2808 degree-two keys 122
+tested after degree-two filter 9900 passed 3150
+distinct matching profiles 129
+rational simple-place distribution [(1, 3108), (3, 36), (5, 6)]
+full profile matches 3150 orbit representatives 273
+direct Horner recheck 273 representatives
+rational loss five, before smoothness 41084
+reduced sections across both searches 28792
+relation cap 420 sections 273 total-place choices 9004 surviving lifts 0
+relation cap 520 sections 273 total-place choices 9004 surviving lifts 0

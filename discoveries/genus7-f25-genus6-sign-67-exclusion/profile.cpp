@@ -1,0 +1,62 @@
+#define main earlier_main
+#include "cover.cpp"
+#undef main
+#include <sstream>
+#include <cstdint>
+using V=array<int,10>;
+struct Eval {
+ Ext e;
+ vector<array<array<uint64_t,25>,10>> values;
+ array<int,4096> unpack;
+ Eval(int d):e(d){
+  for(int i=0;i<4096;i++)unpack[i]=(i%64)%5+5*((i/64)%5);
+  auto pts=points(e);
+  values.resize(pts.size());
+  for(size_t i=0;i<pts.size();i++){
+   auto [x,y]=pts[i];
+   V a{};
+   if(pts[i]==O)a[5]=1;
+   else{
+    a[0]=a[6]=1; a[6]=y;
+    for(int j=1;j<6;j++)a[j]=e.mul(a[j-1],x);
+    for(int j=7;j<10;j++)a[j]=e.mul(a[j-1],x);
+   }
+   for(int j=0;j<10;j++)for(int c=0;c<25;c++){
+    int q=e.scalar(a[j],c); uint64_t sum=0;
+    for(int m=0;m<2*d;m++,q/=5)sum|=(uint64_t)(q%5)<<(6*m);
+    values[i][j][c]=sum;
+   }
+  }
+ }
+ pair<int,int> count(const V& r)const{
+  int count=values.size(),zero=0;
+  for(const auto &v:values){
+   uint64_t p=0;for(int j=0;j<10;j++)p+=v[j][r[j]];
+   int u=0;
+   for(int k=0,f=1;k<e.n;k++,f*=25,p>>=12)u+=f*unpack[p&4095];
+   count+=e.leg[u];zero+=u==0;
+  }
+  return {count,zero};
+ }
+};
+int main(){
+  set<tuple<int,int,int>> ok; {ifstream f("early.txt");int a,b,c;while(f>>a>>b>>c)ok.emplace(a,b,c);assert(!ok.empty());}
+ Eval a(1),b(2),c(3);
+ assert(a.values.size()==36&&b.values.size()==576&&c.values.size()==15876);
+ string line;
+ while(getline(cin,line)){
+  if(line.rfind("candidate",0)!=0)continue;
+  stringstream in(line);
+  string mark; int n;
+  in>>mark>>mark>>n>>mark;
+  V co;for(int i=0;i<6;i++)in>>co[i];
+  in>>mark;for(int i=6;i<10;i++)in>>co[i];
+  assert(in);
+  auto [n1,z1]=a.count(co);assert(n1==n);
+  if(n1!=67)continue;
+  auto [n2,z2]=b.count(co);
+  if(!ok.contains({n2,z1,(z2-z1)/2}))continue;
+  auto [n3,z3]=c.count(co);
+  cout<<n1<<" "<<n2<<" "<<n3<<" "<<z1<<" "<<(z2-z1)/2<<" "<<(z3-z1)/3<<" ; "<<line<<"\n";
+ }
+}
