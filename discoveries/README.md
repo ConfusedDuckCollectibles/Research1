@@ -2,6 +2,7 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Arithmetic checks on Arctic snow-depth validation](arctic-snow-depth-error-identities/): several published error summaries cannot come from the same matchups, and lower mean thickness bias coexists with higher centered error.
 - [Caregiver treatment guesses in a small randomized ADHD study](adhd-stimulation-masking-guesses/): the sham-guess gap stays positive under every missing-response completion, but cannot establish compromised masking or bias in the symptom ratings.
 - [Exact maximum for genus-seven cyclic cubic elliptic covers over F25](genus7-f25-cyclic-elliptic-cover-maximum/): 84 points are attained, and an exhaustive census across all eligible elliptic bases rules out every higher count in this family.
 - [Hothouse rainfall contrast survives matching the clock](hothouse-cyclone-matched-windows/): the weaker-rotation run is more episodic in every matched 5–20 day window, even though the archived runs end on different days.

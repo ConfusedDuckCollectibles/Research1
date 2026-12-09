@@ -1,0 +1,39 @@
+T3 rows failing MAE <= RMSE even after rounding:
+ ALL MW99: MAE 8.55 > RMSE 7.59; minimum gap 0.95 cm
+ FYI MW99: MAE 7.37 > RMSE 6.70; minimum gap 0.66 cm
+ MYI MW99: MAE 9.15 > RMSE 7.79; minimum gap 1.35 cm
+T3 pooled rows incompatible with subgroup metrics (same matchups assumed):
+ LGBM RMSE: pooled interval 7.7621–7.7720 vs printed 7.80
+ LGBM MAE: pooled interval 6.4664–6.4764 vs printed 6.49
+ MLR  RMSE: pooled interval 7.1517–7.1615 vs printed 7.19
+ MLR  BIAS: pooled interval 2.5475–2.5575 vs printed 2.53
+ MLR  MAE: pooled interval 5.9834–5.9934 vs printed 6.02
+ RF   RMSE: pooled interval 7.4716–7.4815 vs printed 7.50
+ RF   MAE: pooled interval 6.3017–6.3117 vs printed 6.32
+ LSTM RMSE: pooled interval 9.4847–9.4946 vs printed 9.59
+ LSTM BIAS: pooled interval 2.0440–2.0540 vs printed 1.98
+ LSTM MAE: pooled interval 7.5035–7.5135 vs printed 7.57
+ SM   RMSE: pooled interval 11.1494–11.1593 vs printed 11.36
+ SM   BIAS: pooled interval 4.7264–4.7364 vs printed 4.85
+ SM   MAE: pooled interval 9.1926–9.2026 vs printed 9.34
+ Rost RMSE: pooled interval 7.1183–7.1282 vs printed 7.16
+ Rost BIAS: pooled interval 2.7110–2.7210 vs printed 2.66
+ MW99 RMSE: pooled interval 7.4269–7.4369 vs printed 7.59
+ MW99 MAE: pooled interval 8.5307–8.5407 vs printed 8.55
+T3 incompatible even with arbitrary nonnegative subgroup weights: []
+T5 rows failing MAE <= RMSE even after rounding:
+T5 pooled rows incompatible with subgroup metrics (same matchups assumed):
+ LGBM RMSE: pooled interval 7.5103–7.5202 vs printed 7.57
+ MLR  RMSE: pooled interval 7.7736–7.7835 vs printed 7.79
+ MLR  MAE: pooled interval 6.2486–6.2586 vs printed 6.27
+ RF   RMSE: pooled interval 7.3828–7.3928 vs printed 7.42
+ LSTM RMSE: pooled interval 10.4478–10.4577 vs printed 10.51
+ LSTM BIAS: pooled interval 1.0584–1.0684 vs printed 1.03
+ LSTM MAE: pooled interval 6.9656–6.9756 vs printed 8.06
+T5 incompatible even with arbitrary nonnegative subgroup weights: [('LSTM', 'MAE')]
+T6: centered RMSE, with rounding intervals, in m
+ LGBM 0.4774 [0.4718, 0.4829]
+ MLR  0.4683 [0.4628, 0.4737]
+ RF   0.4783 [0.4729, 0.4837]
+ LSTM 0.5052 [0.4994, 0.5109]
+ FT4  0.3175 [0.3040, 0.3305]
