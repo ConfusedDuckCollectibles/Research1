@@ -1,0 +1,5 @@
+C and base elliptic point counts: {1: 86, 2: 454} {1: 32, 2: 640}
+Cyclic cubic branch cases: [(2, 2, [(2, 2), (4,)]), (5, 0, [])]
+All excluded by extension-field orbit counts.
+Totally ramified base degrees (); discriminant genus 7; numerator mod 3: [(T - 1, 2), (T**2 + 1, 6)]
+Totally ramified base degrees (1,); discriminant genus 6; numerator mod 3: [(T**2 + 1, 6)]
