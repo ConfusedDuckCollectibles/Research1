@@ -1,0 +1,13 @@
+Protocol omissions: 547/1055 547/1100
+Omissions with no reported grade 3+ preoperative adverse event: 0 466 out of 1100
+At least this many protocol omitters had a grade 3+ event: 81
+Net difference from hypothetical baseline ROR >60-only classification: 249 of 1052 (not actual usual care)
+Exact nominal primary boundary: 17, unadjusted p(17) = 0.047227400985000605
+5y DMFS, stop1, stop2 unconditional, continue, primary+ unconditional
+0.800 0.915750 0.082896 0.001354 0.000000
+0.850 0.636914 0.282207 0.080879 0.000009
+0.900 0.187055 0.136617 0.676328 0.023352
+0.906 0.144452 0.097158 0.758390 0.047020
+0.920 0.068056 0.031241 0.900704 0.186418
+0.950 0.004461 0.000223 0.995316 0.870190
+0.960 0.000989 0.000011 0.999000 0.975594
