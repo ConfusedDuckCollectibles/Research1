@@ -1,0 +1,22 @@
+# Lp(a)HORIZON: why the smaller on-treatment count did not translate into fewer cardiovascular events
+
+The large randomized pelacarsen trial lowered the Lp(a) blood marker but did not show fewer major cardiovascular events. Its companion paper counted **380 versus 434** events in the on-treatment analysis. Those raw counts can look favorable in isolation. The exposure difference is almost exactly the size needed to account for that raw contrast; the reported on-treatment hazard ratio was **0.98 (95% CI 0.85–1.12)**.
+
+## The event and time accounting
+
+The full efficacy analysis found **511/4,157 versus 503/4,165** first events with pelacarsen and placebo. Subtracting the corresponding on-treatment subtotal gives **131 versus 69** events not counted in that restricted window; the 62-event difference offsets the 54-event difference in the on-treatment counts. This is arithmetic across the reported margins, assuming the restricted first events are included in the same full endpoint. It is **not** an estimate of the hazard after stopping treatment and does not mean stopping caused events.
+
+The restricted count proportions yield a crude ratio of 0.8773. A treated-to-placebo observation-time ratio of exactly **0.8773** would make that crude contrast equal to one event per equal unit of proxy time. The main report's mean drug exposure was **3.5 versus 4.0 years**, a ratio of **0.875**. Dividing each count by efficacy headcount times mean exposure gives a proxy ratio of **1.0026** (0.976–1.030 if only one-decimal rounding of the exposure means is varied). Using the actual-injection headcounts instead gives about 1.00 as well. These person-year proxies are illustrative. The mean exposure came from the actual-injection cohorts and is not the time at risk for a first event; the illustration does not recover the published Cox model or establish why the two results differ.
+
+The same issue matters when reading the serious adverse-event percentages. These are **1,553/4,166 versus 1,709/4,154** people (37.3% vs 41.1%). Relative exposure below 0.906 would reverse the numerical direction when dividing those counts by exposure. The reported exposure means would give a **1.036** proxy, not a safety rate estimate: safety follow-up, timing of first events and time at risk are not identified by these margins. The published proportions therefore do not alone establish a lower event rate per year. They also do not negate the reported imbalances in specific adverse events.
+
+## Separate checks on baseline level and the biomarker scale
+
+- **Baseline 70 to <90 mg/dL:** subtracting the prespecified ≥90 mg/dL group from the full analysis yields **109/891 versus 100/891** first events. The crude absolute difference is +1.01 percentage points and the crude risk ratio is 1.09 (approximate 95% CI 0.84–1.41). No favorable subgroup is uncovered by this subtraction. This does not identify the subgroup's Cox hazard ratio or establish a treatment interaction.
+- **The 77.7 number is a ratio-based percent, not the subtraction of two percentage reductions.** The reported year-one reductions are 78.4% and 3.2% in the full group. Subtraction gives **75.2 percentage points**. The ratio of the remaining fractions gives `100 × [1 − (1−.784)/(1−.032)] = 77.686%`, which reproduces the reported 77.7. The ≥90 group independently gives 74.0 points by subtraction and 76.605% on the ratio scale, matching the reported 76.6. A ratio is consistent with the registered log-scale endpoint. The article describes the contrast in percentage points; keeping the two scales separate removes the apparent mismatch without disputing the large biomarker change.
+
+The original trial's neutral cardiovascular finding is unchanged. This audit is limited to published aggregate results and does not establish that changing Lp(a) by other interventions, in other patients, or over a different duration is ineffective. It is not individual medical guidance.
+
+Run `python3 audit.py` for exact count, exposure and biomarker arithmetic. Sources: [Cho et al., main report, pp. 4, 7 and 10](https://doi.org/10.1056/NEJMoa2610159) ([public PDF](https://mediacenteratypon.nejmgroup-production.org/NEJMoa2610159.pdf)); [Nissen et al., extended analysis and outcome counts](https://pubmed.ncbi.nlm.nih.gov/42998055/); [NCT04023552, registered clinical and log-scale endpoints](https://clinicaltrials.gov/study/NCT04023552).
+
+AI-assisted public aggregate audit, December 9, 2026. Not externally peer reviewed.

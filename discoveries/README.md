@@ -2,6 +2,7 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Rechecked Lp(a)HORIZON’s exposure and biomarker contrasts](lpa-horizon-exposure-contrast/): unequal exposure explains why fewer restricted-window events need not mean a lower rate; the year-one biomarker contrast is ratio-based.
 - [Ruled out the 61-point genus-six sign cover](genus7-f25-genus6-sign-61-exclusion/): two complete checks eliminate the last branch pattern in type A; the unrestricted genus-seven maximum remains open.
 - [Rechecked Dome A’s million-year ice clearance](dome-a-physical-bed-clearance/): 254 archive rows appear at least 200 m above the model base, but only 13 clear the physical rock by that much, and none pass the radar-age fit screen.
 - [Checked how VISIONARY’s kidney result holds up](visionary-kidney-endpoint-bounds/): the combined outcome retains an advantage under a worst-case follow-up check, but replacement alone is sensitive to one event.
