@@ -1,0 +1,20 @@
+Input shape (6, 14); 1 out-of-range value: matrix[5,11]=30.1676970082
+Coordinates: Yang rotation 1 d; stellar flux 2993.428867 W/m2
+Flux support of this value: (2695.816747, 3282.220865) W/m2
+Model year 0.000 Gyr: incident flux 1874.929309 W/m2
+Model year 4.000 Gyr: incident flux 2494.740651 W/m2
+Model year 4.599 Gyr: incident flux 2624.672800 W/m2
+Model year 4.600 Gyr: incident flux 2624.901032 W/m2
+Baseline margin below support: 70.915714 W/m2
+At present adopted solar luminosity, support starts just inside 0.713427 model AU
+Solar day 1.002747 d, S=2993.428867: albedo 30.167697 vs illustrative 0.316770; absorbed -21827.857 vs 511.300 W/m2
+Solar day 8.000000 d, S=2800.000000: albedo 1.080860 vs illustrative 0.353673; absorbed -56.602 vs 452.429 W/m2
+Solar day 4.000000 d, S=2800.000000: albedo 2.468869 vs illustrative 0.348385; absorbed -1028.208 vs 456.131 W/m2
+Solar day 8.000000 d, S=3000.000000: albedo 2.383704 vs illustrative 0.353673; absorbed -1037.778 vs 484.745 W/m2
+Solar day 16.000000 d, S=3000.000000: albedo 0.441568 vs illustrative 0.356317; absorbed 418.824 vs 482.762 W/m2
+At S=2800 and 8 d, any replacement within [0,1] gives 440.778 to 457.831 W/m2
+Independent bilinear and SciPy calculations agree; baseline domain unchanged by single-cell replacement
+Final-state/ever-habitable counts: {'TL': (2072, 1965), 'Not Eq.': (38973, 1), 'Prograde Venus': (3480, 900), 'Venus': (5475, 1099)}
+Baseline runs both modern-spin class and ever habitable: 1099/50000 (2.198%)
+Released baseline-subset summary reports mean 134.796, maximum 286.000 Myr
+Initial period above four days has 24.812% proposal probability (uniform rate, not uniform period)

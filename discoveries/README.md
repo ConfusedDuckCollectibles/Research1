@@ -2,6 +2,7 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Checked the Venus-SCEM reflectivity table](venus-scem-albedo-domain/): one impossible value flips a bright-orbit stress test but lies outside the published Venus baseline’s flux range.
 - [Checked EPURE’s kidney-filtration outcome](epure-transplant-clearance-audit/): the printed protocol omits an exponent, and a secondary comparison can reverse after restoring excluded transplant recipients.
 - [Checked Webb’s roll and sensitivity on HD 181327](hd181327-roll-detection-limits/): a sky source at the candidate radius shifts only 0.56 detector pixels between rolls, and a nominal two-Jupiter-mass model is not ruled out at all angles.
 - [Checked VENTURE-Oral’s post-treatment follow-up](venture-oral-week19-selection/): higher-dose returners regained weight after stopping, and only 12 of 40 assigned the highest dose were represented at week 19. The 13-week comparison is unchanged.
