@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Ruled out the genus-five sign-cover branch of the 86-point problem](genus7-f25-genus5-cubic-lift-exclusion/): no cubic lift survives the exact 54-point sign-cover census; only sign genera six and seven remain for the maximal-elliptic candidate.
+
 - [Which El Niño attribution result belongs to the published forecast?](el-nino-attribution-threshold-provenance/): three released table copies use three forecast thresholds; changing only that threshold reproduces the differences in return periods.
 
 - [How much evidence did the youth trial find for earlier versus later eating?](youth-eating-window-outcome-sensitivity/): the main result was inconclusive, and the nominal relative-weight signal did not survive a three-outcome multiplicity check.
