@@ -1,0 +1,14 @@
+trend (Gt/year) total, wet, dry, joint, total minus joint: -5.936202,-1.277836,-2.223883,-3.501719,-2.434483
+joint trend share (%): 58.989221
+leave-one-year-out share (%) minimum and maximum (omitted year): 55.523535 (2019) 62.340675 (1983)
+omitting 2012 (%): 57.573738
+type,denominator,split_year,pre_Gt,post_Gt,pre_days,post_days,pre_Gt_per_day,post_Gt_per_day,frequency_Gt,per_day_Gt,per_day_share_pct
+WWE,Fig1 event days,1997,3.384248,-26.410950,11.421053,17.730769,0.296317,-1.489555,-3.764497,-26.030701,87.365424
+WWE Fig1 event days per-day share range (%), split t±3 yr: 84.877403,89.831673
+WWE,Fig2 nonzero days,1997,3.384248,-26.410950,8.842105,15.038462,0.382742,-1.756227,-4.255300,-25.539898,85.718170
+WWE Fig2 nonzero days per-day share range (%), split t±3 yr: 82.298984,88.515959
+WDE,Fig1 event days,2001,-13.768484,-75.102587,6.434783,14.772727,-2.139697,-5.083867,-30.114840,-31.219263,50.900334
+WDE Fig1 event days per-day share range (%), split t±3 yr: 48.857519,53.121556
+WDE,Fig2 nonzero days,2001,-13.768484,-75.102587,5.434783,13.500000,-2.533401,-5.563155,-32.650241,-28.683862,46.766579
+WDE Fig2 nonzero days per-day share range (%), split t±3 yr: 45.308509,47.887643
+Fig1 versus Fig5 dry counts on shared years (year:Fig1/Fig5): 1980:5/4, 1986:1/0, 1996:2/1, 2007:16/15, 2009:16/15, 2010:11/10, 2020:8/7
