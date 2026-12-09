@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [IUD pain meta-analysis scale audit](iud-pain-meta-analysis-scale-audit/): three standard deviations exceed the possible range for the scores; average insertion pain remains lower in the sensitivity analysis without the affected trial.
+
 - [Exact maximum for genus-seven double covers of the maximal genus-two curve over F25](genus7-f25-maximal-genus2-cover/): 84 points are attained, and exhaustive arithmetic excludes every higher count in this family.
 
 - [The CMB’s weak-correlation tail is not its mean](cmb-large-angle-mean-vs-tail/): a fixed-power, full-rank Gaussian example makes the low statistic more frequent even while raising its expected value.

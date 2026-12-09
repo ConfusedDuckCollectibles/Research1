@@ -1,0 +1,54 @@
+Scale audit: mean used for pooling, used SD, scale-only maximum, and sharper maximum at that mean
+Tenaculum placement Akers 2017 Paracervical block n=47, mean proxy=2.350, used SD=6.034, scale-only max SD=5.054, max at proxy=4.286
+IUD insertion Akers 2017 Paracervical block n=47, mean proxy=3.000, used SD=6.646, scale-only max SD=5.054, max at proxy=4.632
+Afterwards Akers 2017 Sham block n=48, mean proxy=2.900, used SD=5.656, scale-only max SD=5.053, max at proxy=4.586
+Afterwards Dogan 2017 Paracervical block range 3.0..4.0, used SD=0.100, min SD=0.155 (literal range)
+From medians alone (not using intervals or other data), insertion mean difference could range from -6.984 to +2.702.
+
+Tenaculum placement
+ Mody 2012   MD=-1.0200 SE=0.5405
+ Cirik 2013  MD=-3.1023 SE=0.3325
+ Karasu 2017 MD=-0.1500 SE=0.2450
+ Akers 2017  MD=-3.6500 SE=0.9756
+ Berens 2017 MD=-0.6000 SE=0.6931
+ Khedr 2024  MD=-2.9500 SE=0.1471
+ reported input                 k=6: MD=-1.870 tau2=1.8983 Wald [-3.050,-0.690] mHK [-3.418,-0.322] new-study [-6.045,+2.305]
+ omit Akers                     k=5: MD=-1.612 tau2=1.8228 Wald [-2.852,-0.372] mHK [-3.369,+0.145] new-study [-6.357,+3.133]
+ sham/placebo only, omit Akers  k=2: MD=-2.975 tau2=0.0000 Wald [-3.239,-2.711] mHK [-4.684,-1.266] new-study [+nan,+nan]
+ Omit Akers plus leave-one-out sensitivity: mean range -2.030, -1.229; largest mHK upper endpoint +0.952
+
+Uterine sounding
+ Akers 2017  MD=-4.0500 SE=0.5740
+ Mody 2018   MD=-1.8422 SE=0.7419
+ Khedr 2024  MD=-1.9800 SE=0.1422
+ reported input                 k=3: MD=-2.603 tau2=1.1970 Wald [-3.973,-1.234] mHK [-5.626,+0.419] new-study [-19.123,+13.916]
+ omit Akers                     k=2: MD=-1.975 tau2=0.0000 Wald [-2.249,-1.701] mHK [-3.750,-0.200] new-study [+nan,+nan]
+
+IUD insertion
+ Mody 2012   MD=-1.5200 SE=0.8867
+ Cirik 2013  MD=-3.5326 SE=0.3034
+ Karasu 2017 MD=-1.2850 SE=0.3397
+ Akers 2017  MD=-4.1500 SE=1.0518
+ Dogan 2017  MD=-0.6800 SE=0.3218
+ Berens 2017 MD=-1.0000 SE=0.7925
+ Mody 2018   MD=-2.1000 SE=0.8537
+ Khedr 2024  MD=-1.6500 SE=0.1424
+ reported input                 k=8: MD=-1.904 tau2=1.0457 Wald [-2.723,-1.084] mHK [-2.893,-0.915] new-study [-4.607,+0.799]
+ omit Akers                     k=7: MD=-1.709 tau2=0.8730 Wald [-2.503,-0.914] mHK [-2.701,-0.717] new-study [-4.327,+0.909]
+ sham/placebo only, omit Akers  k=3: MD=-2.452 tau2=1.0160 Wald [-3.706,-1.197] mHK [-5.206,+0.302] new-study [-17.624,+12.720]
+ Omit Akers plus leave-one-out sensitivity: mean range -1.922, -1.322; largest mHK upper endpoint -0.456
+ Omit Akers, effect directions 7/7 favor intervention; sign test 0.01562.
+
+Afterwards
+ Mody 2012   MD=+0.1100 SE=0.6286
+ Cirik 2013  MD=-2.6598 SE=0.2774
+ Akers 2017  MD=-2.4000 SE=0.8553
+ Dogan 2017  MD=-0.8100 SE=0.1776
+ Mody 2018   MD=-1.5716 SE=0.5647
+ Khedr 2024  MD=-1.1000 SE=0.1026
+ reported input                 k=6: MD=-1.383 tau2=0.7641 Wald [-2.170,-0.595] mHK [-2.426,-0.339] new-study [-4.059,+1.293]
+ omit Akers                     k=5: MD=-1.258 tau2=0.8122 Wald [-2.114,-0.401] mHK [-2.488,-0.027] new-study [-4.454,+1.939]
+ omit Akers and Dogan post      k=4: MD=-1.374 tau2=1.0595 Wald [-2.465,-0.283] mHK [-3.165,+0.418] new-study [-6.421,+3.674]
+ sham/placebo only, omit Akers  k=3: MD=-1.771 tau2=0.6466 Wald [-2.759,-0.784] mHK [-3.939,+0.397] new-study [-13.828,+10.286]
+ Omit Akers plus leave-one-out sensitivity: mean range -1.509, -0.966; largest mHK upper endpoint +0.600
+
