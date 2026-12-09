@@ -1,0 +1,186 @@
+#define G5_LIBRARY
+#define main earlier_main
+#include "cover.cpp"
+#undef main
+#include <sstream>
+#include <cstdint>
+#include <set>
+#include <random>
+
+int mod3(int x){return (x%3+3)%3;}
+struct Trit {
+ uint64_t one=0,two=0;
+ void set(int j,int value){if(value==1)one|=1ULL<<j;else if(value==2)two|=1ULL<<j;}
+ Trit neg()const{return {two,one};}
+ Trit operator+(Trit b)const{
+  uint64_t z0=~(one|two),w0=~(b.one|b.two);
+  return {(one&w0)|(z0&b.one)|(two&b.two),(two&w0)|(z0&b.two)|(one&b.one)};
+ }
+};
+struct Relation {Trit coeff,logs;};
+
+
+int main(int argc,char**argv){
+ int stride=argc>1?stoi(argv[1]):4591;
+ int maxrows=argc>2?stoi(argv[2]):420;
+ assert(stride%5);
+ Ext e(1);int zet=2;while(k.power(zet,3)!=1)zet++;
+ array<int,25> log{};for(int i=1;i<25;i++){int a=k.power(i,8);log[i]=a==1?0:a==zet?1:2;}
+ const auto pts=points(e);
+ using Box=array<unsigned char,36>;
+ using Padded=array<unsigned char,48>;
+ vector<Box> low(625),hi(15625);
+ for(int j=0;j<36;j++){
+  auto [x,y]=pts[j];
+  if(pts[j]==O){for(int z=0;z<15625;z++)hi[z][j]=k.N[z/625];continue;}
+  int x2=k.M[x][x],xy=k.M[x][y];
+  for(int z=0;z<625;z++)low[z][j]=k.A[z%25][k.M[z/25][x]];
+  for(int z=0;z<15625;z++)hi[z][j]=k.A[k.M[z%25][y]][k.A[k.M[z/25%25][x2]][k.M[z/625][xy]]];
+ }
+ using Seed=array<int,5>;
+ struct Frame { Seed places; array<Seed,5> inverse; };
+ vector<Frame> frames;
+ constexpr unsigned attempts=10000;
+ mt19937 rng((unsigned)stride);
+ set<Seed> frames_seen;
+ for(unsigned step=0;step<attempts;step++){
+  Seed ix;
+  for(int &i:ix)i=int(rng()%36);
+  std::sort(ix.begin(),ix.end());
+  if(std::adjacent_find(ix.begin(),ix.end())!=ix.end()||!frames_seen.insert(ix).second)continue;
+  int mm[5][10]{};
+  for(int j=0;j<5;j++){
+   auto [x,y]=pts[ix[j]];
+   mm[j][5+j]=1;
+   if(pts[ix[j]]==O){mm[j][4]=k.N[1];continue;}
+   mm[j][0]=1;mm[j][1]=x;mm[j][2]=y;mm[j][3]=k.M[x][x];mm[j][4]=k.M[x][y];
+  }
+  bool ok=true;
+  for(int u=0;u<5;u++){
+   int p=u;
+   while(p<5&&!mm[p][u])p++;
+   if(p==5){ok=false;break;}
+   for(int j=0;j<10;j++)swap(mm[p][j],mm[u][j]);
+   int v=k.inv[mm[u][u]];
+   for(int &x:mm[u])x=k.M[x][v];
+   for(int j=0;j<5;j++)if(j!=u){
+    int v=k.N[mm[j][u]];
+    for(int q=0;q<10;q++)mm[j][q]=k.A[mm[j][q]][k.M[v][mm[u][q]]];
+   }
+  }
+  if(!ok)continue;
+  Frame frame;frame.places=ix;
+  for(int i=0;i<5;i++)for(int j=0;j<5;j++){assert(mm[i][j]==int(i==j));frame.inverse[i][j]=mm[i][j+5];}
+  frames.push_back(frame);
+ }
+ using Co=array<int,10>;
+ vector<Co> records;string line;
+ while(getline(cin,line)){
+  auto at=line.find("; ");
+  if(at==string::npos)continue;
+  stringstream in(line.substr(at+2));string tag;int n;
+  in>>tag>>tag>>n>>tag;
+  Co f;for(int i=0;i<6;i++)in>>f[i];in>>tag;for(int i=6;i<10;i++)in>>f[i];
+  assert(in&&n==58);records.push_back(f);
+ }
+ #pragma omp parallel for schedule(dynamic,1)
+ for(int z=0;z<(int)records.size();z++){
+  auto f=records[z];vector<int> split;
+  int w[36],neg[36];
+  for(int i=0;i<36;i++){
+   int d=f[5];auto [x,y]=pts[i];
+   if(pts[i]!=O){
+    int g=f[9];
+    for(int h=4;h>=0;h--)d=k.A[k.M[d][x]][f[h]];
+    for(int h=8;h>=6;h--)g=k.A[k.M[g][x]][f[h]];
+    d=k.A[d][k.M[g][y]];
+   }
+   w[i]=k.root[d];neg[i]=w[i]<0?-1:k.N[w[i]];
+   if(w[i]>0)split.push_back(i);
+  }
+  const int L=split.size();assert(L>=24&&L<=29);
+  // Compare low values with the two roots minus the high part. Padding
+  // never matches the 255 sentinel. Separately compute g only for a hit.
+  vector<Padded> needsP(15625),needsN(15625);
+  vector<unsigned char> init(15625);
+  vector<Relation> rows;set<pair<uint64_t,uint64_t>> seen;
+  for(const auto &frame:frames){
+   if((int)rows.size()>=maxrows)break;
+   if(any_of(frame.places.begin(),frame.places.end(),[&](int o){return w[o]<0;}))continue;
+   Seed g{};
+   int hop[5][5][2];
+   for(int j=0;j<5;j++)for(int q=0;q<5;q++){
+    auto t=k.M[frame.inverse[q][j]][w[frame.places[j]]];
+    g[q]=k.A[g[q]][t];
+    hop[j][q][1]=k.A[t][t];
+    hop[j][q][0]=k.N[hop[j][q][1]];
+   }
+   for(unsigned j=0;j<32&&(int)rows.size()<maxrows;j++){
+    if(j){int f=__builtin_ctz(j),gray=j^(j>>1);
+      for(int q=0;q<5;q++)g[q]=k.A[g[q]][hop[f][q][1-((gray>>f)&1)]];
+    }
+    int h=g[2]+25*g[3]+625*g[4],ell=g[0]+25*g[1];
+    auto &a=low[ell],&b=hi[h];
+    auto &pp=needsP[h],&nn=needsN[h];
+    if(!init[h]){
+     init[h]=1;
+     for(int i=0;i<36;i++){
+      int c=k.N[b[i]];
+      pp[i]=w[i]<0?255:k.A[w[i]][c];
+      nn[i]=neg[i]<0?255:k.A[neg[i]][c];
+     }
+    }
+    int zeros=0;
+    #pragma omp simd reduction(+:zeros)
+    for(int i=0;i<36;i++)zeros+=(a[i]==pp[i])|(a[i]==nn[i]);
+    if(zeros!=10)continue;
+    Box gv;
+    int independent_zero=0;
+    for(int i=0;i<36;i++){
+     gv[i]=k.A[a[i]][b[i]];
+     auto [x,y]=pts[i];
+     int scalar=k.N[g[4]];
+     if(pts[i]!=O){
+      const auto linear=k.A[g[0]][k.M[x][g[1]]];
+      const auto quadratic=k.M[k.M[x][x]][g[3]];
+      const auto yy=k.M[y][k.A[g[2]][k.M[x][g[4]]]];
+      scalar=k.A[k.A[linear][quadratic]][yy];
+     }
+     assert(gv[i]==scalar);
+     independent_zero+=scalar==w[i]||scalar==neg[i];
+    }
+    assert(independent_zero==10);
+    Relation r;
+    for(int i=0;i<L;i++){
+     int q=split[i],num=k.A[gv[q]][w[q]],den=k.A[gv[q]][neg[q]];
+     if(!num)r.coeff.set(i,1);
+     else if(!den)r.coeff.set(i,2);
+     else r.logs.set(i,mod3(log[num]-log[den]));
+    }
+    auto p=make_pair(r.coeff.one,r.coeff.two);
+    if((p.first||p.second)&&seen.insert(min(p,make_pair(p.second,p.first))).second)rows.push_back(r);
+   }
+  }
+  int survivors=0,minrank=L;
+  for(int branch=0;branch<L;branch++){
+   uint64_t forbidden=1ULL<<branch;
+   bool found=false;
+   for(int u=0;u<L;u++) if(u!=branch)
+    for(int v=u+1;v<L;v++) if(v!=branch)
+     for(int a=1;a<=2;a++) for(int b=1;b<=2;b++){
+      bool ok=true;
+      for(const auto &r:rows){
+       if((r.coeff.one|r.coeff.two)&forbidden)continue;
+       auto get=[](const Trit& t,int j){return int((t.one>>j)&1)+2*int((t.two>>j)&1);};
+       if(mod3(a*get(r.coeff,u)+b*get(r.coeff,v))!=get(r.logs,branch)){ok=false;break;}
+      }
+      found|=ok;
+     }
+   survivors+=found;
+  }
+  #pragma omp critical
+  {
+   cout<<"candidate "<<z<<" relations "<<rows.size()<<" branches "<<L<<" min-consistent-rank "<<minrank<<" survivors "<<survivors<<endl;
+  }
+ }
+}

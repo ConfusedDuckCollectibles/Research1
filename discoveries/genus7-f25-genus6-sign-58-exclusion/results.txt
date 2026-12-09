@@ -1,0 +1,75 @@
+{
+  "0": {
+    "choices": 59204051,
+    "complete": true,
+    "geometry_sha256": "0c915e5436d546c5877c9528a62ac1cc2b9b6a70b9c8a243c886e4b35661d64d",
+    "keys_wire_sha256": "82fe5b54dc395dbda673c48738be6ad7b703bbcbe78631ee7073437fab4c0a28",
+    "match": 4286116,
+    "orbits_in_shard": 2041519,
+    "pass2": 12973972,
+    "phase_sha256": "3b68c92e0c7892f3410f1eb9b58b046f58cadc05b1bf809c63d545ff4eb9ac0d",
+    "raw": 38931558,
+    "smooth": 38925804
+  },
+  "2": {
+    "choices": 37298352,
+    "complete": true,
+    "geometry_sha256": "816b9eeb8f3bff4b422d531a03aeee550d468516e618a149b1995ed7b224a105",
+    "keys_wire_sha256": "e6d58a1338070e9ce0818473d0b37c672fb2cfe102758ac697b84a3732900905",
+    "match": 2778930,
+    "orbits_in_shard": 1332084,
+    "pass2": 8433504,
+    "phase_sha256": "4592c7efdaa9a7505ff206702739de6a4829516c9a4e84e406b745aa2e85c1fe",
+    "raw": 27199742,
+    "smooth": 25308434
+  },
+  "4": {
+    "choices": 3225096,
+    "complete": true,
+    "geometry_sha256": "8ef3d065e97f5fc80e723446a28b5553ffda04bf2f4fe8b6f63224b646bb1adf",
+    "keys_wire_sha256": "58f9d088a135a043584dee6b1ad24a4a8b09fa83c442c25bfdae16837dea572e",
+    "match": 252312,
+    "orbits_in_shard": 119448,
+    "pass2": 765956,
+    "phase_sha256": "09c6dcbfd43d3ada9acf2b09020830263ea56b3af8f9f81e67a21c3a84198d5d",
+    "raw": 2648608,
+    "smooth": 2295534
+  },
+  "6": {
+    "choices": 91520,
+    "complete": true,
+    "geometry_sha256": "b27ef7e19fc71a6e917d1b450ba6a66621c1b1fee52a7eb4eebdd74000e22ab9",
+    "keys_wire_sha256": "25613eae45a64c9adbcccc5e2cccbc6ab9620ccf0b6eaa255e9ac74b8636fa58",
+    "match": 7933,
+    "orbits_in_shard": 3520,
+    "pass2": 23446,
+    "phase_sha256": "3f153e5c9d412c63852c490643cd24bdc0e0d802686df8b94763921d1e2473d9",
+    "raw": 87735,
+    "smooth": 71545
+  },
+  "8": {
+    "complete": true,
+    "keys_sha256": "7c51b6132647687fe452c2a3e53c39d7b06785051847c15bbdf326aecb1e2734",
+    "places_each": 27950,
+    "proof": {
+      "brute-B": "54fb12dbf51ec7b32e5409b8c5c914f5118561a6191ffc29a91a233b26333cd7",
+      "interpolate-A": "3e5f893c0fd8fb8a294187760cf808161c3440de5cfcf7089d7b0c54bdafc875",
+      "interpolate-B": "07b1b106febffd971ec4929f41e13e109422df41367c31193a972155781a9f2e",
+      "reference-B": "c435de08fafdfc4e7abcd2e35edcfc4dde397a70062dea2249b58e0dfe305a72"
+    },
+    "sections": 1118
+  },
+  "10": {
+    "complete": true,
+    "keys_sha256": "f19c6ba762c0431b84d692f24127c4c0fe18fc151a913763cb65c692ead29123",
+    "places_each": 3792,
+    "proof": {
+      "brute-B": "fcdbce5cdd62f53c666db7951a61c5d08a0de9405303295a377d53c05ced5f39",
+      "interpolate-A": "4ba3d8e306223a2d557cbca77aa4ce8870c2b7c74003567dd9381f0d35451171",
+      "interpolate-B": "8108dd17b2f1e1368d06f90a55b09906e81f435a08c65c936e7d5074b7c2cafd",
+      "reference-B": "86c98c2d9a62984de445904e7bfe0838e26cd0ab277ee238a6c94ecc3a84f8e9"
+    },
+    "sections": 158
+  }
+}
+Entire 58-point sign-cover case complete: True

@@ -1,0 +1,16 @@
+Field 1 using high58-two.cpp, ranks 256 to 264
+./two-f1/0256-0264
+z 2 tasks 8 frames 42 raw 33840 smooth 31860
+z 0 tasks 8 frames 42 raw 57696 smooth 57684
+Field 2 using high58-pairs-two-tight.cpp, ranks 256 to 264
+./two-f2/0256-0264
+z 2 tasks 8 frames 38 raw 35048 smooth 32898
+z 0 tasks 8 frames 38 raw 52566 smooth 52560
+ad1db81de6d6495128d1f24f5e67d858c4f5291231bb9f57889cb7ed813831e6  low-0-first.keys
+794241404716ee38fb895d89fd9a0b4e43b725301068593c92eb70e484e2ff8e  low-0-second.keys
+0256-0264 57684 19422 6384 1064 {'interpolate-A': 0, 'interpolate-B': 0, 'brute-B': 0, 'reference-B': 0}
+0 {'matching_pieces': 2, 'cap32_any': 133, 'cap32_method_calls': 195, 'cap64_any': 2, 'cap64_method_calls': 3, 'shards': 1, 'candidate_sections': 1064, 'proposed_places_per_method': 30856}
+fa55523f13f2352dee814a95b36e83abcc3b7633edb4acda164ca7dba170dda4  low-2-first.keys
+223748041c208ded1214b65422d62859da0ee6b947277840423556029562ae72  low-2-second.keys
+0256-0264 31860 10764 3558 593 {'interpolate-A': 0, 'interpolate-B': 0, 'brute-B': 0, 'reference-B': 0}
+2 {'matching_pieces': 1, 'cap32_any': 61, 'cap32_method_calls': 90, 'cap64_any': 0, 'cap64_method_calls': 0, 'shards': 1, 'candidate_sections': 593, 'proposed_places_per_method': 16604}
