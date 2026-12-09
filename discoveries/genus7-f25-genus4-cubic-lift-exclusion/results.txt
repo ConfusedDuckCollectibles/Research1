@@ -1,0 +1,5 @@
+N1_D,sections,split_degree_three_places,rational_branch_orientations,survivors
+50,29556,77585184,0,0
+53,6912,18155916,0,0
+56,792,2072034,9999288,0
+59,18,47034,263088,0

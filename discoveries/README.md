@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [No cubic lift for the genus-four sign-cover branch](genus7-f25-genus4-cubic-lift-exclusion/): exact cubic-residue checks exclude all proposed lifts across the 37,278 sections in the sign-cover census; the overall 84–86 bound is unchanged.
+
 - [How the time window changes a net-zero climate simulation](ukesm-zero-emissions-window/): south of 45°S contributes 52% of the long-run warming in the public +5 °C realization, but opposing trends largely cancel in the first 50 years.
 
 - [How much does follow-up matter for the vitamin D trial’s school-age height result?](vidi-vitamin-d-height-followup/): small differences among unmeasured children erase the observed height gap; a separate follow-up percentage does not match its printed counts.
