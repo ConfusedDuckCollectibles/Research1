@@ -1,0 +1,18 @@
+raw sections under one B per orbit 238686
+smooth sections under one B per orbit 238686 section orbits 104239
+exact real polynomials 261818
+arithmetic rows 447915
+arithmetic low-degree profiles 9117 degree-two keys 243
+tested complete profiles 78556 passed 25892
+distinct matching profiles 844
+rational simple-place distribution [(0, 25892)]
+full profile matches 25892 orbit representatives 11441
+direct Horner recheck 11441 representatives
+direct degree-two filter agrees on all sections
+matched orbit list sha256 cf28c9c6e7ec636693a4d3bc9a78918934201bf3b7cf2ba11994705ed33a5f78
+ray cap 170: orbit rows 11441, proposed total places 366112, surviving lifts 0
+canonical relation-results sha256 869840671d4932828e2646731281b6cb74c3fce1afbc66d6e0289fd00ba4d42d
+scalar replay agrees on all 192 spaced representatives at cap 170
+ray cap 125: orbit rows 11441, proposed total places 366112, surviving lifts 0
+canonical relation-results sha256 feb59e4ff6e1fc1587ea00b532c4bfb6baf824c200e01b67a1218a295edb3a40
+scalar replay agrees on all 192 spaced representatives at cap 125

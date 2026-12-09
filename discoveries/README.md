@@ -2,6 +2,7 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Ruled out 64 points on the genus-six sign cover](genus7-f25-genus6-sign-64-exclusion/): the final rational-branch subcase fails all exact cubic-lift tests, reducing the possible sign-cover counts to 52, 55, 58, or 61. The unrestricted genus-seven maximum remains open.
 - [Checked the rotation evidence for dwarf-planet candidate 2026 ED138](ogle-ed138-rotation-window/): the candidate periods are separated by a sidereal-day alias, and the global signal does not hold under noise models that allow extra scatter.
 - [Traced an ATTAIN-J appendix row to a different measure](attain-j-appendix-kg-row/): all four arm estimates and confidence limits in a secondary kilogram row match quality-of-life scores. The primary percent-change result agrees with the trial registry.
 - [Ruled out two rational branches on the 64-point sign cover](genus7-f25-genus6-sign-64-two-branch-exclusion/): in the maximal-elliptic genus-six branch, a 64-point sign cover now requires zero rational simple branch places. The 64-point case as a whole remains open.
