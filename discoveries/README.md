@@ -2,6 +2,7 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Checked Webb’s roll and sensitivity on HD 181327](hd181327-roll-detection-limits/): a sky source at the candidate radius shifts only 0.56 detector pixels between rolls, and a nominal two-Jupiter-mass model is not ruled out at all angles.
 - [Checked VENTURE-Oral’s post-treatment follow-up](venture-oral-week19-selection/): higher-dose returners regained weight after stopping, and only 12 of 40 assigned the highest dose were represented at week 19. The 13-week comparison is unchanged.
 - [Narrowed the 61-point genus-six sign-cover case](genus7-f25-genus6-sign-61-branch-cap/): only one or three rational simple branch places remain in the maximal-elliptic candidate; the point count itself remains open.
 - [Ruled out 64 points on the genus-six sign cover](genus7-f25-genus6-sign-64-exclusion/): the final rational-branch subcase fails all exact cubic-lift tests, reducing the possible sign-cover counts to 52, 55, 58, or 61. The unrestricted genus-seven maximum remains open.

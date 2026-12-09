@@ -1,0 +1,13 @@
+MAST association interval UTC: 2023-09-04T07:25:29+00:00 to 2023-09-04T18:06:38+00:00
+Gaia inverse-parallax distance: 47.7769 pc; proper motion norm 85.7321 mas/yr
+MIRI target exposure UTC: 2023-09-04 07:34:01.611 2023-09-04 10:05:38.627
+FITS PA_V3 difference 7.008067 deg; ROLL_REF difference 6.999984 deg
+S1 separation 0.506253 arcsec; geometric roll chord 0.061812 arcsec = 0.562 pixels, 0.172 nominal FWHM
+Geometric roll for one nominal FWHM at this separation: 41.655 degrees
+Star moves 0.2572 arcsec in 3 years ignoring parallax; max annual parallax difference 0.0419 arcsec
+S1 sky-projected radius 24.187 au; in the adopted coplanar disk geometry 27.806 au
+Model-curve horizontal levels from plot (uJy): 19.000, 27.000, 96.000, 220.000
+At 0.506253 arcsec: best 33.207 uJy; worst 82.413 uJy
+At 1.308164 arcsec: best 10.920 uJy; worst 38.836 uJy
+At 1.300000 arcsec: best 10.931 uJy; worst 38.861 uJy
+Coplanar 61–64 au range 1.105714–1.339560 arcsec: best 10.765–11.522 uJy, worst 38.643–41.468 uJy
