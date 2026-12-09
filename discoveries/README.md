@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Checked the slower Ross 458c pattern against Webb visit offsets](ross458-visit-robustness/): the 4.2–4.6 μm result still improves held-out predictions after allowing the shorter pattern to change by visit.
+
 - [Put the TAILORx AI chemotherapy estimates on a common age mix](tailorx-ctx-sensitivity/): the positive five-year difference remains imprecise, and excluded participants’ scores and outcomes are not reported together.
 
 - [Tested the suspect redshift slice in the DESI gas measurement](lrg-redshift-amplitude/): replacing its southern-sky profile or dropping the slice changes the fitted amplitude too little to close the central gap.
