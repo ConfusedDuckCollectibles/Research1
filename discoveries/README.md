@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Checked whether the TOI-1130 b atmosphere numbers describe one mixture](toi1130b-composition-closure/): the printed mass fractions imply a mean molecular weight below the reported central value, even with the most favorable helium assumption.
+
 - [Bounded how much a viewing-angle error can hide WaOph 6's spiral winding](waoph6-projection-winding-bound/): the published profiled geometries cannot erase the expected 8.32-degree twist in a planar logarithmic-spiral model.
 
 - [Rechecked the early-stopped INSIST-IT stroke trial](insist-it-interim-safety/): a six-cutoff exact benchmark weakens the nominal recovery result; the public interim details do not identify later outcomes, and unobserved bleeding assessments allow either direction.
