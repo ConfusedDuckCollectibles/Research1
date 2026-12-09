@@ -1,0 +1,17 @@
+Joint phase fit H_I,H_V,beta: 2.22347 3.15393 0.13414
+I epochs 91 span 4873.954 d; alias separation 1.00268625 cycles/d
+Difference from sidereal alias 0.00005166; from solar alias 0.00268625; 1/span 0.00020517
+Normalized weighted window (solar, sidereal, measured separation): 0.7491 0.8326 0.8670
+Reported periods, light-time=False: delta chi² 40.8754, 43.8657; subspace correlations 0.8878, 0.8460
+Leave-one-night short alias stronger 83 of 85; long-minus-short delta-chi² range -10.1299 to +3.4825
+I-band null chi²/dof 229.0967/89; scan 0.2 to 4 cycles/d at 111127 frequencies
+Scan max 4 cycles/d: best period 0.2525457 d; maximum delta chi² 50.0517
+quoted Gaussian errors: 0 of 499 null maxima at least observed; p=0.0020
+Gaussian with unknown common scale: 141 of 499 null maxima at least observed; p=0.2840
+night-block residual sign flips: 195 of 499 null maxima at least observed; p=0.3920
+Scan max 2 cycles/d: best period 0.5406619 d; maximum delta chi² 43.4431
+quoted Gaussian errors: 0 of 499 null maxima at least observed; p=0.0020
+Gaussian with unknown common scale: 245 of 499 null maxima at least observed; p=0.4920
+night-block residual sign flips: 312 of 499 null maxima at least observed; p=0.6260
+Reported periods, light-time=True: delta chi² 40.8339, 43.8476; subspace correlations 0.8867, 0.8429
+Leave-one-night short alias stronger 83 of 85; long-minus-short delta-chi² range -10.0630 to +3.8638
