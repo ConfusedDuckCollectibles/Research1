@@ -1,0 +1,16 @@
+At least six rational branch places
+raw sections under one B per orbit 290
+smooth sections under one B per orbit 4 section orbits 2
+Exactly four rational branch places
+raw sections under one B per orbit 6344
+smooth sections under one B per orbit 6052 section orbits 2752
+exact real polynomials 65675
+arithmetic rows 50144
+arithmetic low-degree profiles 350 degree-two keys 54
+tested complete profiles 6056 passed 632
+distinct matching profiles 131
+rational simple-place distribution [(4, 632)]
+full profile matches 632 orbit representatives 304
+direct Horner recheck 304 representatives
+ray cap 190 section orbits 304 total-place choices 9120 surviving lifts 0
+ray cap 260 section orbits 304 total-place choices 9120 surviving lifts 0

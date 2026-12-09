@@ -2,6 +2,7 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Bounded rational branching on the 64-point sign cover](genus7-f25-genus6-sign-64-branch-cap/): in the maximal-elliptic genus-six branch, any 64-point sign cover must have zero or two rational branch places. The point count and the unrestricted maximum remain open.
 - [Stress-tested Euclid’s faint-lens centre veto](euclid-faint-lens-centre-veto/): 23 earlier known systems could sit inside a nominal cutout while passing the five-arcsecond centre exclusion; overlap with the new catalogue is unverified.
 - [Checked the size of the EMPAVR remodeling result](empavr-remodeling-effect-contrast/): the new CT trial did not establish a different effect from earlier imaging studies, and its symptom interval excludes a five-point average improvement.
 - [Ruled out 67 points on the genus-six sign cover](genus7-f25-genus6-sign-67-exclusion/): two exact censuses and cubic reciprocity tests cap this maximal-elliptic branch at 64 sign-cover points. The unrestricted maximum remains open.
