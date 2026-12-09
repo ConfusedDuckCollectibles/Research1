@@ -2,6 +2,7 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Ruled out 70 points on the genus-six sign cover](genus7-f25-genus6-sign-70-exclusion/): a complete high-point census and cubic residue tests cap this maximal-elliptic branch at 67 sign-cover points. The unrestricted problem remains open.
 - [Arithmetic checks on Arctic snow-depth validation](arctic-snow-depth-error-identities/): several published error summaries cannot come from the same matchups, and lower mean thickness bias coexists with higher centered error.
 - [Caregiver treatment guesses in a small randomized ADHD study](adhd-stimulation-masking-guesses/): the sham-guess gap stays positive under every missing-response completion, but cannot establish compromised masking or bias in the symptom ratings.
 - [Exact maximum for genus-seven cyclic cubic elliptic covers over F25](genus7-f25-cyclic-elliptic-cover-maximum/): 84 points are attained, and an exhaustive census across all eligible elliptic bases rules out every higher count in this family.

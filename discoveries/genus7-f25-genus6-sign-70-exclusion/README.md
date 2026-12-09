@@ -1,0 +1,29 @@
+# Excluding a 70-point genus-six sign cover in the 86-point problem
+
+In the maximal-elliptic candidate for an 86-point genus-seven curve over F25, suppose the quadratic sign cover has genus six. We rule out **70** rational points on that sign cover, cutting its remaining counts to **52, 55, 58, 61, 64, or 67**. Equivalently, the original cubic has at most five unramified rational 3-cycle fibers in this branch. The other sign-cover cases are not settled here; the unrestricted maximum remains **84–86**.
+
+The setup and shifted Weil polynomials are in the [cubic-cover reduction](../genus7-f25-86-cubic-cover/). The maximal elliptic base is `E: y²=x³+1`, with 36 rational points. A genus-six sign cover `D/E` has simple branch degree ten, and the cubic has one rational total branch place (split in D). In the rational base fibers compare the sign count to the cubic count minus one. The difference is three at an unramified 3-cycle, two at the total branch place, zero otherwise. Hence `N₁(D)=52+3u`, where u counts rational 3-cycles; `N₁(D)≤72`. The case `N₁(D)=70` means `u=6`.
+
+## 1. Census of sign covers
+
+The double cover `D/E` is determined by a scale and a section of L² with reduced zero divisor, where L has degree five. Since `E(F25)=E[6]`, multiplication by five on `E(F25)` is a bijection. Translation therefore brings every degree-five line-bundle class to `5O`. Use the pole-order basis of `H⁰(10O)` to write the section as `f=A(x)+yB(x)` with `deg A≤5, deg B≤3`. At O its framed value is the coefficient of x⁵.
+
+At a rational place each nonsquare loses two points and each zero loses one relative to two. Thus `N₁(D)≥70` requires losing at most two points over all 36 places. For nonzero B, normalize its leading coefficient to 1 or a fixed nonsquare by multiplication of f by a square scalar. This gives 32,552 nonzero choices of B; also keep `B=0`. For each choice, select six distinct rational x with two points above them; for nonzero B, select only x where `B(x)≠0`. There are sixteen paired x values and at most three roots of a nonzero B, so this selection is always possible. Six values of `A(x)` determine A by interpolation. Enumerate these six values, discarding partial choices with more than two losses, then evaluate the remaining rational points and infinity before testing smoothness. This covers both twists, because normalization uses only square scaling.
+
+At O a zero is simple precisely when the coefficient of x⁵ vanishes and that of x³y does not. In the finite chart factor out `d=gcd(A,B)`. For reduced zeros the common factor d must be squarefree, disjoint from the ramification of the x-map, and disjoint from the remaining norm. The primitive norm `(A/d)²−(x³+1)(B/d)²` must be squarefree. For a nonbranch x the common factor vanishes simultaneously and simply at both points; the primitive part can vanish at at most one. At an x-branch point a primitive norm zero corresponds to one zero of the same order on E. These tests detect exactly the reduced section divisors.
+
+There are **276** normalized reduced sections with 70 points. The replay repeats the complete restricted search in two field representations, reversing the order of interpolation nodes, and compares the entire sets after field conversion and renormalization. Sections are not isomorphism classes.
+
+## 2. Arithmetic screen
+
+The real sign polynomial is `xG(x)` in the shifted variable `x=10+T`. Here G is monic of degree five with roots in [0,20], root sum 16, and `G ≡ x²(x³−10x²+29x−25) mod 3`. The script enumerates integer coefficients using elementary-symmetric bounds with exact derivative/Sturm checks. It tests simple branch patterns via reduction of the Prym numerator modulo 2 and simultaneous S₃ orbit counts through degree eight, using the [genus-four sieve](../genus7-f25-genus4-sign-cover-census/). For this step no reduced-resultant or polarization exclusion is necessary.
+
+The 3,848 real polynomial candidates yield 6,086 polynomial/branch rows and 1,280 low-degree profiles. Exhaustive point counting on the 276 sections over F25, F625 and F15625 gives just **six** surviving sections. All six have point counts (70,550,15670) and two rational simple branch places, with no simple places of degree two or three.
+
+## 3. No cubic lift
+
+For each remaining section, test necessary cubic residue relations on `w²=f`. The split places are exactly 34. The unknown total place is one of these; choose the Kummer exponent +1 on its chosen lift, since inversion negates all exponents and log values without changing their weight. Away from that place a hypothetical cubic lift has a log vector with exactly six nonzero entries on the other 33 split places.
+
+As in the [genus-five exclusion](../genus7-f25-genus5-cubic-lift-exclusion/), use `H=(g+w)/(g−w)` for sections g of `H⁰(5O)`. Keep g when `g²−f` has ten distinct rational zeros as a section of `H⁰(10O)`; then all zeros and poles of H are rational and the ones with `w≠0` have order one. At a simple sign branch point where both g and w vanish, their ratio in H is a unit. Skip relations where H is not a unit at the proposed total place. Weil reciprocity applied to the Kummer function gives the linear equations used in the replay; the coefficient at each split pair comes from the divisor of H and the right side is its residue log at the total place, up to the simultaneous sign convention. Solving the retained equations modulo three and checking all free assignments of weight at most six finds no solution of weight six for any of the **204** tested total-place choices. Two distinct relation schedules agree. There is no assertion that the sampled relations generate the full space; these are necessary conditions only.
+
+Run `bash replay.sh` with a C++20 compiler, OpenMP, Python 3 and curl. It retrieves a pinned field-arithmetic helper, rebuilds both searches and checks the result totals. The result is computer-assisted and not externally peer reviewed.

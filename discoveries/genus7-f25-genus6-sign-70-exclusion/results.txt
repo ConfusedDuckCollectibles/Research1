@@ -1,0 +1,5 @@
+smooth representatives at 70 : 276
+smooth representatives at 71 : 34
+smooth representatives at 72 : 144
+relation cap 420 : 6 sections, 204 possible branch positions, 0 lifts
+relation cap 520 : 6 sections, 204 possible branch positions, 0 lifts
