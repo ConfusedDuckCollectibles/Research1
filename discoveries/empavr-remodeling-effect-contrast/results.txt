@@ -1,0 +1,8 @@
+EMPAVR minus Empire_HF: -6.9700 [-15.9416, +2.0016], p=0.127837
+EMPAVR minus SUGAR_DM_HF: +0.1300 [-4.4320, +4.6920], p=0.955460
+Overlap of reported marginal mass intervals, descriptive: (0.8, 4.7)
+KCCQ approximate 90% interval: [-4.7792, +2.1192], symmetric post hoc TOST p=0.040047
+Empire comparison p under display rounding: 0.122853 to 0.132923
+KCCQ symmetric post hoc TOST p under display rounding: 0.039659 to 0.040438
+Illustrative 30% of observed placebo mass regression: 3.57 g/m² (not a tested ratio)
+Missing evaluable primary CT: 15/206 = 7.282%

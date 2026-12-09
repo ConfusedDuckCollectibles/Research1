@@ -2,6 +2,7 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Checked the size of the EMPAVR remodeling result](empavr-remodeling-effect-contrast/): the new CT trial did not establish a different effect from earlier imaging studies, and its symptom interval excludes a five-point average improvement.
 - [Ruled out 67 points on the genus-six sign cover](genus7-f25-genus6-sign-67-exclusion/): two exact censuses and cubic reciprocity tests cap this maximal-elliptic branch at 64 sign-cover points. The unrestricted maximum remains open.
 - [Audited CRISP precipitation uncertainty calibration](crisp-precipitation-calibration-audit/): the cited code reuses every calibration row during tuning, and two annual backups confirm that the classifier forces many intervals to zero width.
 - [PIFPAF-PFA duration-threshold sensitivity](pifpaf-duration-threshold-sensitivity/): the one-day recurrence signal survives a narrow five-outcome check, but including arrhythmia burden puts it on the significance boundary.

@@ -1,0 +1,13 @@
+{
+  "mass_reduction_g_m2": {
+    "EMPAVR": [2.03, -1.61, 5.67],
+    "Empire_HF": [9.0, 0.8, 17.2],
+    "SUGAR_DM_HF": [1.9, -0.8, 4.7]
+  },
+  "KCCQ_12_score_points": [-1.33, -5.44, 2.78],
+  "KCCQ_registry_meaningful_change_points": 5,
+  "EMPAVR_descriptive_placebo_reduction_g_m2": 11.9,
+  "EMPAVR_design_proportional_value": 0.30,
+  "EMPAVR_randomized": 206,
+  "EMPAVR_evaluable_CT": 191
+}
