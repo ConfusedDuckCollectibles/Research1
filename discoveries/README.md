@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [What drove the narrower glucose-range signal in a gestational diabetes trial?](gestational-diabetes-cgm-thresholds/): about four-fifths of the exploratory gain came from moving the lower cutoff; the published summaries cannot recover significance for that band alone.
+
 - [Four candidates for an 86-point genus-seven curve excluded](genus7-f25-86-four-types/): polarization and exact lattice checks rule out four shifted Weil-polynomial types over F25; the overall range remains 84–86.
 
 - [Can surviving moons explain Quaoar’s fossil spin?](quaoar-surviving-moons-budget/): an eccentric-orbit bound puts a prograde equatorial swarm below the required spin transfer for starts above a conditional 775 km crossover.

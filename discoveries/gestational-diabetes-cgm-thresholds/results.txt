@@ -1,0 +1,12 @@
+Observed 63 to <70 fractions (%) 2.80 4.97
+Adjusted 63 to <70 point contrast: -3.17 pp
+Compatible scaled band SE (95% half-width): [2.195, 4.790] pp
+Narrow and wide compatible 95% intervals: [-5.365, -0.975] [-7.960, +1.620]
+in63_140 observed point bounds with hypothetical missing endpoints: [-3.829, +10.433]
+  Including observed-mean rounding: [-3.922, +10.526]
+  Planning-scale +4.2 pp requires missing controls average <= 57.92% if missing treatment equals observed treatment.
+  If omitted participants in both arms average >=80%: [-0.753, +2.100]
+in70_140 observed point bounds with hypothetical missing endpoints: [-2.043, +12.220]
+  Including observed-mean rounding: [-2.135, +12.313]
+Small-for-gestational-age completed risk difference (pp): [-16.827, -2.564]
+Small-for-gestational-age completed Fisher p: [0.0063, 0.7075]

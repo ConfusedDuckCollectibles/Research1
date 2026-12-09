@@ -1,0 +1,14 @@
+{
+  "source": "10.1001/jamanetworkopen.2026.48022 Figure 1 and Tables 2-3",
+  "randomized": [52, 48],
+  "analysis": [50, 43],
+  "endpoints": {
+    "in63_140": {"means": [94.8, 94.4], "adjusted": [0.70, -1.22, 2.62]},
+    "in70_140": {"means": [92.0, 89.4], "adjusted": [3.87, 0.42, 7.32]},
+    "under63": {"means": [1.44, 1.88], "adjusted": [-0.59, -1.96, 0.79]},
+    "under70": {"means": [4.24, 6.85], "adjusted": [-3.76, -7.32, -0.19]},
+    "over140": {"means": [3.7, 3.7], "adjusted": [-0.11, -1.82, 1.60]}
+  },
+  "small_for_gestational_age": [1, 4],
+  "planning_difference": 4.2
+}
