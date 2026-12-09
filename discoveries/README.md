@@ -2,6 +2,7 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Stress-tested missing outcomes in the mebufotenin trial](mebufotenin-day29-followup/): the day-29 response advantage survives worst-case missing outcomes, but the unadjusted mean difference can reverse and masking remains a separate issue.
 - [Rechecked Fentale’s methane pulse](fentale-methane-spline-units/): correcting a time-unit sensitivity reproduces the large, early release; correlated measurement errors widen its uncertainty.
 - [Rechecked Lp(a)HORIZON’s exposure and biomarker contrasts](lpa-horizon-exposure-contrast/): unequal exposure explains why fewer restricted-window events need not mean a lower rate; the year-one biomarker contrast is ratio-based.
 - [Ruled out the 61-point genus-six sign cover](genus7-f25-genus6-sign-61-exclusion/): two complete checks eliminate the last branch pattern in type A; the unrestricted genus-seven maximum remains open.
