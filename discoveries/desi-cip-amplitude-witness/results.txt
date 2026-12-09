@@ -1,0 +1,12 @@
+polynomial (ascending powers) [ 1.00986768e+02 -1.07482821e+00  8.37043083e-02]
+independent polynomial [ 1.00986566e+02 -1.07483351e+00  8.37050892e-02]
+unrestricted witness chi2 97.21680413454989
+calibration multiplier 1.247437403098294
+upper chi2 on the path, all A >=500: 100.98676827417313 raw delta vs best found: 3.769964139623241 calibrated delta: 2.4227003141006467
+A=       500, chi2=97.5644819
+A=      1000, chi2=98.2502473
+A=      2000, chi2=99.3621633
+A=      2690, chi2=99.7299960
+A=      3500, chi2=99.9956444
+A=     10000, chi2=100.6208322
+A=   1000000, chi2=100.9830074
