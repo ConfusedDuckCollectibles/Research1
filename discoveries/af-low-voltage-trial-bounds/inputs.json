@@ -1,0 +1,17 @@
+{
+  "coast": {
+    "source": "10.1001/jama.2026.24331 main text, Tables 2 and 3",
+    "all": [[124,251],[146,254]],
+    "detected": [[68,138],[90,130]],
+    "not_detected": [[56,113],[51,113]],
+    "randomized": [253,255]
+  },
+  "ideal": {
+    "source": "10.1001/jama.2026.17274 Table 2 and Primary Outcome",
+    "randomized": [102,107],
+    "one_drug_free": [64,34],
+    "one_or_two_drug_free": [69,40],
+    "serious_adverse_event": [10,8],
+    "primary_outcome_missing": [5,5]
+  }
+}

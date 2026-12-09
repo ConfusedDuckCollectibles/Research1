@@ -1,0 +1,18 @@
+COAST: controls unclassified on voltage, with documented recurrence: 11 5
+  Overall unadjusted observed count difference: -8.08 pp
+  LVA present recurrence difference (pp): -21.10 to -16.90
+  LVA absent recurrence difference (pp): +2.10 to +6.70
+  Present-minus-absent difference in risk differences (pp): -27.80 to -19.00
+  Illustrative crossover (%) if mixing those fixed subgroup contrasts: +11.05 to +24.11
+  Minimum recorded map-label flips to erase crude interaction: 21 (example: 0 intervention, 21 control)
+  Witness LVA-positive counts (events, nonevents): (68, 70) (90, 67)
+  Witness crude interaction: +0.12 pp
+  LVA present, including all randomized (pp): -22.02 to -15.69
+  LVA absent, including all randomized (pp): +0.80 to +7.93
+  Interaction, including all randomized (pp): -29.03 to -17.66
+IDEAL: observational definitions applied to randomized arms
+  One-procedure drug-free success advantage: +30.97 pp
+  Up-to-two procedure drug-free advantage: +30.26 pp
+  Extra successes from the broader definition: [5, 6]
+  One procedure plus drug-free success and no serious adverse event (pp): +21.17 to +38.45
+  Up-to-two, completing the missing successes/outcomes (pp): +25.59 to +35.17

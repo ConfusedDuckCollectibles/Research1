@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Can missing voltage maps explain the apparent difference in ablation outcomes?](af-low-voltage-trial-bounds/): every missing-map completion preserves the crude COAST-AF subgroup directions; the separate IDEAL-AF result was already present after one procedure.
+
 - [Cubic-cover obstruction for an 86-point genus-seven candidate](genus7-f25-86-cubic-cover/): both remaining Weil types force non-Galois cubic maps to elliptic curves; the sign covers obey restrictive branching and zeta congruences.
 
 - [Does shuffling galaxy brightness preserve dipole noise?](desi-dipole-mark-shuffle/): a Gaussian nested-split bound isolates the effect of erased clustering-bias contrasts and quantifies how large that term could be in the idealized model.
