@@ -1,0 +1,28 @@
+30 s: compatible Wald P [0.124868, 0.136656]
+1 h: compatible Wald P [0.042509, 0.047497]
+6 h: compatible Wald P [0.062364, 0.067807]
+1 d: compatible Wald P [0.008093, 0.009537]
+2 d: compatible Wald P [0.021629, 0.024022]
+7 d: compatible Wald P [0.132894, 0.136510]
+Holm with 5 outcomes:
+ 1 h [0.127526, 0.142492]
+ 6 h [0.127526, 0.142492]
+ 1 d [0.040467, 0.047684]
+ 2 d [0.086516, 0.096087]
+ 7 d [0.132894, 0.142492]
+Holm with 6 outcomes:
+ 1 h [0.140000, 0.180000]
+ 6 h [0.140000, 0.180000]
+ 1 d [0.048560, 0.057221]
+ 2 d [0.108145, 0.120108]
+ 7 d [0.140000, 0.180000]
+ burden [0.140000, 0.180000]
+Nominal 29-test Bonferroni cutoff 0.001724
+Approximate required correlation for 1-day vs 30-second log-RR contrast: 0.327755
+ rho 0.00: contrast P 0.093500
+ rho 0.25: contrast P 0.060091
+ rho 0.50: contrast P 0.029213
+ rho 0.75: contrast P 0.007045
+only-short removed: with 0 add-on patients, at least 11 control patients erase crude direction
+only-short removed: with 1 add-on patients, at least 13 control patients erase crude direction
+only-short removed: with 5 add-on patients, at least 17 control patients erase crude direction

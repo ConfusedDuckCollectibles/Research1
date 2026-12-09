@@ -1,0 +1,1 @@
+Independent log-estimate grid agrees with every endpoint extremum within 0.000001.
