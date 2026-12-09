@@ -1,0 +1,12 @@
+raw sections under one B per orbit 97404
+smooth sections under one B per orbit 95372 section orbits 42583
+exact real polynomials 261818
+arithmetic rows 447915
+arithmetic low-degree profiles 9117 degree-two keys 243
+tested complete profiles 95372 passed 10544
+distinct matching profiles 495
+rational simple-place distribution [(2, 10544)]
+full profile matches 10544 orbit representatives 4617
+direct Horner recheck 4617 representatives
+ray cap 190 section orbits 4617 total-place choices 143127 surviving lifts 0
+ray cap 150 section orbits 4617 total-place choices 143127 surviving lifts 0
