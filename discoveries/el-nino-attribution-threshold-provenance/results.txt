@@ -1,0 +1,14 @@
+artifact,forecast_peak,preindustrial_return_years,current_return_years,published_ratio
+Zenodo root,3.23,1884.0,289.0,6.5
+Zenodo nested data,3.16,1497.0,242.0,6.2
+GitHub pinned nested data,3.41,3476.0,460.0,7.6
+reconstructed POT thresholds: PI 1.031115; current 1.471400
+peak,fitted_PI_years,fitted_current_years,fitted_ratio,PI_expected_in_7875,current_expected_in_885
+2.55,240.569,57.885,4.1560,32.7349,15.2890
+2.66,327.652,73.980,4.4289,24.0346,11.9627
+3.16,1497.335,242.287,6.1800,5.2593,3.6527
+3.23,1884.000,289.000,6.5190,4.1799,3.0623
+3.41,3476.633,460.634,7.5475,2.2651,1.9213
+3.73,11280.284,1108.913,10.1724,0.6981,0.7981
+3.23 location-only 3.9507; scale-only 2.0095; joint 6.5109
+3.23 equal-order location share of additive excess relative risk: 67.612%

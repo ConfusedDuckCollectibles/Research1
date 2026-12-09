@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Which El Niño attribution result belongs to the published forecast?](el-nino-attribution-threshold-provenance/): three released table copies use three forecast thresholds; changing only that threshold reproduces the differences in return periods.
+
 - [How much evidence did the youth trial find for earlier versus later eating?](youth-eating-window-outcome-sensitivity/): the main result was inconclusive, and the nominal relative-weight signal did not survive a three-outcome multiplicity check.
 
 - [A genus-five sign cover would need exactly 54 points](genus7-f25-genus5-sign-54-required/): all higher point counts are excluded for this branch of the 86-point problem; the 54-point case remains.
