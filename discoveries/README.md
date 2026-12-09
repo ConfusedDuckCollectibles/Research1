@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Rechecked the early-stopped INSIST-IT stroke trial](insist-it-interim-safety/): a six-cutoff exact benchmark weakens the nominal recovery result; the public interim details do not identify later outcomes, and unobserved bleeding assessments allow either direction.
+
 - [Tested how long asteroid 2024 YM5 can stay in step with Venus](venus-coorbital-ym5-window/): about 26–31% of sampled orbits pass the two-sided millennium check across three integrations, versus every tested orbit for the stronger candidate 2026 LO4.
 
 - [Separated first events from repeat events in CARDIO-TTRansform](cardio-ttransform-repeat-events/): the excess in patients taking a baseline stabilizer was entirely events beyond the first; the extra observed time at risk cannot explain that count under a common crude rate.

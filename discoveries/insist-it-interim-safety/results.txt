@@ -1,0 +1,18 @@
+Fig. 2 counts [8, 7, 6, 9, 8, 6, 31] [9, 15, 3, 7, 8, 8, 18]
+Observed risk differences across cutoffs, percentage points: [-2.5686, -15.2941, -11.7059, -10.0, -11.098, -14.8627]
+less fixed cutoff exact tail 0.0311055 all six scanned 0.0704695
+two fixed cutoff exact tail 0.0593831 all six scanned 0.1532263
+Feasible joint interim assignments: 26896
+excellent 90d later difference bounds in pp -11/19 15/17 -57.89474 88.23529 attaining entries (early arm, early control, later counts) ((15, 8), (13, 6), 0, 11) ((0, 23), (24, 14), 15, 0)
+mortality 10d later difference bounds in pp -14/19 10/19 -73.68421 52.63158 attaining entries (early arm, early control, later counts) ((0, 23), (19, 0), 0, 14) ((15, 6), (24, 5), 17, 9)
+Exact conventional rounding candidates, mRS 0-1 [] [17]
+Exact conventional rounding candidates, 10-day mortality [] []
+Illustrative 1.1pp reporting tolerance, mRS 0-1 [11, 12] [17] implied later RD range (-19.19505, -13.31269)
+Illustrative 1.1pp reporting tolerance, 10-day mortality [18] [10] implied later RD range (8.35913, 8.35913)
+sICH absolute bounds pp (75 vs 69) (-7.710145, 14.318841)
+mRS 0-1 absolute bounds pp (-16.231884, -14.782609)
+mortality absolute bounds pp (13.797101, 15.246377)
+probability of being better plus half ties, whole ordinal 0.414118 , survivor-only description 0.473182
+Four Table 2 margins independently verified from publisher PDF text.
+Peer-review correspondence confirms interim rates and stated overall interim denominators.
+Independent two-sided cutoff scan tail proportion: 0.152862
