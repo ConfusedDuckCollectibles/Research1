@@ -1,0 +1,12 @@
+low vs placebo: 45/86 vs 36/90; raw difference +12.3256 pp
+  analysis set: missing 9/9; +2.3256 pp to +22.7907 pp
+  all randomized: missing 12/10; +0.0123 pp to +24.4845 pp
+high vs placebo: 46/88 vs 36/90; raw difference +12.2727 pp
+  analysis set: missing 5/9; +2.2727 pp to +17.9545 pp
+  all randomized: missing 5/10; +1.7233 pp to +18.3941 pp
+High vs low, analysis set: -10.5180 pp to +5.6290 pp
+High vs low, all randomized: -11.7722 pp to +7.3927 pp
+stable_composite_odds_ratio: 1.52, 95% CI 0.85 to 2.75
+improvement_composite_odds_ratio: 2.44, 95% CI 1.15 to 5.17
+KSQ-Lung mean: 4.17, 95% CI 0.04 to 8.30; published meaningful threshold 2.1
+Approximate nominal one-sided P against that threshold (normal approximation): 0.163

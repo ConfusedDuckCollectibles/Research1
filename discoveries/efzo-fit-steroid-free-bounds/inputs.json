@@ -1,0 +1,11 @@
+{
+  "arms": {
+    "placebo": {"randomized":91,"analysis_n":90,"known_steroid_free":36,"missing_in_analysis":9},
+    "low": {"randomized":89,"analysis_n":86,"known_steroid_free":45,"missing_in_analysis":9},
+    "high": {"randomized":88,"analysis_n":88,"known_steroid_free":46,"missing_in_analysis":5}
+  },
+  "ksq_lung_mean_high_minus_placebo": [4.17,0.04,8.30],
+  "ksq_lung_between_group_threshold": 2.1,
+  "stable_composite_odds_ratio": [1.52,0.85,2.75],
+  "improvement_composite_odds_ratio": [2.44,1.15,5.17]
+}
