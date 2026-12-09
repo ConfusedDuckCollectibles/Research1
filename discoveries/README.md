@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Can surviving moons explain Quaoar’s fossil spin?](quaoar-surviving-moons-budget/): an eccentric-orbit bound puts a prograde equatorial swarm below the required spin transfer for starts above a conditional 775 km crossover.
+
 - [IUD pain meta-analysis scale audit](iud-pain-meta-analysis-scale-audit/): three standard deviations exceed the possible range for the scores; average insertion pain remains lower in the sensitivity analysis without the affected trial.
 
 - [Exact maximum for genus-seven double covers of the maximal genus-two curve over F25](genus7-f25-maximal-genus2-cover/): 84 points are attained, and exhaustive arithmetic excludes every higher count in this family.

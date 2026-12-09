@@ -1,0 +1,10 @@
+M=1.20106061e+21 kg, minimum nominal initial corotation=1140.481 km
+start restriction for *inner* moons | inner bound | sum with nominal Weywot | sum with high Weywot
+(Weywot is allowed zero initial orbital angular momentum in every row; budgets in 1e27 SI)
+equatorial surface   2.1319 3.6669 4.4111
+1000 km              0.9080 2.4430 3.1873
+corotation           0.7455 2.2805 3.0248
+crossover minimum initial pericenter (high Weywot, J2<=0.042): 775.060 km
+putative feature at quoted mass: even with zero initial L, 0.01620 / 3.61
+required lower-bound transfer: 3.61
+high Weywot and corotation, Weywot also starts at corotation: 2.3581
