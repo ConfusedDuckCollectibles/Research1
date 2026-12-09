@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [What the MONALEESA quality-of-life counts say about censoring](monaleesa-quality-of-life-censoring/): at least 206 and 272 participants were censored before month 24; the direction of a completed-data risk difference depends on what is assumed after censoring.
+
 - [No cubic lift for the genus-four sign-cover branch](genus7-f25-genus4-cubic-lift-exclusion/): exact cubic-residue checks exclude all proposed lifts across the 37,278 sections in the sign-cover census; the overall 84–86 bound is unchanged.
 
 - [How the time window changes a net-zero climate simulation](ukesm-zero-emissions-window/): south of 45°S contributes 52% of the long-run warming in the public +5 °C realization, but opposing trends largely cancel in the first 50 years.
