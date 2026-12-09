@@ -2,6 +2,7 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Hothouse rainfall contrast survives matching the clock](hothouse-cyclone-matched-windows/): the weaker-rotation run is more episodic in every matched 5–20 day window, even though the archived runs end on different days.
 - [What missing measurements could change in PREDICOP](predicop-missing-weight-outcomes/): the crude weight-control advantage holds if unmeasured participants in both arms have the same success rate, but not under unrestricted assumptions.
 
 - [Ruled out the genus-five sign-cover branch of the 86-point problem](genus7-f25-genus5-cubic-lift-exclusion/): no cubic lift survives the exact 54-point sign-cover census; only sign genera six and seven remain for the maximal-elliptic candidate.
