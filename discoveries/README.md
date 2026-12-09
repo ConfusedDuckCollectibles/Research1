@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [An exact census of genus-four sign covers for the 86-point problem](genus7-f25-genus4-sign-cover-census/): enumerating explicit double covers cuts the relevant branch-pattern rows from 326 to 168; the surviving covers still need cubic-lift checks.
+
 - [A redshift-tail ambiguity in the FRB baryon measurement](frb-baryon-redshift-tail/): the foreground-only template cannot distinguish a shared nearby-probability component from a diffuse-fraction rescaling, even in a construction with unchanged source means.
 
 - [Can missing voltage maps explain the apparent difference in ablation outcomes?](af-low-voltage-trial-bounds/): every missing-map completion preserves the crude COAST-AF subgroup directions; the separate IDEAL-AF result was already present after one procedure.

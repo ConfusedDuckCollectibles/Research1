@@ -1,0 +1,6 @@
+by representative, normalized sections: [(0, 12636), (1, 11907), (2, 12735)]
+formal to realized point-and-branch tuples: 303 159
+formal to realized polynomial / simple-total branch pattern rows: 326 168
+formal to realized polynomials: 89 85
+eliminated polynomial coefficient tuples: [(1, -16, 50, -40, 0), (1, -16, 59, -40, 0), (1, -16, 65, -40, 0), (1, -13, 44, -40, 0)]
+section counts by N1 and each permitted total pattern: [((50, (3,)), 29556), ((53, (3,)), 6912), ((56, (1, 1, 1)), 792), ((56, (3,)), 792), ((59, (1, 1, 1)), 18), ((59, (3,)), 18)]
