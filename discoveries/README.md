@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Tested how long asteroid 2024 YM5 can stay in step with Venus](venus-coorbital-ym5-window/): about 26–31% of sampled orbits pass the two-sided millennium check across three integrations, versus every tested orbit for the stronger candidate 2026 LO4.
+
 - [Separated first events from repeat events in CARDIO-TTRansform](cardio-ttransform-repeat-events/): the excess in patients taking a baseline stabilizer was entirely events beyond the first; the extra observed time at risk cannot explain that count under a common crude rate.
 
 - [An explicit large-amplitude family in the DESI DR1 CIP fit](desi-cip-amplitude-witness/): the released galaxy fit tightly constrains a product, while its likelihood remains near the best fit even at large primordial amplitudes when the galaxy responses can vary.

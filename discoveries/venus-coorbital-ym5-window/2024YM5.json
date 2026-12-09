@@ -1,0 +1,217 @@
+{
+  "object": "2024 YM5",
+  "signature": {
+    "version": "1.3",
+    "source": "NASA/JPL Small-Body Database (SBDB) API"
+  },
+  "orbit": {
+    "covariance": {
+      "data": [
+        [
+          "1.4849573491578E-7",
+          "-1.308584074007112E-7",
+          "1.231821670344717E-5",
+          "3.427096247946017E-6",
+          "-1.681321802694445E-6",
+          "1.366222191203713E-5"
+        ],
+        [
+          "-1.308584074007112E-7",
+          "1.153161075841105E-7",
+          "-1.085503001004429E-5",
+          "-3.020003898566479E-6",
+          "1.481718107772081E-6",
+          "-1.203935459246448E-5"
+        ],
+        [
+          "1.231821670344717E-5",
+          "-1.085503001004429E-5",
+          ".00102193136014813",
+          ".0002843158488657655",
+          "-.0001393996666091278",
+          ".001133419254530037"
+        ],
+        [
+          "3.427096247946017E-6",
+          "-3.020003898566479E-6",
+          ".0002843158488657655",
+          "7.910588126993689E-5",
+          "-3.878224331316884E-5",
+          ".0003153516908392382"
+        ],
+        [
+          "-1.681321802694445E-6",
+          "1.481718107772081E-6",
+          "-.0001393996666091278",
+          "-3.878224331316884E-5",
+          "1.909366344849728E-5",
+          "-.0001546160671598257"
+        ],
+        [
+          "1.366222191203713E-5",
+          "-1.203935459246448E-5",
+          ".001133419254530037",
+          ".0003153516908392382",
+          "-.0001546160671598257",
+          ".001257138293717691"
+        ]
+      ],
+      "elements": [
+        {
+          "value": ".4788143426324097",
+          "sigma": 0.000385351443380948,
+          "name": "e",
+          "label": "e",
+          "units": null,
+          "title": "eccentricity"
+        },
+        {
+          "sigma": 0.000339582254518858,
+          "value": ".3761936338609392",
+          "units": "au",
+          "title": "perihelion distance",
+          "name": "q",
+          "label": "q"
+        },
+        {
+          "name": "tp",
+          "label": "tp",
+          "units": "TDB",
+          "title": "time of perihelion passage",
+          "sigma": 0.0319676611616823,
+          "value": "2460570.700046994210"
+        },
+        {
+          "sigma": 0.00889414870968194,
+          "value": "271.8267061108435",
+          "label": "node",
+          "name": "om",
+          "title": "longitude of the ascending node",
+          "units": "deg"
+        },
+        {
+          "sigma": 0.00436962966949114,
+          "value": "14.84518214782133",
+          "title": "argument of perihelion",
+          "units": "deg",
+          "label": "peri",
+          "name": "w"
+        },
+        {
+          "sigma": 0.0354561460640844,
+          "value": "21.69627499054391",
+          "units": "deg",
+          "title": "inclination",
+          "name": "i",
+          "label": "i"
+        }
+      ],
+      "labels": [
+        "e",
+        "q",
+        "tp",
+        "node",
+        "peri",
+        "i"
+      ],
+      "epoch": "2460669.5"
+    },
+    "elements": [
+      {
+        "name": "e",
+        "label": "e",
+        "units": null,
+        "title": "eccentricity",
+        "sigma": ".00038541",
+        "value": ".478865752104472"
+      },
+      {
+        "sigma": ".00011794",
+        "value": ".7218075618267766",
+        "name": "a",
+        "label": "a",
+        "units": "au",
+        "title": "semi-major axis"
+      },
+      {
+        "value": ".3761586408579021",
+        "sigma": ".00033965",
+        "name": "q",
+        "label": "q",
+        "units": "au",
+        "title": "perihelion distance"
+      },
+      {
+        "value": "21.68966460425034",
+        "sigma": ".035465",
+        "title": "inclination; angle with respect to x-y ecliptic plane",
+        "units": "deg",
+        "label": "i",
+        "name": "i"
+      },
+      {
+        "label": "node",
+        "name": "om",
+        "title": "longitude of the ascending node",
+        "units": "deg",
+        "sigma": ".0089335",
+        "value": "271.8139740839659"
+      },
+      {
+        "title": "argument of perihelion",
+        "units": "deg",
+        "label": "peri",
+        "name": "w",
+        "sigma": ".0043547",
+        "value": "14.85512156564236"
+      },
+      {
+        "sigma": ".19653",
+        "value": "292.2426895354852",
+        "title": "mean anomaly",
+        "units": "deg",
+        "label": "M",
+        "name": "ma"
+      },
+      {
+        "value": "2461242.658410307521",
+        "sigma": ".13262",
+        "name": "tp",
+        "label": "tp",
+        "units": "TDB",
+        "title": "time of perihelion passage"
+      },
+      {
+        "label": "period",
+        "name": "per",
+        "title": "sidereal orbital period",
+        "units": "d",
+        "sigma": ".054897",
+        "value": "223.9909997409948"
+      },
+      {
+        "value": "1.607207434299927",
+        "sigma": ".00039391",
+        "units": "deg/d",
+        "title": "mean motion",
+        "name": "n",
+        "label": "n"
+      },
+      {
+        "value": "1.067456482795651",
+        "sigma": ".00017441",
+        "name": "ad",
+        "label": "Q",
+        "units": "au",
+        "title": "aphelion distance"
+      }
+    ],
+    "epoch": "2461200.5",
+    "orbit_id": "3",
+    "n_obs_used": 23,
+    "first_obs": "2024-12-24",
+    "last_obs": "2025-01-08",
+    "soln_date": "2025-01-08 05:23:36",
+    "data_arc": "15"
+  }
+}

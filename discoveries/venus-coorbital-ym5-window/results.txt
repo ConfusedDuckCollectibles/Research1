@@ -1,0 +1,40 @@
+ym5-m4
+   250 years | past (k,n,nominal range,also turns, CI %) (178, 256, 205.87, 155, 63.49, 75.11) | future (225, 256, 119.91, 169, 83.25, 91.62) | joint 158
+   500 years | past (k,n,nominal range,also turns, CI %) (93, 256, 387.55, 93, 30.43, 42.55) | future (146, 256, 346.4, 146, 50.72, 63.18) | joint 87
+   800 years | past (k,n,nominal range,also turns, CI %) (88, 256, 775.57, 88, 28.57, 40.54) | future (76, 256, 635.97, 76, 24.16, 35.69) | joint 76
+  1000 years | past (k,n,nominal range,also turns, CI %) (88, 256, 1051.58, 88, 28.57, 40.54) | future (66, 256, 691.04, 66, 20.54, 31.6) | joint 66
+  1200 years | past (k,n,nominal range,also turns, CI %) (88, 256, 1051.87, 88, 28.57, 40.54) | future (55, 256, 691.04, 55, 16.61, 27.03) | joint 55
+ym5-m2
+   250 years | past (k,n,nominal range,also turns, CI %) (89, 128, 205.89, 76, 60.78, 77.35) | future (110, 128, 120.04, 84, 78.69, 91.45) | joint 78
+   500 years | past (k,n,nominal range,also turns, CI %) (50, 128, 385.25, 50, 30.56, 48.08) | future (73, 128, 346.56, 73, 47.99, 65.74) | joint 46
+   800 years | past (k,n,nominal range,also turns, CI %) (46, 128, 686.98, 46, 27.65, 44.89) | future (45, 128, 640.34, 45, 26.93, 44.09) | joint 45
+  1000 years | past (k,n,nominal range,also turns, CI %) (46, 128, 686.98, 46, 27.65, 44.89) | future (39, 128, 693.81, 39, 22.65, 39.22) | joint 39
+  1200 years | past (k,n,nominal range,also turns, CI %) (46, 128, 686.98, 46, 27.65, 44.89) | future (37, 128, 693.81, 37, 21.24, 37.58) | joint 37
+ym5-trace
+   250 years | past (k,n,nominal range,also turns, CI %) (33, 48, 205.87, 27, 53.75, 81.34) | future (43, 48, 119.99, 30, 77.34, 96.53) | joint 27
+   500 years | past (k,n,nominal range,also turns, CI %) (16, 48, 385.57, 16, 20.4, 48.41) | future (26, 48, 346.54, 26, 39.17, 68.63) | joint 16
+   800 years | past (k,n,nominal range,also turns, CI %) (16, 48, 729.38, 16, 20.4, 48.41) | future (14, 48, 638.46, 14, 16.95, 44.06) | joint 14
+  1000 years | past (k,n,nominal range,also turns, CI %) (16, 48, 1040.85, 16, 20.4, 48.41) | future (14, 48, 691.6, 14, 16.95, 44.06) | joint 14
+ym5-ias
+   250 years | past (k,n,nominal range,also turns, CI %) (6, 12, 205.91, 4, 21.09, 78.91) | future (9, 12, 120.08, 5, 42.81, 94.51) | joint 4
+   500 years | past (k,n,nominal range,also turns, CI %) (2, 12, 385.2, 2, 2.09, 48.41) | future (4, 12, 346.56, 4, 9.92, 65.11) | joint 2
+   800 years | past (k,n,nominal range,also turns, CI %) (2, 12, 686.59, 2, 2.09, 48.41) | future (2, 12, 641.98, 2, 2.09, 48.41) | joint 2
+lo4-m4
+   250 years | past (k,n,nominal range,also turns, CI %) (40, 40, 333.42, 40, 91.19, 100.0) | future (40, 40, 355.35, 40, 91.19, 100.0) | joint 40
+   500 years | past (k,n,nominal range,also turns, CI %) (40, 40, 355.86, 40, 91.19, 100.0) | future (40, 40, 355.68, 40, 91.19, 100.0) | joint 40
+   800 years | past (k,n,nominal range,also turns, CI %) (40, 40, 355.86, 40, 91.19, 100.0) | future (40, 40, 356.01, 40, 91.19, 100.0) | joint 40
+  1000 years | past (k,n,nominal range,also turns, CI %) (40, 40, 356.32, 40, 91.19, 100.0) | future (40, 40, 356.01, 40, 91.19, 100.0) | joint 40
+lo4-w2
+   250 years | past (k,n,nominal range,also turns, CI %) (40, 40, 333.41, 40, 91.19, 100.0) | future (40, 40, 355.28, 40, 91.19, 100.0) | joint 40
+   500 years | past (k,n,nominal range,also turns, CI %) (40, 40, 355.84, 40, 91.19, 100.0) | future (40, 40, 355.51, 40, 91.19, 100.0) | joint 40
+   800 years | past (k,n,nominal range,also turns, CI %) (40, 40, 355.84, 40, 91.19, 100.0) | future (40, 40, 355.88, 40, 91.19, 100.0) | joint 40
+  1000 years | past (k,n,nominal range,also turns, CI %) (40, 40, 356.35, 40, 91.19, 100.0) | future (40, 40, 355.88, 40, 91.19, 100.0) | joint 40
+2026EO-m4
+   250 years | past (k,n,nominal range,also turns, CI %) (4, 40, 971.29, 4, 2.79, 23.66) | future (1, 40, 339.52, 0, 0.06, 13.16) | joint 0
+   500 years | past (k,n,nominal range,also turns, CI %) (1, 40, 2280.61, 1, 0.06, 13.16) | future (0, 40, 618.25, 0, 0.0, 8.81) | joint 0
+   800 years | past (k,n,nominal range,also turns, CI %) (0, 40, 3681.07, 0, 0.0, 8.81) | future (0, 40, 1296.98, 0, 0.0, 8.81) | joint 0
+  1000 years | past (k,n,nominal range,also turns, CI %) (0, 40, 3844.29, 0, 0.0, 8.81) | future (0, 40, 1754.52, 0, 0.0, 8.81) | joint 0
+lo4-m4 -1 period max/min [333.0, 334.0] [332.5, 333.5] min Mercury/Earth radial gaps [0.1143307922597484, 0.11807787874058262] angle near-Epoch -3.73433
+lo4-m4 1 period max/min [331.0, 330.5] [330.5, 330.5] min Mercury/Earth radial gaps [0.10920270255650477, 0.11319041302078503] angle near-Epoch -3.73433
+lo4-w2 -1 period max/min [334.0, 334.75] [333.0, 334.5] min Mercury/Earth radial gaps [0.11432824993044594, 0.11806935410736352] angle near-Epoch -3.73433
+lo4-w2 1 period max/min [332.25, 331.25] [332.25, 330.25] min Mercury/Earth radial gaps [0.10931388898727284, 0.11327746535997485] angle near-Epoch -3.73433
