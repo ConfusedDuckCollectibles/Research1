@@ -1,0 +1,92 @@
+All small censor/event orderings attained the analytic KM extremes.
+
+Risk row + total censor count only; no image digitization involved.
+INV at month 6, A−C: [-28.37, -2.28] pp.
+INV at month 9, A−C: [-27.21, -1.12] pp.
+
+Initiation of subsequent therapy from published IPCW cohort totals:
+Included cohort, B−C: -0.65 pp.
+Randomized arm, all assignments to missing: -12.40 to +11.57 pp.
+
+Digitized restricted mean months; experimental minus control.
+Arm Horizon    OS    IRC-PFS after-IRC   INV-PFS after-INV
+Digitization variant: -1
+ A     12    -0.524   -1.162    +0.638    -1.035    +0.511
+ A     18    -0.909   -1.272    +0.363    -1.174    +0.265
+ B     12    +0.328   +0.797    -0.469    +0.692    -0.365
+ B     18    +0.366   +1.151    -0.785    +0.780    -0.414
+Digitization variant: 0
+ A     12    -0.527   -1.164    +0.637    -1.039    +0.512
+ A     18    -0.911   -1.274    +0.363    -1.176    +0.265
+ B     12    +0.327   +0.798    -0.471    +0.691    -0.364
+ B     18    +0.367   +1.151    -0.784    +0.780    -0.413
+Digitization variant: 1
+ A     12    -0.530   -1.166    +0.636    -1.041    +0.511
+ A     18    -0.913   -1.276    +0.363    -1.174    +0.261
+ B     12    +0.326   +0.802    -0.475    +0.690    -0.364
+ B     18    +0.368   +1.153    -0.785    +0.779    -0.411
+Digitized medians within 0.13 month of the source labels.
+
+Landmark sensitivity: ±0.07 mo and ±0.006 survival
+OS  3 A-C: censored  3..8  vs 19..29; gap [ -5.95, +9.37] pp; minimum with equal censored success fraction  -4.70 pp
+OS  3 B-C: censored  4..8  vs 19..29; gap [ -2.07,+13.22] pp; minimum with equal censored success fraction  -0.41 pp
+OS  6 A-C: censored 10..19 vs 19..29; gap [-15.23, +4.67] pp; minimum with equal censored success fraction -11.06 pp
+OS  6 B-C: censored  4..11 vs 19..29; gap [ -4.13,+12.40] pp; minimum with equal censored success fraction  -2.48 pp
+OS  9 A-C: censored 10..21 vs 19..32; gap [-16.98, +4.99] pp; minimum with equal censored success fraction -12.81 pp
+OS  9 B-C: censored  4..11 vs 19..32; gap [ -5.37,+12.40] pp; minimum with equal censored success fraction  -3.72 pp
+OS 12 A-C: censored 10..26 vs 19..36; gap [-21.24, +4.47] pp; minimum with equal censored success fraction -17.07 pp
+OS 12 B-C: censored  4..17 vs 19..36; gap [ -9.50,+12.40] pp; minimum with equal censored success fraction  -7.85 pp
+OS 18 A-C: censored 15..35 vs 34..55; gap [-24.26,+13.05] pp; minimum with equal censored success fraction -18.01 pp
+OS 18 B-C: censored 22..43 vs 34..55; gap [-21.49,+19.01] pp; minimum with equal censored success fraction -12.40 pp
+IRC  3 A-C: censored 19..40 vs 34..58; gap [-28.15,+12.48] pp; minimum with equal censored success fraction -20.24 pp
+IRC  3 B-C: censored 18..30 vs 34..58; gap [ -7.85,+28.51] pp; minimum with equal censored success fraction  -0.41 pp
+IRC  6 A-C: censored 33..43 vs 49..64; gap [-36.66, +7.70] pp; minimum with equal censored success fraction -22.91 pp
+IRC  6 B-C: censored 25..50 vs 49..64; gap [-17.36,+29.75] pp; minimum with equal censored success fraction  -7.02 pp
+IRC  9 A-C: censored 38..44 vs 61..70; gap [-34.65,+12.61] pp; minimum with equal censored success fraction -18.82 pp
+IRC  9 B-C: censored 34..54 vs 61..70; gap [-22.31,+28.93] pp; minimum with equal censored success fraction  -8.26 pp
+IRC 12 A-C: censored 42..45 vs 64..71; gap [-32.61,+15.48] pp; minimum with equal censored success fraction -15.11 pp
+IRC 12 B-C: censored 38..55 vs 64..71; gap [-22.73,+29.34] pp; minimum with equal censored success fraction  -7.02 pp
+IRC 18 A-C: censored 47..48 vs 69..72; gap [-30.56,+19.19] pp; minimum with equal censored success fraction -10.98 pp
+IRC 18 B-C: censored 53..61 vs 69..72; gap [-27.69,+27.27] pp; minimum with equal censored success fraction  -5.79 pp
+INV  3 A-C: censored  0..14 vs 17..39; gap [-19.05, +2.90] pp; minimum with equal censored success fraction -19.05 pp
+INV  3 B-C: censored  4..18 vs 17..39; gap [ -1.65,+21.90] pp; minimum with equal censored success fraction  +0.00 pp
+INV  6 A-C: censored  2..14 vs 24..42; gap [-26.72, -3.53] pp; minimum with equal censored success fraction -25.88 pp
+INV  6 B-C: censored  4..18 vs 24..42; gap [ -9.09,+15.70] pp; minimum with equal censored success fraction  -7.44 pp
+INV  9 A-C: censored  5..15 vs 31..43; gap [-25.97, -1.96] pp; minimum with equal censored success fraction -23.89 pp
+INV  9 B-C: censored  4..19 vs 31..43; gap [-11.57,+14.05] pp; minimum with equal censored success fraction  -9.92 pp
+INV 12 A-C: censored  7..15 vs 33..43; gap [-21.44, +2.58] pp; minimum with equal censored success fraction -18.53 pp
+INV 12 B-C: censored  4..20 vs 33..43; gap [-13.64,+12.40] pp; minimum with equal censored success fraction -11.98 pp
+INV 18 A-C: censored 11..16 vs 40..44; gap [-18.16, +6.69] pp; minimum with equal censored success fraction -13.57 pp
+INV 18 B-C: censored 11..21 vs 40..44; gap [-16.12,+10.74] pp; minimum with equal censored success fraction -11.57 pp
+
+Landmark sensitivity: ±0.13 mo and ±0.012 survival
+OS  3 A-C: censored  0..10 vs 17..31; gap [ -6.77,+10.20] pp; minimum with equal censored success fraction  -6.77 pp
+OS  3 B-C: censored  2..11 vs 17..31; gap [ -2.89,+14.46] pp; minimum with equal censored success fraction  -2.07 pp
+OS  6 A-C: censored  8..22 vs 17..31; gap [-16.06, +5.92] pp; minimum with equal censored success fraction -12.72 pp
+OS  6 B-C: censored  2..14 vs 17..31; gap [ -4.96,+13.64] pp; minimum with equal censored success fraction  -4.13 pp
+OS  9 A-C: censored  8..25 vs 17..35; gap [-18.22, +6.66] pp; minimum with equal censored success fraction -14.89 pp
+OS  9 B-C: censored  2..14 vs 17..35; gap [ -6.61,+13.64] pp; minimum with equal censored success fraction  -5.79 pp
+OS 12 A-C: censored  8..34 vs 17..39; gap [-22.48, +7.80] pp; minimum with equal censored success fraction -19.15 pp
+OS 12 B-C: censored  2..22 vs 17..39; gap [-10.74,+14.46] pp; minimum with equal censored success fraction  -9.92 pp
+OS 18 A-C: censored 12..37 vs 32..57; gap [-25.09,+13.88] pp; minimum with equal censored success fraction -20.09 pp
+OS 18 B-C: censored 18..44 vs 32..57; gap [-22.31,+19.42] pp; minimum with equal censored success fraction -14.88 pp
+IRC  3 A-C: censored 16..43 vs 31..63; gap [-30.22,+13.73] pp; minimum with equal censored success fraction -23.55 pp
+IRC  3 B-C: censored 16..32 vs 31..63; gap [ -9.92,+29.34] pp; minimum with equal censored success fraction  -3.31 pp
+IRC  6 A-C: censored 30..44 vs 44..67; gap [-37.90, +8.12] pp; minimum with equal censored success fraction -25.40 pp
+IRC  6 B-C: censored 20..54 vs 44..67; gap [-18.60,+31.40] pp; minimum with equal censored success fraction -10.33 pp
+IRC  9 A-C: censored 37..45 vs 58..71; gap [-35.07,+13.02] pp; minimum with equal censored success fraction -19.65 pp
+IRC  9 B-C: censored 31..56 vs 58..71; gap [-22.73,+29.75] pp; minimum with equal censored success fraction  -9.92 pp
+IRC 12 A-C: censored 42..46 vs 62..72; gap [-33.03,+15.89] pp; minimum with equal censored success fraction -15.53 pp
+IRC 12 B-C: censored 36..57 vs 62..72; gap [-23.14,+30.17] pp; minimum with equal censored success fraction  -8.26 pp
+IRC 18 A-C: censored 47..49 vs 68..72; gap [-30.56,+19.60] pp; minimum with equal censored success fraction -10.98 pp
+IRC 18 B-C: censored 53..62 vs 68..72; gap [-27.69,+27.69] pp; minimum with equal censored success fraction  -5.79 pp
+INV  3 A-C: censored  0..16 vs 16..44; gap [-21.11, +3.74] pp; minimum with equal censored success fraction -21.11 pp
+INV  3 B-C: censored  1..21 vs 16..44; gap [ -3.72,+23.14] pp; minimum with equal censored success fraction  -3.31 pp
+INV  6 A-C: censored  1..16 vs 16..44; gap [-27.54, -2.70] pp; minimum with equal censored success fraction -27.13 pp
+INV  6 B-C: censored  1..21 vs 16..44; gap [ -9.92,+16.94] pp; minimum with equal censored success fraction  -9.50 pp
+INV  9 A-C: censored  2..16 vs 25..45; gap [-26.80, -1.54] pp; minimum with equal censored success fraction -25.97 pp
+INV  9 B-C: censored  1..21 vs 25..45; gap [-12.40,+14.88] pp; minimum with equal censored success fraction -11.98 pp
+INV 12 A-C: censored  5..16 vs 30..45; gap [-22.27, +2.99] pp; minimum with equal censored success fraction -20.19 pp
+INV 12 B-C: censored  1..21 vs 30..45; gap [-14.46,+12.81] pp; minimum with equal censored success fraction -14.05 pp
+INV 18 A-C: censored 11..17 vs 39..45; gap [-18.57, +7.11] pp; minimum with equal censored success fraction -13.99 pp
+INV 18 B-C: censored 10..22 vs 39..45; gap [-16.53,+11.16] pp; minimum with equal censored success fraction -12.40 pp

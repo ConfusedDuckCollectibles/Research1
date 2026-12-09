@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [LAGOON progression and censoring](lagoon-censoring-and-progression/): the monotherapy arm’s mid-trial progression-free disadvantage survives every missing-outcome assignment under investigator assessment; the combination’s advantage remains sensitive to those assumptions.
+
 - [No 87-point genus-seven curve over F25](genus7-f25-87-exclusion/): an exact gluing sieve and quaternionic calculation give 84–86 as the remaining range.
 
 - [Uranus η-ring occultation tests](uranus-eta-ring-occultation-tests/): the candidate ripple predicts five later dates better than a constant baseline, but is less unusual when measurements are weighted or centered by date.
