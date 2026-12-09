@@ -2,6 +2,7 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Traced an ATTAIN-J appendix row to a different measure](attain-j-appendix-kg-row/): all four arm estimates and confidence limits in a secondary kilogram row match quality-of-life scores. The primary percent-change result agrees with the trial registry.
 - [Ruled out two rational branches on the 64-point sign cover](genus7-f25-genus6-sign-64-two-branch-exclusion/): in the maximal-elliptic genus-six branch, a 64-point sign cover now requires zero rational simple branch places. The 64-point case as a whole remains open.
 - [Bounded rational branching on the 64-point sign cover](genus7-f25-genus6-sign-64-branch-cap/): in the maximal-elliptic genus-six branch, any 64-point sign cover must have zero or two rational branch places. The point count and the unrestricted maximum remain open.
 - [Stress-tested Euclid’s faint-lens centre veto](euclid-faint-lens-centre-veto/): 23 earlier known systems could sit inside a nominal cutout while passing the five-arcsecond centre exclusion; overlap with the new catalogue is unverified.

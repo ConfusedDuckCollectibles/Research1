@@ -1,0 +1,10 @@
+Exact arm estimates and confidence limits duplicated: 12 numbers in 4 cells
+6 mg: appendix arms imply +4.1; printed kg contrast -5.5; minimum discrepancy with rounding 9.45
+12 mg: appendix arms imply +3.5; printed kg contrast -7.7; minimum discrepancy with rounding 11.05
+36 mg: appendix arms imply +2.9; printed kg contrast -9.3; minimum discrepancy with rounding 12.05
+Primary percent change agrees with registry to displayed precision.
+full_trial_treatment_regimen_percent_change: 36 mg minus 12 mg = +0.8 pp (descriptive only)
+full_trial_hypothetical_efficacy_percent_change: 36 mg minus 12 mg = -1.9 pp (descriptive only)
+non_diabetic_hypothetical_efficacy_percent_change: 36 mg minus 12 mg = -1.4 pp (descriptive only)
+Stopped assigned treatment at 12/36 mg: 7/57, 20/60; difference +21.05 pp.
+Among high-dose discontinuers: 14 had measured week-72 outcomes and 6 were imputed.

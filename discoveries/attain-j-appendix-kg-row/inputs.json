@@ -1,0 +1,25 @@
+{
+  "groups": ["placebo", "6 mg", "12 mg", "36 mg"],
+  "main_table2_iwqol_arm_estimate_ci": [
+    ["-0.4", "-4.2", "3.3"],
+    ["3.7", "-0.3", "7.7"],
+    ["3.1", "-0.9", "7.0"],
+    ["2.5", "-0.9", "5.9"]
+  ],
+  "main_table2_iwqol_vs_placebo": ["4.1", "3.5", "2.9"],
+  "appendix_s2_bodyweight_kg_arm_estimate_ci": [
+    ["-0.4", "-4.2", "3.3"],
+    ["3.7", "-0.3", "7.7"],
+    ["3.1", "-0.9", "7.0"],
+    ["2.5", "-0.9", "5.9"]
+  ],
+  "appendix_s2_bodyweight_kg_vs_placebo": ["-5.5", "-7.7", "-9.3"],
+  "full_trial_treatment_regimen_percent_change": ["-0.6", "-5.9", "-8.7", "-7.9"],
+  "full_trial_hypothetical_efficacy_percent_change": ["-0.9", "-7.0", "-9.9", "-11.8"],
+  "non_diabetic_hypothetical_efficacy_percent_change": ["-0.6", "-8.7", "-10.8", "-12.2"],
+  "registry_primary_treatment_regimen_percent_change": ["-0.63", "-5.90", "-8.69", "-7.93"],
+  "randomized": [60, 61, 57, 60],
+  "stopped_study_treatment": [9, 10, 7, 20],
+  "high_dose_stopped_with_observed_week72": 14,
+  "high_dose_stopped_with_imputed_week72": 6
+}
