@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Exact maximum for genus-seven double covers of the maximal genus-two curve over F25](genus7-f25-maximal-genus2-cover/): 84 points are attained, and exhaustive arithmetic excludes every higher count in this family.
+
 - [The CMB’s weak-correlation tail is not its mean](cmb-large-angle-mean-vs-tail/): a fixed-power, full-rank Gaussian example makes the low statistic more frequent even while raising its expected value.
 
 - [LAGOON progression and censoring](lagoon-censoring-and-progression/): the monotherapy arm’s mid-trial progression-free disadvantage survives every missing-outcome assignment under investigator assessment; the combination’s advantage remains sensitive to those assumptions.
