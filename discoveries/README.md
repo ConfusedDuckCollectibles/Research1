@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Cross-checked the two MINERVA candidate redshifts](minerva-candidate-redshift-crosscheck/): older catalogs give lower estimates at the same positions; a UDS line-emission alternative remains testable with spectroscopy.
+
 - [Tested what confidence predicted in the RaDaR trial](radar-confidence-discrimination/): AI improved overall vignette scores, but only half of high-confidence responses were correct in either arm.
 
 - [Separated cold outbreaks from their grid footprints](cold-outbreak-footprint-bias/): ten January longitude records represented four days, and early events returned when each cold spell counted once.
