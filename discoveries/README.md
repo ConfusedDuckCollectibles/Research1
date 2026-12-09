@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [MASTERPLAN progression and survival bounds](masterplan-progression-state-bounds/): survival gaps at 12 and 18 months persist under all censoring assignments; a separate Figure 2 risk-table label exceeds the entire control arm.
+
 - [No 88-point genus-seven curve over F25](genus7-f25-88-exclusion/): a quaternionic-lattice and split-cover exclusion lowers the upper bound to 87; the exact maximum is still open.
 
 - [Gaia BH15 and the rotating Galactic bar](gaia-bh15-galactic-bar/): three published-potential variants reverse the orbit’s rotation sign, weakening its use as a birth-history marker without changing the measured current motion.

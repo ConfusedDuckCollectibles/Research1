@@ -1,0 +1,24 @@
+Publisher input hashes: OK
+Snapshot bounds (pp), with outcomes after censoring unrestricted.
+ 3 mo  OS +3.92, +8.00   PFS +9.80, +13.88   alive with prior progression -9.96, -1.80
+ 6 mo  OS +11.92, +16.00   PFS +17.55, +21.63   alive with prior progression -9.71, -1.55
+ 9 mo  OS +23.84, +27.92   PFS +35.27, +39.35   alive with prior progression -15.51, -7.35
+12 mo  OS +11.51, +15.59   PFS +26.94, +31.02   alive with prior progression -19.51, -11.35
+15 mo  OS +23.43, +29.55   PFS +22.78, +28.90   alive with prior progression -5.47, +6.78
+18 mo  OS +17.06, +37.31   PFS +18.61, +30.78   alive with prior progression -13.71, +18.69
+21 mo  OS +8.82, +37.14   PFS +16.49, +30.69   alive with prior progression -21.88, +20.65
+24 mo  OS +2.69, +37.06   PFS +12.41, +26.61   alive with prior progression -23.92, +24.65
+
+Digitized intervention-minus-control restricted mean months
+settings        horizon   alive  alive progression-free  alive after progression
+(0, 0, 0)        12      +1.75          +2.92                   -1.18
+  12-month LRR CIF: 20.23%, 52.00%
+  12-month 1 − KM PFS: 51.05%, 79.99%
+(0, 0, 0)        18      +3.30          +4.44                   -1.14
+(15, -1, 1)      12      +1.74          +2.91                   -1.17
+(15, -1, 1)      18      +3.29          +4.42                   -1.13
+(-15, 1, 1)      12      +1.75          +2.94                   -1.19
+(-15, 1, 1)      18      +3.31          +4.45                   -1.14
+
+Appendix 4 competing-event totals: 16/49 vs 8/25 (verified)
+Figure 2 control risk label at month 12: 31 (1), out of 25 allocated (OCR verified)
