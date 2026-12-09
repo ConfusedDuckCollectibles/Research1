@@ -2,6 +2,7 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Rechecked Fentale’s methane pulse](fentale-methane-spline-units/): correcting a time-unit sensitivity reproduces the large, early release; correlated measurement errors widen its uncertainty.
 - [Rechecked Lp(a)HORIZON’s exposure and biomarker contrasts](lpa-horizon-exposure-contrast/): unequal exposure explains why fewer restricted-window events need not mean a lower rate; the year-one biomarker contrast is ratio-based.
 - [Ruled out the 61-point genus-six sign cover](genus7-f25-genus6-sign-61-exclusion/): two complete checks eliminate the last branch pattern in type A; the unrestricted genus-seven maximum remains open.
 - [Rechecked Dome A’s million-year ice clearance](dome-a-physical-bed-clearance/): 254 archive rows appear at least 200 m above the model base, but only 13 clear the physical rock by that much, and none pass the radar-age fit screen.
