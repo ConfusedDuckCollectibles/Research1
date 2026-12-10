@@ -1,0 +1,9 @@
+Figure 4 spreadsheet equals the 90% criterion at all 49 rows
+Maximum temperature difference: 9.00 K (sample 3, 65.5 GPa)
+Figure 4 workbook slope 0.594733 K/GPa; sample 2 at 91.5 GPa: 67.16 K
+99.5%             slope 0.657370 K/GPa; sample 2 at 91.5 GPa: 74.2 K
+90%               slope 0.594733 K/GPa; sample 2 at 91.5 GPa: 67.16 K
+50%               slope 0.483188 K/GPa; sample 2 at 91.5 GPa: 55.77 K
+10%               slope 0.377233 K/GPa; sample 2 at 91.5 GPa: 44.55 K
+Figure marker at 91.5 GPa: approximately 74.20 K
+Figure marker at 78.6 GPa: approximately 68.71 K
