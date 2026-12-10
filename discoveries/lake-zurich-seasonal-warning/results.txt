@@ -1,0 +1,13 @@
+dataset: 500 complete months
+full-record raw score=0.97881485 median period=11.873 annual modes=65/70
+full-record monthly-mean score=0.86312364 median period=4.875 annual modes=2/70
+full-record monthly-median score=0.93821061 median period=5.043 annual modes=0/70
+full-record harmonic score=0.93337187 median period=17.941 annual modes=0/70
+past-only raw score=0.97047759 median period=11.996 annual modes=64/70
+past-only monthly-mean score=0.90397183 median period=5.196 annual modes=0/70
+past-only monthly-median score=0.85873608 median period=inf annual modes=0/70
+past-only harmonic score=0.87569200 median period=5.609 annual modes=0/70
+past-only pre-1995: 55/83 >= .975; median 0.98431182
+interpolated months False raw=0.98150027, month-adjusted=0.83851023
+interpolated months True raw=0.97798706, month-adjusted=0.90489522
+stable seasonal controls (amplitude, median score, >=.975 of 10): [(0, 0.897198939894817, 0), (1, 0.9832258614836226, 8)]
