@@ -2,6 +2,7 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Mars EMUS thermal hydrogen escape](mars-emus-thermal-escape/): a time-weighted reading of the recent archive separates a near-matching peak from the much smaller annual budget scenarios.
 - [Grouping after pooling imputed risk scores](bp-risk-score-pooling-check/): an exact randomized counterexample shows how averaging five scores before subgroup assignment can reverse a low-risk estimate.
 - [EPIC 212700926: timing allows tadpole and horseshoe orbits](epic-212700926-orbit-ambiguity/): two distinct resonant trajectories reproduce the short published transit-timing record.
 - [Superconducting gap symmetry across pairing shells](pairing-shell-symmetry-check/): exact and metallic examples show how mixing can reverse the symmetry even though each isolated shell and the strongest interaction remain unchanged.
