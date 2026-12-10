@@ -2,6 +2,7 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Superconducting gap symmetry across pairing shells](pairing-shell-symmetry-check/): exact and metallic examples show how mixing can reverse the symmetry even though each isolated shell and the strongest interaction remain unchanged.
 - [Euclid DR1 halo regional check](euclid-dr1-halo-regional-check/): the reported late-type north–south difference is 4.22 standard errors, not consistent within the stated errors; the main early-type result is not challenged.
 - [Local bulk-flow shell attribution](local-bulk-flow-shell-attribution/): an exact counterexample separates the measured outer shell from the unmeasured far field and the contribution of nearby matter.
 - [Continental-margin carbon map validation](margin-carbon-validation/): the reported count implies about 1%, not 0.01%; simple baseline scores fell when test locations were separated from training data.
