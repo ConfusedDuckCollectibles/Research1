@@ -2,6 +2,7 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [ALTERNATE survival intervals](alternate-survival-intervals/): seven published intervals are consistent with a different calculation from the archived trial protocol.
 - [Radcliffe Wave velocity frames](radcliffe-velocity-frames/): two mismatches in the catalog and orbit conventions; the Figure 3b velocity gradient survives the catalog correction.
 - [Checked the Earth mercury simulation against its published inputs](earth-mercury-figure3/): an isolated Figure 3 point has a probability of about one in a billion or less under a literal reading of the listed isotope spreads; the run settings and impact on the mass estimate remain unresolved.
 

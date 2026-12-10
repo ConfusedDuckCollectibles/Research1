@@ -1,0 +1,12 @@
+0 ANA estimate 93.1%, CI 87.9–98.6%, compatible: log
+0 FULV excluded: upper bound may be clipped at 100%
+0 ANA+FULV excluded: upper bound may be clipped at 100%
+1–3 ANA estimate 85.3%, CI 79.1–92.1%, compatible: log
+1–3 FULV estimate 82.0%, CI 74.3–90.4%, compatible: log
+1–3 ANA+FULV estimate 89.4%, CI 84.3–94.8%, compatible: log
+4–9 ANA estimate 82.5%, CI 75.4–90.3%, compatible: log
+4–9 FULV estimate 78.4%, CI 69.7–88.1%, compatible: log
+4–9 ANA+FULV estimate 72.7%, CI 61.4–86.2%, compatible: log
+Primary: upper bound over rounded range, using separated factors: 87.2596%
+Primary: best log-log lower limit at p=93.0%, n=93: 87.0844%
+At p=93.0%, n=150: 88.6409%
