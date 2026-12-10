@@ -2,6 +2,7 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Euclid DR1 halo regional check](euclid-dr1-halo-regional-check/): the reported late-type north–south difference is 4.22 standard errors, not consistent within the stated errors; the main early-type result is not challenged.
 - [Local bulk-flow shell attribution](local-bulk-flow-shell-attribution/): an exact counterexample separates the measured outer shell from the unmeasured far field and the contribution of nearby matter.
 - [Continental-margin carbon map validation](margin-carbon-validation/): the reported count implies about 1%, not 0.01%; simple baseline scores fell when test locations were separated from training data.
 - [Sagittarius A-star dark-drag equations](sgr-a-dark-drag-sign/): conservation laws and an independent orbit integration expose two sign mismatches in the printed survival equations.
