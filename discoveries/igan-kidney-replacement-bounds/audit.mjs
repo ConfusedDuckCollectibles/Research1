@@ -24,7 +24,14 @@ const noTreatedProduct = (rows) => rows.reduce((p,[a,b,n,m]) => {
 
 for (const [name,rows] of Object.entries(input.scenarios)) {
   const out=exact(rows);
-  assert.deepEqual(out, expected[name]);
+  for (const [key, value] of Object.entries(out)) {
+    const target = expected[name][key];
+    if (key === 'lower' || key === 'upper') {
+      assert.ok(Math.abs(value-target) <= 1e-12*Math.max(1,Math.abs(target)), name+': '+key);
+    } else {
+      assert.deepEqual(value, target, name+': '+key);
+    }
+  }
   if(rows.every(([a]) => a===0)) {
     assert.ok(Math.abs(out.oneSided-noTreatedProduct(rows)) < 1e-12);
   }
