@@ -2,6 +2,7 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Radcliffe Wave velocity frames](radcliffe-velocity-frames/): two mismatches in the catalog and orbit conventions; the Figure 3b velocity gradient survives the catalog correction.
 - [Checked the Earth mercury simulation against its published inputs](earth-mercury-figure3/): an isolated Figure 3 point has a probability of about one in a billion or less under a literal reading of the listed isotope spreads; the run settings and impact on the mass estimate remain unresolved.
 
 - [Checked the Tibetan permafrost carbon projection against its cited figure](tibetan-permafrost-carbon-share/): the fitted line gives about six percentage points rather than 16 for the same numerical warming increment, before accounting for air versus soil temperature.

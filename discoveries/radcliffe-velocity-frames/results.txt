@@ -1,0 +1,26 @@
+Unchanged source positions and velocities: 125
+Figure 3b sample; all / Konietzka: 111 93
+Change (along, normal, vertical), km/s: [-2.18664  -2.532628 -0.55    ]
+Strict sign reversals: [6 1 6] zero / nonzero changes: [0 0 1]
+all released mean [ 1.799957  1.537019 -1.590629] slope / kpc [ 10.329911 -25.399344   4.829864]
+all matched mean [-0.032093 -0.584912 -2.051439] slope / kpc [ 10.48893  -25.215164   4.869862]
+Konietzka released mean [ 1.145075  3.427424 -1.974194] slope / kpc [ 10.479874 -25.144345   5.263844]
+Konietzka matched mean [-1.041565  0.894796 -2.524194] slope / kpc [ 10.479874 -25.144345   5.263844]
+Archive vs +U replay, RMS and max coordinate difference (pc): 0.00011224119565145807 0.0004879595635429723
+ 0.0 Myr sign only      n=746: absolute RMS 0.000 pc, centered RMS 0.000 pc
+ 0.0 Myr sign + catalog n=746: absolute RMS 0.000 pc, centered RMS 0.000 pc
+ 5.0 Myr sign only      n=670: absolute RMS 114.018 pc, centered RMS 0.167 pc
+ 5.0 Myr sign + catalog n=670: absolute RMS 114.986 pc, centered RMS 6.005 pc
+10.0 Myr sign only      n=545: absolute RMS 230.923 pc, centered RMS 1.401 pc
+10.0 Myr sign + catalog n=545: absolute RMS 232.497 pc, centered RMS 11.060 pc
+15.0 Myr sign only      n=460: absolute RMS 353.034 pc, centered RMS 4.890 pc
+15.0 Myr sign + catalog n=460: absolute RMS 354.355 pc, centered RMS 13.692 pc
+20.0 Myr sign only      n=400: absolute RMS 481.383 pc, centered RMS 11.858 pc
+20.0 Myr sign + catalog n=400: absolute RMS 482.046 pc, centered RMS 16.244 pc
+30.0 Myr sign only      n=289: absolute RMS 752.792 pc, centered RMS 42.589 pc
+30.0 Myr sign + catalog n=289: absolute RMS 752.792 pc, centered RMS 42.589 pc
+55.0 Myr sign only      n=121: absolute RMS 1351.806 pc, centered RMS 254.799 pc
+55.0 Myr sign + catalog n=121: absolute RMS 1351.806 pc, centered RMS 254.799 pc
+Archive minus catalog heliocentric U: median -11.12121 km/s
+Median absolute residual vs U-11.1: 0.02165 km/s
+Median absolute residual vs U+11.1: 22.22121 km/s
