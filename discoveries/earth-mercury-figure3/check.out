@@ -1,0 +1,9 @@
+fig3.png: axes (131, 1560, 37, 1115); witness (269, (1356, 1375, 225, 243), 0.85444366689993, 0.32727272727272727)
+fig3-1200.png: axes (99, 1185, 28, 846); witness (153, (1030, 1044, 171, 185), 0.8535911602209945, 0.32444987775061124)
+At least one such draw if listed widths are 2SD: z=7.439114; probability <= 1.01362523677e-09
+Illustrations only: at 6 ppb and Delta199Hg = 0 with fixed Table S8 central isotopes
+CC mass fraction 0.02; concentrations CC=170.4545, NC=2.6438 ppb
+CC mass fraction 0.10; concentrations CC=34.0909, NC=2.8788 ppb
+CC mass fraction 0.30; concentrations CC=11.3636, NC=3.7013 ppb
+Manual axes and flood fill: 260 pixels, x >= 0.853394, y >= 0.327922
+Mills/union upper bound: 1.03133242805e-09

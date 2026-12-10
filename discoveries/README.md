@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Checked the Earth mercury simulation against its published inputs](earth-mercury-figure3/): an isolated Figure 3 point has a probability of about one in a billion or less under a literal reading of the listed isotope spreads; the run settings and impact on the mass estimate remain unresolved.
+
 - [Checked the Tibetan permafrost carbon projection against its cited figure](tibetan-permafrost-carbon-share/): the fitted line gives about six percentage points rather than 16 for the same numerical warming increment, before accounting for air versus soil temperature.
 
 - [Replayed the Arctic Report Card’s 45% red king crab figure](red-king-crab-acidification/): it measures fit to productivity variation, not the share of the population decline caused by acidification.
