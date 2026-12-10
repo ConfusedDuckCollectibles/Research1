@@ -2,6 +2,7 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Sagittarius A-star dark-drag equations](sgr-a-dark-drag-sign/): conservation laws and an independent orbit integration expose two sign mismatches in the printed survival equations.
 - [Nickelate Figure 4 source data](nickelate-figure4-source/): the linked workbook contains the 90% series; the published onset slope is reproducible from separate source data.
 - [ALTERNATE survival intervals](alternate-survival-intervals/): seven published intervals are consistent with a different calculation from the archived trial protocol.
 - [Radcliffe Wave velocity frames](radcliffe-velocity-frames/): two mismatches in the catalog and orbit conventions; the Figure 3b velocity gradient survives the catalog correction.

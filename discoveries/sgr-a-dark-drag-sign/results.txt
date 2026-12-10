@@ -1,0 +1,3 @@
+e=0.000 printed da +2e-08; direct da -2e-08; printed de +0; direct de +0
+e=0.300 printed da +2.07e-08; direct da -2.07e-08; printed de -2.03e-09; direct de +2.03e-09
+e=0.886 printed da +3.41e-08; direct da -3.41e-08; printed de -7.33e-09; direct de +7.33e-09
