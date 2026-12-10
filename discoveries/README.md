@@ -2,6 +2,7 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [EPIC 212700926: timing allows tadpole and horseshoe orbits](epic-212700926-orbit-ambiguity/): two distinct resonant trajectories reproduce the short published transit-timing record.
 - [Superconducting gap symmetry across pairing shells](pairing-shell-symmetry-check/): exact and metallic examples show how mixing can reverse the symmetry even though each isolated shell and the strongest interaction remain unchanged.
 - [Euclid DR1 halo regional check](euclid-dr1-halo-regional-check/): the reported late-type north–south difference is 4.22 standard errors, not consistent within the stated errors; the main early-type result is not challenged.
 - [Local bulk-flow shell attribution](local-bulk-flow-shell-attribution/): an exact counterexample separates the measured outer shell from the unmeasured far field and the contribution of nearby matter.
