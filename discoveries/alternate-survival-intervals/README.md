@@ -10,8 +10,7 @@
 
 ## Why the primary bound holds
 
-For each event time, let (r) be the risk set, (d) the events, (S_-) the Kaplan–Meier estimate immediately before that time, and (n) the starting cohort size. Then (S_-ge r/n): censoring reduces the risk set without reducing the survival estimate. Therefore (d/[r(r-d)]ge (1/n){1/S_{
-m after}-1/S_-}). Summing gives Greenwood's log-survival variance factor (Gge(1/S-1)/n). A larger (G) can only lower the usual one-sided log-minus-log limit, (exp[log(S)exp(z_{.95}sqrt G/[-log(S)])]). The replay uses separate monotone bounds on the positive factors to cover the entire rounding interval for the primary estimate.
+For each event time let `r` be the risk set, `d` the events, `S_before` the Kaplan–Meier estimate before that time, and `n` the starting cohort size. Since censoring reduces the risk set without reducing the estimate, `S_before ≥ r/n`. The Kaplan–Meier update implies `1/S_after − 1/S_before = d/[S_before(r−d)]`. Consequently the Greenwood contribution `d/[r(r−d)]` is at least `(1/S_after − 1/S_before)/n`. Summing telescopes to the variance bound `G ≥ (1/S − 1)/n`. The usual one-sided log-minus-log limit is `exp(log(S) * exp(z * sqrt(G) / -log(S)))`, which falls as `G` increases. The replay uses separate monotone bounds on the positive factors to cover the entire rounding interval for the primary estimate.
 
 A later statistical analysis plan or a different interval construction could explain the discrepancy. No patient-level data, event histories, trial code or analysis plan after update 12 were used. This is not a chemotherapy benefit comparison: the qualifying cohort was selected after treatment and was not randomized to receive or omit postoperative chemotherapy. This note has not been externally peer reviewed.
 
