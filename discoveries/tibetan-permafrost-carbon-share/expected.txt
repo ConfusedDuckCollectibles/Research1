@@ -1,0 +1,12 @@
+slope 2.3 delta 6.187 rounding range (6.0525, 6.3215) warming for 16 pp 6.956521739130435
+slope 2.5 delta 6.725 rounding range (6.5905, 6.8595) warming for 16 pp 6.4
+slope 1.8 delta 4.842 rounding range (4.7075, 4.9765) warming for 16 pp 8.88888888888889
+slope 2.0 delta 5.38 rounding range (5.2455, 5.5145) warming for 16 pp 8.0
+slope 3.1 delta 8.339 rounding range (8.2045, 8.4735) warming for 16 pp 5.161290322580645
+slope implied by 16 pp at 2.69 C 5.947955390334572
+hypothetical baseline needed for 16% relative increase 38.66875
+treatment-only interpolation at +2.69 air; illustrative, not regional
+2.0723 4.76629
+0.57905 1.331815
+dash centers remeasured: 6
+rendered intercept and slope 31.128550563348117 2.344089085724377 rendered delta 6.305599640598573

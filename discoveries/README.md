@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Checked the Tibetan permafrost carbon projection against its cited figure](tibetan-permafrost-carbon-share/): the fitted line gives about six percentage points rather than 16 for the same numerical warming increment, before accounting for air versus soil temperature.
+
 - [Replayed the Arctic Report Card’s 45% red king crab figure](red-king-crab-acidification/): it measures fit to productivity variation, not the share of the population decline caused by acidification.
 
 - [Found a dropped satellite model in the MICA methane replay](mica-satellite-parser/): the companion parser skips one complete model; restoring it changes the replayed trend, not the paper’s published estimates.
