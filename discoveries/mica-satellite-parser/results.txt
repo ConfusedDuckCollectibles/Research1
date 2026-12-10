@@ -1,0 +1,14 @@
+NTFVAR GOSAT: 3456 monthly rows; 0 pass released date layout.
+Recovered 24 countries or territories × 12 years per variable.
+China
+  omit NTFVAR     2 members: 2021 71.8041 Tg; OLS 1.3756, Sen 1.5400 Tg/year/year; Kendall p=0.00318
+  restore NTFVAR  3 members: 2021 70.0727 Tg; OLS 1.0808, Sen 1.0701 Tg/year/year; Kendall p=0.00180
+India
+  omit NTFVAR     2 members: 2021 38.3829 Tg; OLS 0.3561, Sen 0.4753 Tg/year/year; Kendall p=0.00538
+  restore NTFVAR  3 members: 2021 36.2786 Tg; OLS 0.3110, Sen 0.4156 Tg/year/year; Kendall p=0.00538
+Indonesia
+  omit NTFVAR     2 members: 2021 23.3207 Tg; OLS 0.1352, Sen 0.1493 Tg/year/year; Kendall p=0.24958
+  restore NTFVAR  3 members: 2021 25.4138 Tg; OLS 0.2471, Sen 0.2608 Tg/year/year; Kendall p=0.15259
+Japan
+  omit NTFVAR     2 members: 2021 2.4973 Tg; OLS -0.0221, Sen -0.0165 Tg/year/year; Kendall p=0.38070
+  restore NTFVAR  3 members: 2021 2.5949 Tg; OLS -0.0247, Sen -0.0209 Tg/year/year; Kendall p=0.00876

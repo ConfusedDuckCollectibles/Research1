@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Found a dropped satellite model in the MICA methane replay](mica-satellite-parser/): the companion parser skips one complete model; restoring it changes the replayed trend, not the paper’s published estimates.
+
 - [Tested Draco’s center with Gaia bright stars](draco-bright-centre/): outer-only profile fits did not reveal a central bright-star shortfall; smaller or faint-star structure remains possible.
 
 - [Checked the longer-episode signal in PIFPAF-PFA](pifpaf-episode-duration/): it survived an exploratory five-cutoff adjustment, but two differently classified records would tip the check.
