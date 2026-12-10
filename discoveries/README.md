@@ -2,6 +2,7 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Local bulk-flow shell attribution](local-bulk-flow-shell-attribution/): an exact counterexample separates the measured outer shell from the unmeasured far field and the contribution of nearby matter.
 - [Continental-margin carbon map validation](margin-carbon-validation/): the reported count implies about 1%, not 0.01%; simple baseline scores fell when test locations were separated from training data.
 - [Sagittarius A-star dark-drag equations](sgr-a-dark-drag-sign/): conservation laws and an independent orbit integration expose two sign mismatches in the printed survival equations.
 - [Nickelate Figure 4 source data](nickelate-figure4-source/): the linked workbook contains the 90% series; the published onset slope is reproducible from separate source data.
