@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Replayed the Arctic Report Card’s 45% red king crab figure](red-king-crab-acidification/): it measures fit to productivity variation, not the share of the population decline caused by acidification.
+
 - [Found a dropped satellite model in the MICA methane replay](mica-satellite-parser/): the companion parser skips one complete model; restoring it changes the replayed trend, not the paper’s published estimates.
 
 - [Tested Draco’s center with Gaia bright stars](draco-bright-centre/): outer-only profile fits did not reveal a central bright-star shortfall; smaller or faint-star structure remains possible.

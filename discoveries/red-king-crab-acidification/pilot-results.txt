@@ -1,0 +1,70 @@
+incalendar 1981 n 43 ph,year corr -0.9878237949011209
+[] insample r2 0.0
+['year'] insample r2 0.1419
+['h'] insample r2 0.1541
+['h', 'h2'] insample r2 0.1592
+['year', 'h'] insample r2 0.1591
+['t1'] insample r2 0.0107
+['lagy'] insample r2 0.0925
+['lagy', 'h'] insample r2 0.1747
+['lagy', 'year'] insample r2 0.1653
+['lagy', 'year', 'h'] insample r2 0.18
+['hinge'] insample r2 0.1914
+['lagy', 'hinge'] insample r2 0.2025
+['lagy', 'year', 'hinge'] insample r2 0.2047
+incalendar 2000 n 24 ph,year corr -0.9816741814751894
+[] insample r2 0.0
+['year'] insample r2 0.2442
+['h'] insample r2 0.2834
+['h', 'h2'] insample r2 0.5272
+['year', 'h'] insample r2 0.3058
+['t1'] insample r2 0.1653
+['lagy'] insample r2 0.3322
+['lagy', 'h'] insample r2 0.3707
+['lagy', 'year'] insample r2 0.3603
+['lagy', 'year', 'h'] insample r2 0.3795
+['hinge'] insample r2 0.283
+['lagy', 'hinge'] insample r2 0.3717
+['lagy', 'year', 'hinge'] insample r2 0.3823
+rolling prediction start 2000
+[] rmse 0.8021
+['year'] rmse 0.7082
+['h'] rmse 0.7118
+['h', 'h2'] rmse 0.8457
+['year', 'h'] rmse 0.7744
+['t1'] rmse 0.8738
+['lagy'] rmse 0.7341
+['lagy', 'h'] rmse 0.6969
+['lagy', 'year'] rmse 0.6917
+['lagy', 'year', 'h'] rmse 0.7688
+['hinge'] rmse 1.0027
+['lagy', 'hinge'] rmse 1.0011
+['lagy', 'year', 'hinge'] rmse 0.9945
+rolling prediction start 2010
+[] rmse 0.8792
+['year'] rmse 0.7037
+['h'] rmse 0.6904
+['h', 'h2'] rmse 0.8162
+['year', 'h'] rmse 0.6911
+['t1'] rmse 0.9415
+['lagy'] rmse 0.768
+['lagy', 'h'] rmse 0.6601
+['lagy', 'year'] rmse 0.6709
+['lagy', 'year', 'h'] rmse 0.6593
+['hinge'] rmse 0.704
+['lagy', 'hinge'] rmse 0.6914
+['lagy', 'year', 'hinge'] rmse 0.7235
+rolling prediction start 2015
+[] rmse 0.6892
+['year'] rmse 0.5301
+['h'] rmse 0.5599
+['h', 'h2'] rmse 0.9346
+['year', 'h'] rmse 0.6032
+['t1'] rmse 0.7382
+['lagy'] rmse 0.5481
+['lagy', 'h'] rmse 0.5338
+['lagy', 'year'] rmse 0.5026
+['lagy', 'year', 'h'] rmse 0.5788
+['hinge'] rmse 0.7541
+['lagy', 'hinge'] rmse 0.7358
+['lagy', 'year', 'hinge'] rmse 0.7821
