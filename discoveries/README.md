@@ -2,6 +2,7 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Kidney replacement in two IgA nephropathy trials](igan-kidney-replacement-bounds/): a count audit separates the strong filtration result from sparse but concordant kidney-replacement evidence.
 - [Duplicate Antarctic projections in the ISMIP6-2300 data](antarctic-ismip6-duplicate-runs/): 16 duplicate high-emissions outputs suppress the reproduced 2300 median Antarctic contribution from 1.44 m to 1.27 m.
 - [Mars EMUS thermal hydrogen escape](mars-emus-thermal-escape/): a time-weighted reading of the recent archive separates a near-matching peak from the much smaller annual budget scenarios.
 - [Grouping after pooling imputed risk scores](bp-risk-score-pooling-check/): an exact randomized counterexample shows how averaging five scores before subgroup assignment can reverse a low-risk estimate.

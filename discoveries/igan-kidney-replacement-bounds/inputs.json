@@ -1,0 +1,290 @@
+{
+  "checked": "2026-12-10",
+  "representation": "[active events, placebo events, active analyzed, placebo analyzed]",
+  "trials": [
+    [
+      "VISIONARY composite",
+      [
+        1,
+        28,
+        259,
+        251
+      ],
+      "Sustained loss of filtration (at least 40%), doubled serum creatinine, sustained eGFR below 15, or kidney replacement. Counts in both arms exactly match the 40%-decline component."
+    ],
+    [
+      "VISIONARY kidney replacement",
+      [
+        0,
+        5,
+        259,
+        251
+      ],
+      "Initiated kidney replacement therapy, as reported. Dialysis and transplantation are not separately supplied in the source used."
+    ],
+    [
+      "TELIGAN maintenance dialysis lower bound",
+      [
+        0,
+        2,
+        159,
+        159
+      ],
+      "Two placebo dialysis cases explicitly reported; possible additional transplants are not imputed. At most five placebo patients had any severe kidney-failure composite event."
+    ],
+    [
+      "ORIGIN 3 dialysis, transplant or death",
+      [
+        0,
+        7,
+        214,
+        214
+      ],
+      "One placebo death was reported separately; conditional kidney-replacement-only range is six to seven if the deaths tally covers the same efficacy period, since the one death could overlap a kidney-replacement event."
+    ]
+  ],
+  "scenarios": {
+    "knownTwo": [
+      [
+        0,
+        5,
+        259,
+        251
+      ],
+      [
+        0,
+        2,
+        159,
+        159
+      ]
+    ],
+    "onlyVisionary": [
+      [
+        0,
+        5,
+        259,
+        251
+      ]
+    ],
+    "onlyT": [
+      [
+        0,
+        2,
+        159,
+        159
+      ]
+    ],
+    "assumeOrigin6": [
+      [
+        0,
+        5,
+        259,
+        251
+      ],
+      [
+        0,
+        2,
+        159,
+        159
+      ],
+      [
+        0,
+        6,
+        214,
+        214
+      ]
+    ],
+    "assumeOrigin7": [
+      [
+        0,
+        5,
+        259,
+        251
+      ],
+      [
+        0,
+        2,
+        159,
+        159
+      ],
+      [
+        0,
+        7,
+        214,
+        214
+      ]
+    ],
+    "visionaryPlusOrigin6": [
+      [
+        0,
+        5,
+        259,
+        251
+      ],
+      [
+        0,
+        6,
+        214,
+        214
+      ]
+    ],
+    "oneMissingActiveTwo": [
+      [
+        1,
+        5,
+        259,
+        251
+      ],
+      [
+        0,
+        2,
+        159,
+        159
+      ]
+    ],
+    "threeAllActiveOrigin": [
+      [
+        0,
+        5,
+        259,
+        251
+      ],
+      [
+        0,
+        2,
+        159,
+        159
+      ],
+      [
+        3,
+        6,
+        217,
+        214
+      ]
+    ],
+    "fourActiveOrig": [
+      [
+        0,
+        5,
+        259,
+        251
+      ],
+      [
+        0,
+        2,
+        159,
+        159
+      ],
+      [
+        4,
+        6,
+        217,
+        214
+      ]
+    ],
+    "includeTwoExtraTtransplants": [
+      [
+        0,
+        5,
+        259,
+        251
+      ],
+      [
+        0,
+        4,
+        159,
+        159
+      ],
+      [
+        0,
+        6,
+        214,
+        214
+      ]
+    ],
+    "maxAll": [
+      [
+        0,
+        5,
+        259,
+        251
+      ],
+      [
+        0,
+        5,
+        159,
+        159
+      ],
+      [
+        0,
+        7,
+        214,
+        214
+      ]
+    ],
+    "minOriginZero": [
+      [
+        0,
+        5,
+        259,
+        251
+      ],
+      [
+        0,
+        2,
+        159,
+        159
+      ],
+      [
+        0,
+        0,
+        214,
+        214
+      ]
+    ],
+    "strictNominalDialysisAloneTelOnly": [
+      [
+        0,
+        2,
+        159,
+        159
+      ]
+    ],
+    "compositeV": [
+      [
+        1,
+        28,
+        259,
+        251
+      ]
+    ],
+    "lowerStageV": [
+      [
+        1,
+        10,
+        259,
+        251
+      ]
+    ],
+    "upperStageV": [
+      [
+        1,
+        15,
+        259,
+        251
+      ]
+    ]
+  },
+  "sources": {
+    "VISIONARY": "https://doi.org/10.1056/NEJMoa2609127",
+    "VISIONARY_asn": "https://www.asn-online.org/education/kidneyweek/2026/program-abstract.aspx?controlId=4601954",
+    "VISIONARY_sponsor": "https://www.otsuka.co.jp/en/company/newsreleases/2026/20261023_1.html",
+    "TELIGAN_ASN": "https://www.asn-online.org/education/kidneyweek/2026/program-abstract.aspx?controlId=4590027",
+    "TELIGAN_components": "https://ir.vorbio.com/news-releases/news-release-details/telitacicept-demonstrates-durable-preservation-kidney-function",
+    "TELIGAN_definition": "https://clinicaltrials.gov/study/NCT05799287",
+    "ORIGIN3": "https://doi.org/10.1056/NEJMoa2610103",
+    "ORIGIN_public_copy": "https://dunwoodyconsult.com/wp-content/uploads/2026/11/Barratt-ORIGIN3-NEJM-2026.pdf",
+    "prior": "https://doi.org/10.64898/2026.10.29.26366792",
+    "FDA": "https://www.fda.gov/drugs/accelerated-approval-program/ongoing-non-malignant-hematological-neurological-and-other-disorder-indications-accelerated-approvals"
+  }
+}
