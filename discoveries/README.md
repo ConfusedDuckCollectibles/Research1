@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Two divisor classes for one 86-point genus-seven candidate](genus7-f25-86-surface-reduction/): any type-B candidate embeds as a smooth divisor in a product of maximal elliptic curves, leaving at most 72 linear systems after translation.
+
 - [Tidal stripping can reverse a dark-matter cooling approximation](sidm-stripping-cooling-endpoints/): with the same halo catalogue, present-day versus accretion speed shifts collapsed fractions in opposite directions for two published cooling models.
 
 - [What the STOP-HER2 blood test can and cannot predict](stop-her2-biomarker-coverage/): 31 of 52 patients lacked an interpretable baseline result, and the missing classifications can reverse the apparent risk ranking across the whole cohort.

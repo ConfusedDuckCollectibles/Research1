@@ -1,0 +1,2 @@
+norm 2 cross traces -2 0 -5 -4 degree-matrix determinant 6
+norm 1 cross traces -3 0 0 -1 degree-matrix determinant 6
