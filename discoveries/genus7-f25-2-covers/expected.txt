@@ -1,0 +1,14 @@
+ALPHA 1 candidates 44707 pairs 2583173 at_least_84 22 at_least_85 0
+ALPHA 5 candidates 57808 pairs 5933841 at_least_84 0 at_least_85 0
+TOTAL 22 at_least_85 0
+1 candidates 6845 pairs 54916 at84 22 at85+ 0
+10 candidates 9540 pairs 101025 at84 0 at85+ 0
+VERIFY 1 R 36 Q 82 witnesses 0
+VERIFY 5 R 25 Q 86 witnesses 0
+PATTERN 7 setups 8855 codes 590 max 84 >=85 0
+PATTERN 5,2 setups 75900 codes 80 max 76 >=85 0
+PATTERN 4,3 setups 119600 codes 10 max 72 >=85 0
+PATTERN 3,2,2 setups 44850 codes 10 max 84 >=85 0
+PATTERN 3,4 setups 97500 codes 1 max 52 >=85 0
+PATTERN 2,2,3 setups 1560000 codes 1 max 68 >=85 0
+Branch partitions and literal rank-two and rank-three witnesses verified.
