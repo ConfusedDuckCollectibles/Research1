@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Genus-seven curves with eightfold symmetry top out at 84 points](genus7-f25-order-eight-symmetry/): the obstruction covers any F25-rational automorphism group divisible by eight, including nonabelian groups. The unrestricted bound is unchanged.
+
 - [What the AMATERAS-BC surgery-omission rule missed](amateras-breast-node-response/): at least 41 people outside the omission criteria had no invasive disease in breast and assessed nodes at surgery; the trial does not establish who else can safely omit surgery.
 
 - [The exact genus-seven limit for tame cyclic covers of the line](genus7-f25-tame-cyclic-covers/): these covers over F25 attain 84 but cannot exceed it, including the degree-16 case requiring descent. The unrestricted maximum is unchanged.
