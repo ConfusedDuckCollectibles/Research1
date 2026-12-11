@@ -1,0 +1,16 @@
+4 ((2, 1), (4, 6)) {1: 0, 2: 2}
+8 ((8, 4),) {1: 0, 2: 1, 4: 3}
+16 ((8, 1), (16, 2)) {1: 0, 2: 0, 4: 1, 8: 3}
+Profile orders and counts: [(2, 1), (3, 1), (4, 3), (6, 6), (8, 2), (9, 1), (12, 4), (16, 1), (24, 1)]
+checked orders/profiles [(2, 1), (3, 1), (4, 3), (6, 6), (8, 2), (9, 1), (12, 4), (16, 1), (24, 1)]
+survivors [(4, ((2, 1), (4, 6))), (8, ((8, 4),)), (16, ((8, 1), (16, 2)))]
+THRESHOLD 80 candidate raw 51317 smooth 50692 exact checked 361408 best 0
+1,1,1,1 23 setups 11776 twists 84 maximum
+1,1,2 300 setups 38400 twists 58 maximum
+1,3 5200 setups 166400 twists 65 maximum
+2,2 44850 setups 2870400 twists 80 maximum
+literal 84-point witness: (84, 2, (1, 1, 3), 1)
+2 split-fibre multiplicities: [1, 1, 1, 1, 2, 2, 2, 2, 2, 2, 2, 2, 5] upper bound 82
+3 split-fibre multiplicities: [1, 1, 1, 1, 2, 2, 2, 2, 2, 2, 2, 2, 5] upper bound 82
+Wild order-five excludes candidate with 454 points over F625.
+Wild order-five excludes candidate with 434 points over F625.

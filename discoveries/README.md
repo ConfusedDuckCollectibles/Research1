@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [The exact genus-seven limit for tame cyclic covers of the line](genus7-f25-tame-cyclic-covers/): these covers over F25 attain 84 but cannot exceed it, including the degree-16 case requiring descent. The unrestricted maximum is unchanged.
+
 - [When does an evolving-dark-matter fit predict its strongest force?](cde-late-force-curvature/): its best-fit extra dark-matter attraction peaks around 15% at redshift 3.6. A separate large-scale scalar-curvature check remains conditional on the fit.
 
 - [Can an Alzheimer’s risk model give a new warning later?](alzheimer-aft-warning-rank/): the standard AFT model and moving percentile rule preserve baseline ranking, explaining the year-one-or-never pattern without evidence of new detection.
