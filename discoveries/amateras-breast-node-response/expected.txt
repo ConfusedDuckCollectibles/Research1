@@ -1,0 +1,12 @@
+ypT0/is + confirmed ypN0 operated nonselected range 41 53
+  all 144 nonselected range 41 71
+  minimum share of clear responders missed: 17.2996%
+ypT0 + confirmed ypN0 operated nonselected range 16 28
+  all 144 nonselected range 16 46
+  minimum share of clear responders missed: 7.5472%
+Later cohort entered omission pathway: 195 327 59.6330%
+Later cohort entered omission pathway: 195 342 57.0175%
+Later cohort entered omission pathway: 195 353 55.2408%
+Upper cap eligible in omission pathway with no documented later surgery: 55.8480%
+Upper ceiling on surgery survival advantage at omission value 98.5000% : 1.5000%
+Upper ceiling on surgery survival advantage at omission value 95.3000% : 4.7000%
