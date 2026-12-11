@@ -1,0 +1,7 @@
+All 20 horizons agree with the baseline rank for every synthetic cohort.
+With five equal rank groups, warning fractions by group: [0.0, 0.0, 0.0, 0.25, 1.0]
+Minimum flagged: 36581
+Upper ceiling of recorded diagnoses among flags by year ten: 3.1929143544462972 %
+Upper ceiling among flags over all observed follow-up: 8.116235204067685 %
+Positive control: different scales allow the curves to cross.
+Linear-interpolation exception stayed inside the adjacent score gap.

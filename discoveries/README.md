@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Can an Alzheimer’s risk model give a new warning later?](alzheimer-aft-warning-rank/): the standard AFT model and moving percentile rule preserve baseline ranking, explaining the year-one-or-never pattern without evidence of new detection.
+
 - [Exact genus-seven maximum for elementary-abelian 2-covers](genus7-f25-2-covers/): over F25, 84 points are attainable and an exhaustive independent replay rules out every higher count for these Galois covers of the line. The unrestricted maximum is unchanged.
 
 - [Can nearby galaxies improve the COMAP axion search?](comap-axion-low-redshift/): nearby catalogues miss the current best mass window, and observed tracer counts do not yield the proposed fourfold gain under equal-column, equal-noise assumptions.
