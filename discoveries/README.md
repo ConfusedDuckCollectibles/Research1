@@ -2,6 +2,7 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Can the measured electron–photon pairs entangle two electrons?](electron-photon-two-copy-swap/): no joint photon outcome can do so for two independent copies of the released central state; improved sources are not ruled out.
 - [STORM 58 passive-disk flux](storm58-passive-disk-flux/): at the central measurements a flat ring aligned with the outer moon candidate provides less than half the fitted warm excess.
 - [DANFLU-2 global dose denominator](danflu-global-dose-denominator/): the global hospitalization scenario uses a dose-demand forecast and a product count, not a count of eligible recipients.
 - [MG B2016+112 black-hole accretion normalization](mg-b2016-accretion-normalization/): reconciling the reported X-ray bands and optical mass conventions is necessary before comparing which black hole feeds harder.
