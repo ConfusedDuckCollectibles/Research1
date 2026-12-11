@@ -1,0 +1,12 @@
+late +FS curvature episode 0.0848–1.1408
+  min at z=0.7617: m_eff^2/H^2=-69.664, k_sign=0.002454 h/Mpc
+  force at z=0.05: 0.00000847; peak z=3.5655, force=0.148795
+  z=.75: every rounding subbox has positive kinetic energy and m_eff^2/H^2 < -28
+  z=3.5: every rounding subbox has short-distance-limit force fraction between 0.138 and 0.155
+late no FS curvature episode 0.0878–1.1641
+  min at z=0.7651: m_eff^2/H^2=-56.609, k_sign=0.002221 h/Mpc
+  force at z=0.05: 0.00000791; peak z=3.5688, force=0.143744
+  z=.75: every rounding subbox has positive kinetic energy and m_eff^2/H^2 < -28
+  z=3.5: every rounding subbox has short-distance-limit force fraction between 0.138 and 0.155
+Explicit step delta=0.047: maximum force coefficient 0.356613
+Explicit step delta=0.051: maximum force coefficient 0.547968

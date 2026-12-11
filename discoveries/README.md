@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [When does an evolving-dark-matter fit predict its strongest force?](cde-late-force-curvature/): its best-fit extra dark-matter attraction peaks around 15% at redshift 3.6. A separate large-scale scalar-curvature check remains conditional on the fit.
+
 - [Can an Alzheimer’s risk model give a new warning later?](alzheimer-aft-warning-rank/): the standard AFT model and moving percentile rule preserve baseline ranking, explaining the year-one-or-never pattern without evidence of new detection.
 
 - [Exact genus-seven maximum for elementary-abelian 2-covers](genus7-f25-2-covers/): over F25, 84 points are attainable and an exhaustive independent replay rules out every higher count for these Galois covers of the line. The unrestricted maximum is unchanged.
