@@ -2,6 +2,7 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [MG B2016+112 black-hole accretion normalization](mg-b2016-accretion-normalization/): reconciling the reported X-ray bands and optical mass conventions is necessary before comparing which black hole feeds harder.
 - [NordICC colonoscopy subgroup interactions](nordicc-subgroup-interactions/): the public risk sets do not reproduce the reported sex and tumor-location interaction p-values; the trial-wide estimates are unchanged.
 - [Cosmicflows velocity window](cosmicflows-velocity-window/): the plotted inputs track enclosed sphere averages more closely than shells; applying that window changes the fit and leaves the dark-energy interpretation open.
 - [IceCube exclusion grid support](icecube-exclusion-grid-support/): the downloadable limit intervals extend past the evaluated likelihood grid on hundreds of rows.
