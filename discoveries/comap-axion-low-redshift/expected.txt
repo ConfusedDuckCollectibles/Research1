@@ -1,0 +1,37 @@
+1107763 all source IDs unique; independent parsers agree
+1.0 oii [3807, 4595, 11] {0.0: 8413, 36.0: 6167, 40.0: 6951, 45.0: 4050, 48.0: 1318, 50.0: 55, 96.8: 0, 100.0: 0, 102.8: 0, 108.8: 0, 115.3: 0}
+1.0 lae [2486, 2983, 16] {0.0: 5485, 36.0: 0, 40.0: 0, 45.0: 0, 48.0: 0, 50.0: 0, 96.8: 2101, 100.0: 2842, 102.8: 3576, 108.8: 4814, 115.3: 5485}
+1.5 oii [8761, 9218, 2352] {0.0: 20331, 36.0: 14788, 40.0: 16867, 45.0: 9688, 48.0: 3432, 50.0: 99, 96.8: 0, 100.0: 0, 102.8: 0, 108.8: 0, 115.3: 0}
+1.5 lae [5740, 6208, 1667] {0.0: 13615, 36.0: 0, 40.0: 0, 45.0: 0, 48.0: 0, 50.0: 0, 96.8: 5292, 100.0: 7077, 102.8: 8914, 108.8: 11958, 115.3: 13615}
+2.0 oii [15695, 14280, 5196] {0.0: 35171, 36.0: 25717, 40.0: 28933, 45.0: 16407, 48.0: 5928, 50.0: 154, 96.8: 0, 100.0: 0, 102.8: 0, 108.8: 0, 115.3: 0}
+2.0 lae [9742, 10201, 3750] {0.0: 23693, 36.0: 0, 40.0: 0, 45.0: 0, 48.0: 0, 50.0: 0, 96.8: 9196, 100.0: 12311, 102.8: 15561, 108.8: 20841, 115.3: 23693}
+forecast 2.4 0.0 unit coupling gain 0.5423261445466404 N for fourfold 2959.3599999999997
+forecast 2.4 0.3 unit coupling gain 0.6183469424008423 N for fourfold 1751.1005917159762
+forecast 2.4 0.5 unit coupling gain 0.6642111641550714 N for fourfold 1315.2711111111112
+forecast 2.4 1.0 unit coupling gain 0.7669649888473704 N for fourfold 739.8399999999999
+forecast 2.4 1.6 unit coupling gain 0.8744746321952063 N for fourfold 437.77514792899404
+forecast 2.6 0.0 unit coupling gain 0.5270462766947299 N for fourfold 3317.7599999999998
+forecast 2.6 0.3 unit coupling gain 0.6009252125773316 N for fourfold 1963.1715976331361
+forecast 2.6 0.5 unit coupling gain 0.6454972243679028 N for fourfold 1474.5600000000004
+forecast 2.6 1.0 unit coupling gain 0.7453559924999299 N for fourfold 829.4399999999999
+forecast 2.6 1.6 unit coupling gain 0.8498365855987975 N for fourfold 490.79289940828403
+forecast 2.81 0.0 unit coupling gain 0.5123155195785599 N for fourfold 3716.1216000000004
+forecast 2.81 0.3 unit coupling gain 0.5841295653203704 N for fourfold 2198.888520710059
+forecast 2.81 0.5 unit coupling gain 0.6274558051381586 N for fourfold 1651.6096000000002
+forecast 2.81 1.0 unit coupling gain 0.7245235560022184 N for fourfold 929.0304000000001
+forecast 2.81 1.6 unit coupling gain 0.8260839534591685 N for fourfold 549.7221301775147
+forecast 3.4 0.0 unit coupling gain 0.4767312946227962 N for fourfold 4956.160000000001
+forecast 3.4 0.3 unit coupling gain 0.543557306504609 N for fourfold 2932.6390532544387
+forecast 3.4 0.5 unit coupling gain 0.5838742081211422 N for fourfold 2202.737777777778
+forecast 3.4 1.0 unit coupling gain 0.674199862463242 N for fourfold 1239.0400000000002
+forecast 3.4 1.6 unit coupling gain 0.7687061147858073 N for fourfold 733.1597633136097
+MAX REST/MASS [(0.5, 51.0, 0.4218381050862336), (1.6, 88.4, 0.7311860488161382)]
+CORE REQUIRED Z 1.8470588235294119 2.1999999999999997
+FISHER 1.0 LAE ref n 3576 DESI total 8887 low peak GHz 39.4 n 11304 gain in g 0.8584964018526622 column factor for fourfold 21.709160231353756
+FISHER 1.5 LAE ref n 8914 DESI total 18718 low peak GHz 39.4 n 26651 gain in g 0.8460343450167158 column factor for fourfold 22.3534208775799
+FISHER 2.0 LAE ref n 15561 DESI total 31551 low peak GHz 39.4 n 46060 gain in g 0.8442730089652652 column factor for fourfold 22.44678630506652
+mass reach: 0.4218381050862336 0.7311860488161382
+4x gain needs (independent equal-noise count multiplier): 1963.1715976331363
+1 DESI local and SQL agree: 2032
+2 DESI local and SQL agree: 1243
+3 DESI local and SQL agree: 750

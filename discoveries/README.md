@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Can nearby galaxies improve the COMAP axion search?](comap-axion-low-redshift/): nearby catalogues miss the current best mass window, and observed tracer counts do not yield the proposed fourfold gain under equal-column, equal-noise assumptions.
+
 - [Stroke cooling: which safety result survives a joint outcome?](focus-cooling-procedural-bounds/): the FOCUS totals allow more reperfusion without bleeding on scans, but virtually no gain when the outcome excludes symptomatic bleeding instead.
 - [Can the measured electron–photon pairs entangle two electrons?](electron-photon-two-copy-swap/): no joint photon outcome can do so for two independent copies of the released central state; improved sources are not ruled out.
 - [STORM 58 passive-disk flux](storm58-passive-disk-flux/): at the central measurements a flat ring aligned with the outer moon candidate provides less than half the fitted warm excess.
