@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [What the STOP-HER2 blood test can and cannot predict](stop-her2-biomarker-coverage/): 31 of 52 patients lacked an interpretable baseline result, and the missing classifications can reverse the apparent risk ranking across the whole cohort.
+
 - [Genus-seven curves with eightfold symmetry top out at 84 points](genus7-f25-order-eight-symmetry/): the obstruction covers any F25-rational automorphism group divisible by eight, including nonabelian groups. The unrestricted bound is unchanged.
 
 - [What the AMATERAS-BC surgery-omission rule missed](amateras-breast-node-response/): at least 41 people outside the omission criteria had no invasive disease in breast and assessed nodes at surgery; the trial does not establish who else can safely omit surgery.
