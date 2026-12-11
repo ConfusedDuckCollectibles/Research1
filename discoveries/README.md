@@ -2,7 +2,7 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
-- [Can cosmic redshift drift calibrate itself?](redshift-drift-wavelength-modes/): in two ESPRESSO bands, a free wavelength offset and tilt leave about 0.17% of benchmark signal-to-noise with published chunk weights.
+- [Can cosmic redshift drift calibrate itself?](redshift-drift-wavelength-modes/): the bound applies in both ESPRESSO bands; in the band with published chunk weights, a free offset and tilt leave about 0.17% of benchmark signal-to-noise.
 
 - [What drove the recorded infant-bleeding rise?](vitamin-k-bleeding-trend/): lower documented newborn vitamin K uptake accounts for less than 7% of the US cohort's increase under endpoint reweighting; at least 62% of the rise involved birth-stay bleeding codes.
 
