@@ -1,0 +1,27 @@
+representative le_lmu icecube_mese_flavor_spectrum fitted -30.0 actual support [[Decimal('-32.0'), Decimal('-28.5')]] reported [[Decimal('-32.0'), Decimal('-2.0')]] cutoff -28.2373894323120025 clipped [(Decimal('-32.0'), Decimal('-28.5'))]
+('icecube_mese_flavor_spectrum', 'fitted') {'bottom_metadata_below_evaluated': 33, 'domain_cap_below_highest': 291, 'exclusion_removed': 15, 'exclusion_shrank': 332, 'fragmented_grid_rows': 3, 'interval_above_evaluated': 296, 'interval_over_notmodelled_line': 330, 'nonempty_exclusion': 1057, 'rows': 1624, 'top_metadata_above_evaluated': 526}
+('icecube_mese_flavor_spectrum', 'pion') {'bottom_metadata_below_evaluated': 33, 'domain_cap_below_highest': 291, 'exclusion_removed': 15, 'exclusion_shrank': 332, 'fragmented_grid_rows': 3, 'interval_above_evaluated': 296, 'interval_over_notmodelled_line': 330, 'nonempty_exclusion': 1061, 'rows': 1624, 'top_metadata_above_evaluated': 526}
+('projected_eight_telescopes', 'fitted') {'bottom_metadata_below_evaluated': 33, 'domain_cap_below_highest': 291, 'exclusion_removed': 17, 'exclusion_shrank': 342, 'fragmented_grid_rows': 3, 'interval_above_evaluated': 306, 'interval_over_notmodelled_line': 340, 'nonempty_exclusion': 1244, 'rows': 1624, 'top_metadata_above_evaluated': 526}
+('projected_eight_telescopes', 'pion') {'bottom_metadata_below_evaluated': 32, 'domain_cap_below_highest': 291, 'exclusion_removed': 17, 'exclusion_shrank': 342, 'fragmented_grid_rows': 3, 'interval_above_evaluated': 306, 'interval_over_notmodelled_line': 340, 'nonempty_exclusion': 1244, 'rows': 1624, 'top_metadata_above_evaluated': 526}
+match 6496
+top discrepancy (Decimal('28.5000000000194404'), 'metadata', 'si_vector_majorana_universal', 'projected_eight_telescopes', 'pion', Decimal('-30.0'), Decimal('-28.5'), Decimal('1.94404E-11'))
+top discrepancy (Decimal('28.5000000000194404'), 'metadata', 'si_vector_majorana_universal', 'projected_eight_telescopes', 'fitted', Decimal('-30.0'), Decimal('-28.5'), Decimal('1.94404E-11'))
+top discrepancy (Decimal('28.5000000000194404'), 'metadata', 'si_vector_majorana_universal', 'icecube_mese_flavor_spectrum', 'pion', Decimal('-30.0'), Decimal('-28.5'), Decimal('1.94404E-11'))
+top discrepancy (Decimal('28.5000000000194404'), 'metadata', 'si_vector_majorana_universal', 'icecube_mese_flavor_spectrum', 'fitted', Decimal('-30.0'), Decimal('-28.5'), Decimal('1.94404E-11'))
+top discrepancy (Decimal('28.5000000000194404'), 'metadata', 'si_vector_majorana_tau', 'projected_eight_telescopes', 'pion', Decimal('-30.0'), Decimal('-28.5'), Decimal('1.94404E-11'))
+top discrepancy (Decimal('28.5000000000194404'), 'metadata', 'si_vector_majorana_tau', 'projected_eight_telescopes', 'fitted', Decimal('-30.0'), Decimal('-28.5'), Decimal('1.94404E-11'))
+top discrepancy (Decimal('28.5000000000194404'), 'metadata', 'si_vector_majorana_tau', 'icecube_mese_flavor_spectrum', 'pion', Decimal('-30.0'), Decimal('-28.5'), Decimal('1.94404E-11'))
+top discrepancy (Decimal('28.5000000000194404'), 'metadata', 'si_vector_majorana_tau', 'icecube_mese_flavor_spectrum', 'fitted', Decimal('-30.0'), Decimal('-28.5'), Decimal('1.94404E-11'))
+top discrepancy (Decimal('28.5000000000194404'), 'metadata', 'si_vector_majorana_mu', 'projected_eight_telescopes', 'pion', Decimal('-30.0'), Decimal('-28.5'), Decimal('1.94404E-11'))
+top discrepancy (Decimal('28.5000000000194404'), 'metadata', 'si_vector_majorana_mu', 'projected_eight_telescopes', 'fitted', Decimal('-30.0'), Decimal('-28.5'), Decimal('1.94404E-11'))
+top discrepancy (Decimal('28.5000000000194404'), 'metadata', 'si_vector_majorana_mu', 'icecube_mese_flavor_spectrum', 'pion', Decimal('-30.0'), Decimal('-28.5'), Decimal('1.94404E-11'))
+top discrepancy (Decimal('28.5000000000194404'), 'metadata', 'si_vector_majorana_mu', 'icecube_mese_flavor_spectrum', 'fitted', Decimal('-30.0'), Decimal('-28.5'), Decimal('1.94404E-11'))
+top discrepancy (Decimal('28.5000000000194404'), 'metadata', 'si_vector_dirac_universal', 'projected_eight_telescopes', 'pion', Decimal('-30.0'), Decimal('-28.5'), Decimal('1.94404E-11'))
+top discrepancy (Decimal('28.5000000000194404'), 'metadata', 'si_vector_dirac_universal', 'projected_eight_telescopes', 'fitted', Decimal('-30.0'), Decimal('-28.5'), Decimal('1.94404E-11'))
+top discrepancy (Decimal('28.5000000000194404'), 'metadata', 'si_vector_dirac_universal', 'icecube_mese_flavor_spectrum', 'pion', Decimal('-30.0'), Decimal('-28.5'), Decimal('1.94404E-11'))
+Independent checks; rows, metadata beyond grid, exclusion beyond grid, nonempty:
+('icecube_mese_flavor_spectrum', 'fitted') [1624, 526, 296, 1057]
+('icecube_mese_flavor_spectrum', 'pion') [1624, 526, 296, 1061]
+('projected_eight_telescopes', 'fitted') [1624, 526, 306, 1244]
+('projected_eight_telescopes', 'pion') [1624, 526, 306, 1244]
+largest exclusion-range extension in log10 coupling: (28.50000000001944, 'si_vector_majorana_tau', 'projected_eight_telescopes', 'pion', -30.0)
