@@ -2,6 +2,7 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Cosmicflows velocity window](cosmicflows-velocity-window/): the plotted inputs track enclosed sphere averages more closely than shells; applying that window changes the fit and leaves the dark-energy interpretation open.
 - [IceCube exclusion grid support](icecube-exclusion-grid-support/): the downloadable limit intervals extend past the evaluated likelihood grid on hundreds of rows.
 - [Diabetes-screening age comparison](diabetes-screening-age-comparison/): holding the same age range and testing budget removes most of the apparent detection gain in two U.S. surveys.
 - [Cylindrical ND-GR rotation-curve prediction](ndgr-rotation-curve-prediction/): six SPARC curves violate a necessary shape constraint; outer-speed predictions also trail two comparison models.
