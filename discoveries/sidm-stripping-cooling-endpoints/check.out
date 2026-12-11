@@ -1,0 +1,52 @@
+parameters (0.045, 20.0, 'fel', 5.0, 100.0)
+ 12  20 sigma_ratio=1.149270 xi=0.841973 0.379063 earlier_over_now=0.450207
+ 30  45 sigma_ratio=1.458215 xi=0.349107 0.406594 earlier_over_now=1.164669
+ 40  60 sigma_ratio=1.662595 xi=0.387851 0.446244 earlier_over_now=1.150556
+ 50  75 sigma_ratio=1.851705 xi=0.422630 0.464679 earlier_over_now=1.099495
+parameters (0.07, 27.5, 'fel', 5.0, 100.0)
+ 12  20 sigma_ratio=1.149270 xi=0.993435 0.467731 earlier_over_now=0.470822
+ 30  45 sigma_ratio=1.458215 xi=0.215312 0.193637 earlier_over_now=0.899332
+ 40  60 sigma_ratio=1.662595 xi=0.192149 0.205177 earlier_over_now=1.067801
+ 50  75 sigma_ratio=1.851705 xi=0.197241 0.212709 earlier_over_now=1.078426
+parameters (0.045, 20.0, 'fermion', 5.0, 100.0)
+ 12  20 sigma_ratio=1.149270 xi=0.995069 0.814829 earlier_over_now=0.818866
+ 30  45 sigma_ratio=1.458215 xi=0.507252 0.277727 earlier_over_now=0.547514
+ 40  60 sigma_ratio=1.662595 xi=0.334129 0.168292 earlier_over_now=0.503673
+ 50  75 sigma_ratio=1.851705 xi=0.233307 0.106934 earlier_over_now=0.458342
+parameters (0.12, 5.0, 'fermion', 70.0, 50.0)
+ 12  20 sigma_ratio=1.474866 xi=0.786998 0.659654 earlier_over_now=0.838191
+ 30  45 sigma_ratio=2.022320 xi=0.511894 0.319884 earlier_over_now=0.624902
+ 40  60 sigma_ratio=2.310891 xi=0.377753 0.188537 earlier_over_now=0.499100
+ 50  75 sigma_ratio=2.541387 xi=0.269151 0.110280 earlier_over_now=0.409731
+refined.npz
+model 0.045 20.0 fel
+1e+07 1e+08 n=41988 coverage=0.556694 stripped=0.999993 now_stronger=0.000000 now=0.000335022 earlier=0.001798491 now_only=0.000000000 earlier_only=0.001463469
+1e+08 1e+09 n=49391 coverage=1.000000 stripped=0.999977 now_stronger=0.034371 now=0.005538039 earlier=0.007441160 now_only=0.000181059 earlier_only=0.002084180
+1e+09 1e+10 n=43656 coverage=1.000000 stripped=0.999987 now_stronger=0.718520 now=0.004876822 earlier=0.002951457 now_only=0.001925364 earlier_only=0.000000000
+1e+10 1e+11 n=15636 coverage=1.000000 stripped=1.000000 now_stronger=0.999079 now=0.000050105 earlier=0.000043350 now_only=0.000006807 earlier_only=0.000000052
+model 0.07 27.5 fel
+1e+07 1e+08 n=25782 coverage=0.159016 stripped=0.999974 now_stronger=0.000000 now=0.000465694 earlier=0.003217925 now_only=0.000000081 earlier_only=0.002752312
+1e+08 1e+09 n=48830 coverage=0.994766 stripped=0.999977 now_stronger=0.000037 now=0.005491517 earlier=0.018338507 now_only=0.000000000 earlier_only=0.012846991
+1e+09 1e+10 n=43656 coverage=1.000000 stripped=0.999987 now_stronger=0.183014 now=0.031334128 earlier=0.032131774 now_only=0.002320692 earlier_only=0.003118338
+1e+10 1e+11 n=15636 coverage=1.000000 stripped=1.000000 now_stronger=0.963975 now=0.002949118 earlier=0.002587467 now_only=0.000363904 earlier_only=0.000002252
+model 0.045 20.0 fermion
+1e+07 1e+08 n=41988 coverage=0.556694 stripped=0.999993 now_stronger=0.000000 now=0.000094732 earlier=0.000184043 now_only=0.000000039 earlier_only=0.000089351
+1e+08 1e+09 n=49391 coverage=1.000000 stripped=0.999977 now_stronger=0.000000 now=0.000682728 earlier=0.002699516 now_only=0.000000000 earlier_only=0.002016788
+1e+09 1e+10 n=43656 coverage=1.000000 stripped=0.999987 now_stronger=0.000000 now=0.007139716 earlier=0.026473709 now_only=0.000000000 earlier_only=0.019333993
+1e+10 1e+11 n=15636 coverage=1.000000 stripped=1.000000 now_stronger=0.000000 now=0.012534349 earlier=0.027207125 now_only=0.000000000 earlier_only=0.014672776
+full.npz
+model 0.045 20.0 fel
+1e+07 1e+08 n=235424 coverage=0.553869 stripped=0.999996 now_stronger=0.000000 now=0.000365040 earlier=0.001540896 now_only=0.000000013 earlier_only=0.001175870
+1e+08 1e+09 n=282968 coverage=1.000000 stripped=0.999998 now_stronger=0.034000 now=0.004774091 earlier=0.005628167 now_only=0.000497485 earlier_only=0.001351561
+1e+09 1e+10 n=257576 coverage=1.000000 stripped=0.999998 now_stronger=0.713741 now=0.004308757 earlier=0.003335919 now_only=0.000972838 earlier_only=0.000000000
+1e+10 1e+11 n=94779 coverage=1.000000 stripped=1.000000 now_stronger=0.999174 now=0.000063988 earlier=0.000059918 now_only=0.000004162 earlier_only=0.000000092
+model 0.07 27.5 fel
+1e+07 1e+08 n=144719 coverage=0.157793 stripped=0.999987 now_stronger=0.000000 now=0.000476949 earlier=0.003345019 now_only=0.000000000 earlier_only=0.002868070
+1e+08 1e+09 n=278471 coverage=0.994131 stripped=0.999998 now_stronger=0.000033 now=0.005417499 earlier=0.016769877 now_only=0.000000000 earlier_only=0.011352378
+1e+09 1e+10 n=257576 coverage=1.000000 stripped=0.999998 now_stronger=0.181223 now=0.028720545 earlier=0.030086632 now_only=0.001268617 earlier_only=0.002634704
+1e+10 1e+11 n=93748 coverage=1.000000 stripped=1.000000 now_stronger=0.962311 now=0.003180507 earlier=0.002940078 now_only=0.000241534 earlier_only=0.000001105
+model 0.045 20.0 fermion
+1e+07 1e+08 n=235424 coverage=0.553869 stripped=0.999996 now_stronger=0.000000 now=0.000104410 earlier=0.000182895 now_only=0.000000000 earlier_only=0.000078484
+1e+08 1e+09 n=282968 coverage=1.000000 stripped=0.999998 now_stronger=0.000000 now=0.000709064 earlier=0.002713050 now_only=0.000000000 earlier_only=0.002003986
+1e+09 1e+10 n=257576 coverage=1.000000 stripped=0.999998 now_stronger=0.000000 now=0.006797613 earlier=0.026194025 now_only=0.000000000 earlier_only=0.019396412
+1e+10 1e+11 n=94779 coverage=1.000000 stripped=1.000000 now_stronger=0.000000 now=0.010894396 earlier=0.025979462 now_only=0.000000000 earlier_only=0.015085066

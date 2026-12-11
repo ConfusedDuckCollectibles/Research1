@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Tidal stripping can reverse a dark-matter cooling approximation](sidm-stripping-cooling-endpoints/): with the same halo catalogue, present-day versus accretion speed shifts collapsed fractions in opposite directions for two published cooling models.
+
 - [What the STOP-HER2 blood test can and cannot predict](stop-her2-biomarker-coverage/): 31 of 52 patients lacked an interpretable baseline result, and the missing classifications can reverse the apparent risk ranking across the whole cohort.
 
 - [Genus-seven curves with eightfold symmetry top out at 84 points](genus7-f25-order-eight-symmetry/): the obstruction covers any F25-rational automorphism group divisible by eight, including nonabelian groups. The unrestricted bound is unchanged.
