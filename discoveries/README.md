@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [What restored blood flow can explain in stroke-cooling trials](stroke-cooling-reperfusion-bounds/): all compatible CHILL-ART tables favor cooling among observed reperfusers, but neither study identifies a benefit among people who would reperfuse under either assignment.
+
 - [Type B cannot reach 86 points in genus seven over F25](genus7-f25-86-type-b-exclusion/): two exhaustive section enumerations rule out one of the two final 86-point Weil types. Type A and the overall 84–86 range remain open.
 
 - [Can cosmic redshift drift calibrate itself?](redshift-drift-wavelength-modes/): the bound applies in both ESPRESSO bands; in the band with published chunk weights, a free offset and tilt leave about 0.17% of benchmark signal-to-noise.

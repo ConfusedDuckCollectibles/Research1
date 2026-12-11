@@ -1,0 +1,27 @@
+CHILL-ART missing independent 0 0
+  outcome and reperfusion differences: +14.4139 +1.2706
+  observed successful-reperfusion differences: +6.6185 +24.9392 tables: 143
+  always-success bounds and stratum size: -2.8363 +37.4746 +83.2255 +90.9774
+  latter conditioned on monotone R in net direction: +5.9261 +25.7608
+  point lower bounds: gain without gaining R, and R losses under pure binary mediation: +5.3914 +6.5717
+  complete sample 95% unadjusted RD normal interval: +2.4040 +26.4239
+  sensitivity 95% normal envelopes: gap, contrast under R increasing or decreasing: -8.7407 +19.5235 -2.4277 +28.7144 +0.3299 +31.0392
+CHILL-ART missing independent 1 0
+  outcome and reperfusion differences: +15.1891 +1.2706
+  observed successful-reperfusion differences: +7.4589 +25.7796 tables: 143
+  always-success bounds and stratum size: -1.9049 +38.4061 +83.2255 +90.9774
+  latter conditioned on monotone R in net direction: +6.7781 +26.6129
+  point lower bounds: gain without gaining R, and R losses under pure binary mediation: +6.1666 +6.9593
+  complete sample 95% unadjusted RD normal interval: +3.1882 +27.1901
+  sensitivity 95% normal envelopes: gap, contrast under R increasing or decreasing: -7.9578 +20.2910 -1.6340 +29.4710 +1.1004 +31.8191
+FOCUS missing independent 0 0
+  outcome and reperfusion differences: +3.8942 -6.1298
+  observed successful-reperfusion differences: -0.9524 +8.9683 tables: 33
+  always-success bounds and stratum size: -5.9073 +14.4901 +90.7452 +92.3077
+  latter conditioned on monotone R in net direction: -4.1146 +12.5521
+  point lower bounds: gain without gaining R, and R losses under pure binary mediation: +2.3317 +6.1298
+  complete sample 95% unadjusted RD normal interval: -8.3431 +16.1316
+  sensitivity 95% normal envelopes: gap, contrast under R increasing or decreasing: -10.2947 +14.9582 -4.2282 +24.2763 -16.4918 +12.0207
+  reported FOCUS post-hoc sample size only: -6.1404 +14.5614 table pairs: 153
+CHILL minus FOCUS crude risk differences, missing independent 0 : +10.5197 -6.6265 +27.6659
+CHILL minus FOCUS crude risk differences, missing independent 1 : +11.2949 -5.8450 +28.4348

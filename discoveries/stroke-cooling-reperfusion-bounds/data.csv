@@ -1,0 +1,5 @@
+trial,arm,randomized,independent_90d,missing_90d,reperfused,posthoc_completed
+CHILL-ART,cooling,129,70,1,119,
+CHILL-ART,room_temperature,133,53,0,121,
+FOCUS,cooling,130,66,0,120,114
+FOCUS,no_infusion,128,60,0,126,120
