@@ -2,6 +2,7 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Diabetes-screening age comparison](diabetes-screening-age-comparison/): holding the same age range and testing budget removes most of the apparent detection gain in two U.S. surveys.
 - [Cylindrical ND-GR rotation-curve prediction](ndgr-rotation-curve-prediction/): six SPARC curves violate a necessary shape constraint; outer-speed predictions also trail two comparison models.
 - [Soil-moisture swing map versions](soil-moisture-swing-map-versions/): the earlier archive's row-position sums misassign local values; the paper-linked release reconciles by coordinates and the global total barely changes.
 - [Lake Zurich's seasonal tipping-point signal](lake-zurich-seasonal-warning/): the near-threshold signal tracked a 12-month cycle and weakened after seasonality was accounted for.
