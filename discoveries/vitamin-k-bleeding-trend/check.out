@@ -1,0 +1,26 @@
+2017 overall 139.349700
+2025 overall 233.509600
+rise 94.159900
+mix at 2017 rates 3.281900
+mix at 2025 rates 6.371400
+symmetric mix 4.826650
+within recorded K 80.982600
+within no recorded K 8.350650
+share 3 3.485454%
+share 4 6.766575%
+share 5 5.126014%
+share 6 86.005401%
+share 7 8.868584%
+continuous rounding box 0 3.392015% to 3.578849%
+continuous rounding box 1 6.582472% to 6.950737%
+continuous rounding box 2 4.987532% to 5.264488%
+compatible whole-count endpoint tables 380 1379
+whole-count constraint 0 3.399184% to 3.573740%
+whole-count constraint 1 6.596461% to 6.938995%
+whole-count constraint 2 4.997999% to 5.256080%
+pooled cohort 234825 postdischarge-only 173 both windows 68
+pooled cohort 5005955 postdischarge-only 1960 both windows 450
+pooled postdischarge-only infants 2133
+largest possible postdischarge-only contribution per 10,000 35.297272
+lowest possible observed rise per 10,000 93.956778
+birth-stay-coded contribution lower bound 62.432437%

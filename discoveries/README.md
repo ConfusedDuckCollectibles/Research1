@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [What drove the recorded infant-bleeding rise?](vitamin-k-bleeding-trend/): lower documented newborn vitamin K uptake accounts for less than 7% of the US cohort's increase under endpoint reweighting; at least 62% of the rise involved birth-stay bleeding codes.
+
 - [Two divisor classes for one 86-point genus-seven candidate](genus7-f25-86-surface-reduction/): any type-B candidate embeds as a smooth divisor in a product of maximal elliptic curves, leaving at most 72 linear systems after translation.
 
 - [Tidal stripping can reverse a dark-matter cooling approximation](sidm-stripping-cooling-endpoints/): with the same halo catalogue, present-day versus accretion speed shifts collapsed fractions in opposite directions for two published cooling models.
