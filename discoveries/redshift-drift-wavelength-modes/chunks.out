@@ -1,0 +1,4 @@
+pixel width_top_panel_m_s: rigid precision 6.6627 m/s; fraction left, offset 0.1241194; offset+tilt 0.0016783
+pixel width_middle_panel_m_s: rigid precision 6.6463 m/s; fraction left, offset 0.1238605; offset+tilt 0.0016791
+model width_top_panel_m_s: rigid precision 4.4925 m/s; fraction left, offset 0.1279612; offset+tilt 0.0017249
+model width_middle_panel_m_s: rigid precision 4.4810 m/s; fraction left, offset 0.1275639; offset+tilt 0.0017225

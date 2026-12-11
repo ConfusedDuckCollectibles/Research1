@@ -1,0 +1,20 @@
+SB1 window 502.29 595.31
+  endpoints -0.328505264 -0.525546033; center -0.424147062
+  constant-free 0.098520385; affine-free 0.001439299; extremum wavelength 546.727504
+  relative to minimum absolute drift: 0.438136%; info fraction ≤ 1.91963049e-05
+  5 sigma target for an offset-rate prior alone (near center) 0.084829412 cm/s/yr
+  sharp example weights 0.250528 0.500000 0.249472
+  2 yr, first epoch alone: offset-free SNR ≤ 0.000257906766, affine-free SNR ≤ 3.76779955e-06
+  50 yr, first epoch alone: offset-free SNR ≤ 0.00644766916, affine-free SNR ≤ 9.41949887e-05
+SB2 window 509.0 603.0
+  endpoints -0.343062535 -0.541362893; center -0.439354119
+  constant-free 0.099150179; affine-free 0.001429302; extremum wavelength 553.923336
+  relative to minimum absolute drift: 0.416630%; info fraction ≤ 1.73580814e-05
+  5 sigma target for an offset-rate prior alone (near center) 0.087870824 cm/s/yr
+  sharp example weights 0.250461 0.500000 0.249539
+both window 502.29 603.0
+  endpoints -0.328505264 -0.541362893; center -0.431606804
+  constant-free 0.106428815; affine-free 0.001663645; extremum wavelength 550.238816
+  relative to minimum absolute drift: 0.506429%; info fraction ≤ 2.56469911e-05
+  5 sigma target for an offset-rate prior alone (near center) 0.086321361 cm/s/yr
+  sharp example weights 0.250534 0.500000 0.249466
