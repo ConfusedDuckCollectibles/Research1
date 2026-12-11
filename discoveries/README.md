@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Type B cannot reach 86 points in genus seven over F25](genus7-f25-86-type-b-exclusion/): two exhaustive section enumerations rule out one of the two final 86-point Weil types. Type A and the overall 84–86 range remain open.
+
 - [Can cosmic redshift drift calibrate itself?](redshift-drift-wavelength-modes/): the bound applies in both ESPRESSO bands; in the band with published chunk weights, a free offset and tilt leave about 0.17% of benchmark signal-to-noise.
 
 - [What drove the recorded infant-bleeding rise?](vitamin-k-bleeding-trend/): lower documented newborn vitamin K uptake accounts for less than 7% of the US cohort's increase under endpoint reweighting; at least 62% of the rise involved birth-stay bleeding codes.
