@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Checked HARMONIA’s early blood-marker comparison](harmonia-biomarker-between-arms/): every compatible paired threshold table gives a nonsignificant exact between-arm benchmark; the clinical result is unchanged.
+
 - [Tested the cylindrical no-dark-matter rotation-curve model](ndgr-cylindrical-convexity/): an exact bound exceeds three reported fits under the stated equations; outer radii also expose a systematic overprediction.
 
 - [Replayed the DYAMOND supplemental MRI decision](dyamond-mri-early-threshold/): five invasive diagnoses alone reach the interim count boundary, and the reanalysis recovers the planned two-stage error rates.
