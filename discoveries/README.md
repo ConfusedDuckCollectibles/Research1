@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Tested a different mass prior on the published KATRIN fits](katrin-physical-mass-prior/): it raises the 90th posterior percentile by about 0.10 eV without changing either spectral model or the official bound.
+
 - [Integrated the final EMBER-3 breast cancer survival curves](ember3-final-survival-area/): about 3.25 additional months alive within 36 months, distinct from the 11.2-month median gap and not a confirmed survival result.
 
 - [Located the prior sensitivity in ACT × DESI filament lensing](act-desi-satellite-prior/): about 79% of the headline tail probability comes from the lowest tenth of the adopted satellite-fraction prior.
