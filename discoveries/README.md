@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Which summers support Greenland’s 60% melt attribution?](greenland-summer-attribution-coverage/): the published slopes reproduce through 2023; three public model series show that adding 2024 changes the fitted total decline.
+
 - [Two 85-point Weil types excluded on the maximal elliptic surface](genus7-f25-85-rank3-surface-exclusion/): two-map lattices reduce to determinant-six and singular determinant-seven systems, none with the required point counts.
 
 - [No 85-point cyclic cubic cover of the maximal elliptic curve](genus7-f25-cyclic-cubic-76/): among genus-seven cyclic cubic covers with point count 1 modulo 3, the maximum is exactly 76. The unrestricted genus-seven case remains open.
