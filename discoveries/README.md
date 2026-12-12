@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Measured a site-specific Chandra limit for AMORE6](amore6-chandra-aperture/): default forced photometry does not rule out the quoted X-ray alternatives, and a wider-aperture flag is sensitive to exposure pixelization.
+
 - [Checked center and timing in CORDMILK](cordmilk-center-sequence/): the small overall difference masks opposing site contrasts, and two denominator checks need clarification.
 
 - [Checked persistence of the Antarctic Intermediate Water shift](aaiw-transition-persistence/): post-2015 salinification weakens sharply when the first two years are left out, but densification persists.

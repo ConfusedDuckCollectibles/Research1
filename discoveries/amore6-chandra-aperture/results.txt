@@ -1,0 +1,16 @@
+Dataset: f48762521c6eca6b service: 0.4.2
+Default A full N=109 B=112.087 PB=0.625326 UL 1.720 1.737
+Default A soft N=52 B=51.048 PB=0.468506 UL 1.124 1.345
+Default A hard N=57 B=61.035 PB=0.710839 UL 1.416 1.318
+Default B full N=136 B=128.254 PB=0.266418 UL 2.610 2.635
+Default B soft N=69 B=59.449 PB=0.130864 UL 1.776 2.126
+Default B hard N=67 B=68.795 PB=0.600668 UL 1.653 1.538
+Default B-original full N=141 B=127.781 PB=0.139805 UL 3.107 3.137
+Default B-original soft N=70 B=59.629 PB=0.111544 UL 1.849 2.213
+Default B-original hard N=71 B=68.143 PB=0.386270 UL 2.041 1.899
+B nested full pixels 21 counts 172 206 PB 0.160634 to 0.000301 PB with area sensitivity 0.121738
+B nested soft pixels 21 counts 86 106 PB 0.092200 to 0.000381 PB with area sensitivity 0.036470
+B nested hard pixels 21 counts 86 100 PB 0.473900 to 0.069283 PB with area sensitivity 0.558079
+B half-radius full app gamma2 UL 1.447 area-scaled gamma2 UL 1.940
+B half-radius soft app gamma2 UL 1.234 area-scaled gamma2 UL 1.486
+Overlapping offset apertures flagged in full band: 7 / 8
