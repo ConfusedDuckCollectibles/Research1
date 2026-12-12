@@ -1,0 +1,23 @@
+# WISDOM screening: stage uncertainty and the superiority threshold
+
+WISDOM randomized 28,372 participants to a risk-based screening program or annual screening. The original report met its prespecified noninferiority margin for advanced-stage diagnoses. The September 2026 conference abstract reported superiority on that endpoint. These are different claims. This audit asks how much each interpretation depends on the reported exposure and staging rules.
+
+## The original noninferiority conclusion is more robust than a claim of fewer cancers
+
+Using the original report's complete-time exposure (75,004 versus 73,703 person-years), 21 versus 31 stage IIB-or-higher cases, and 12 versus 9 diagnosed cancers with unknown stage, we assigned each arm's unknown cases to advanced or not advanced in all 130 possible count combinations. The resulting crude risk-based-minus-annual difference ranges from **−26.27 to +1.94 per 100,000 person-years**. Only **three** assignments reverse the crude direction: 11 versus 0, 12 versus 0, or 12 versus 1 unknown cases assigned advanced.
+
+Even at the worst assignment, a conservative simultaneous one-sided 95% bound from two Poisson tails is **+33.21 per 100,000 person-years**, below the trial's **+50** noninferiority margin. This is a fixed-exposure aggregate check, not a rerun of the preregistered censoring-weighted analysis. It covers already diagnosed cancers with unknown stage, not cancers that were never reported or verified.
+
+## The follow-up superiority result is not recoverable from counts alone
+
+The [September cutoff abstract (RF8-2)](https://sabcs.org/events/2026/rapid-fire-8/) reports 24 versus 40 stage IIB-or-higher diagnoses and a superiority P value of .031. In a separate, unadjusted conditional Poisson calculation, equal observation time gives a doubled lower-tail P value of **.0599**; using the historical complete-time ratio of 1.01765 gives **.0510**. The cutoff in this comparison is an exposure ratio of **1.01989** (risk-based / annual). Neither exposure assumption represents each arm's updated follow-up. Later conference coverage [reports 30 versus 44 cases](https://www.cancernetwork.com/view/risk-based-screening-cuts-stage-iib-or-higher-breast-cancers-in-wisdom-update) from a different data cutoff, not the counts in the official abstract. For those counts the corresponding exposure threshold is **1.10925**. We did not verify the updated weighted exposure or rerun the trial model. This sensitivity does not invalidate it; it shows why the visit, censoring, and ascertainment assumptions matter and why the snapshots should not be merged.
+
+The original sensitivity analysis reported a rate ratio of **0.97** for the broader endpoint of stage IIB-or-higher *or* symptomatic detection. The advanced-stage contrast alone was **0.67** under the same complete-exposure sensitivity. The published composite counts, 41 versus 43, are not directly reconstructible from the detection-mode marginals: combining the published advanced-stage and symptomatic totals and subtracting the overlap gives 45 versus 44. That arithmetic assumes both tables use the same eligible cases. The source does not reconcile them; different eligibility or missing-stage rules may explain it. Panel eFigure 3 and eTables 3–5 are the relevant records to cross-check before attributing the apparent difference to any type of screening or prevention.
+
+## Sources and replay
+
+- [Original randomized report and Supplement 1](https://pmc.ncbi.nlm.nih.gov/articles/PMC12701531/), DOI [10.1001/jama.2025.24784](https://doi.org/10.1001/jama.2025.24784). Complete follow-up times in eTable 4; staging and mode of detection in eTables 3 and 5. The paper uses a stratification-adjusted exponential regression with inverse-censoring weights for the main result, not the simpler model here.
+- [Primary conference abstract](https://sabcs.org/events/2026/rapid-fire-8/) and [UCSF summary](https://cancer.ucsf.edu/news/2026/12/07/international-breast-cancer-conference-features-ucsf-experts) for the September 2026 cutoff. The conference study material describes an intervention combining screening frequency, imaging modality, and risk-reduction counseling; this analysis cannot isolate those components.
+- `python replay.py` reproduces the assignments, the conservative bound, the inclusion–exclusion diagnostic, and the exposure sensitivity. The last calculation conditions on the total count and inverts the binomial tail after assuming two constant-rate Poisson event processes.
+
+The endpoint concerns stage at diagnosis, not death from breast cancer or total disease prevented. No individual screening recommendations. AI-assisted secondary analysis; not peer reviewed.

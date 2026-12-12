@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Tested stage and follow-up sensitivity in WISDOM](wisdom-stage-ascertainment/): the original noninferiority margin survives every staged-case assignment tested, but counts alone do not recover the later superiority result.
+
 - [Tested 2010 WD81’s Neptune resonance](wd81-neptune-resonance/): the 3:1 phase stays locked across ten million simulated years, while the perihelion angle drifts.
 
 - [Separated late from cumulative admissions in WOSCOPS](woscops-late-admission-rates/): the year 20–25 point estimate was near parity despite a lower cumulative rate; a survival-table row does not reconcile.
