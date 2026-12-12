@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Separated late from cumulative admissions in WOSCOPS](woscops-late-admission-rates/): the year 20–25 point estimate was near parity despite a lower cumulative rate; a survival-table row does not reconcile.
+
 - [Measured a site-specific Chandra limit for AMORE6](amore6-chandra-aperture/): default forced photometry does not rule out the quoted X-ray alternatives, and a wider-aperture flag is sensitive to exposure pixelization.
 
 - [Checked center and timing in CORDMILK](cordmilk-center-sequence/): the small overall difference masks opposing site contrasts, and two denominator checks need clarification.
