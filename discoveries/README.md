@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [How black-hole siren growth affects lens calibration](hubble-siren-growth-lens-calibration/): an eightfold spectral-only information increase gives about 9% uncertainty with the current bright siren and lens sample, versus about 5.4% when the full calibration improves together.
+
 - [What restored blood flow can explain in stroke-cooling trials](stroke-cooling-reperfusion-bounds/): all compatible CHILL-ART tables favor cooling among observed reperfusers, but neither study identifies a benefit among people who would reperfuse under either assignment.
 
 - [Type B cannot reach 86 points in genus seven over F25](genus7-f25-86-type-b-exclusion/): two exhaustive section enumerations rule out one of the two final 86-point Weil types. Type A and the overall 84–86 range remain open.
