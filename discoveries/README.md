@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Checked the Euclid halo-shape field split](euclid-halo-field-split/): the printed late-type north–south difference is 4.22 times its quoted uncertainty; the early-type aligned signal survives a conservative cross-bin covariance check.
+
 - [Separated fractional and absolute flare color in Orion](orion-flare-relative-colors/): two candidates brighten more relative to their hosts at longer wavelengths, including one with higher absolute energy in the shorter band.
 
 - [Checked follow-up counts in Prepare for Kidney Care](prepare-kidney-care-followup-counts/): two tables that include post-death zeros differ by 2,144 visit records. The effect on the adjusted secondary result is unknown.
