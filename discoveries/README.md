@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Separated two factor VIII threshold denominators in ASH 601](hemophilia-fviii-threshold-denominator/): 22.7% is the high-score rate above the cutoff; 74.5% is the fraction of high scorers the cutoff missed in the genotype-positive subgroup.
+
 - [Bounded enrollment selection in the epeleuton sickle-cell study](epeleuton-selection-moment-bound/): the stable-rate model permits much of the observed drop, but matching baseline moments puts the expected no-effect rate near or above 2.58. Not a treatment effect estimate.
 
 - [Tested red-galaxy kSZ amplitude and shape across apertures](lrg-ksz-aperture-shape/): the central deficit persists when changing aperture cuts; the correlated measurements do not require an extra shape tilt in the fixed-template check.
