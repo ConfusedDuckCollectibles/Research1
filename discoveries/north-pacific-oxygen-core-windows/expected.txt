@@ -1,0 +1,16 @@
+MD02-2508 188 sample ages; cached oxygen formula replays to <1e-11
+  19–23 ka n 5 sample mean 0.134396 max 0.174626 time mean 0.165446
+  19–26.5 ka n 10 sample mean 0.255131 max 0.489911 time mean 0.251849
+  early Holocene n 7 sample mean 0.066382 max 0.151677 time mean 0.067885
+  15.5–17.5 ka n 5 sample mean 0.174230 max 0.200866 time mean 0.177524
+  (19.0, 23.0) glacial minus early: 0.097561 independent shifts +/-1 ka: 0.044546 0.178449 common shift: 0.056039 0.161476
+  (19.0, 26.5) glacial minus early: 0.183964 independent shifts +/-1 ka: 0.140936 0.186625 common shift: 0.151206 0.184627
+
+MD02-2519 191 sample ages; cached oxygen formula replays to <1e-11
+  19–23 ka n 5 sample mean 0.124007 max 0.194658 time mean 0.120147
+  19–26.5 ka n 9 sample mean 0.138838 max 0.305645 time mean 0.128541
+  early Holocene n 20 sample mean 0.139185 max 0.291466 time mean 0.141752
+  15.5–17.5 ka n 3 sample mean 0.284988 max 0.363328 time mean 0.245927
+  (19.0, 23.0) glacial minus early: -0.021604 independent shifts +/-1 ka: -0.075041 0.005559 common shift: -0.064962 0.003354
+  (19.0, 26.5) glacial minus early: -0.013211 independent shifts +/-1 ka: -0.073936 0.022028 common shift: -0.045610 -0.000794
+

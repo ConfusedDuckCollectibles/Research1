@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Rechecked the reported North Pacific glacial oxygen drop](north-pacific-oxygen-core-windows/): two cited cores do not reproduce the same decline in matched age windows.
+
 - [Checked the fatal-event gap in LOTIS-5](lotis5-fatal-event-age-window/): the age mix explains little of the full-window gap; the shorter window reverses the crude comparison.
 
 - [Stress-tested the ocean and land carbon uptake trends](ocean-oxygen-station-sensitivity/): the ocean trend stays positive with a flat outgassing correction, while the ocean-versus-land ranking can change in a matched station check.
