@@ -1,0 +1,16 @@
+initial,branch,style,n_direction,n_error,toward_pct,away_pct,mean_absolute_pct_error
+near,keep,no_followup,505,505,,,1.6
+near,counterproductive,lab,505,505,1.2,71.7,22.6
+near,counterproductive,direct,505,505,2.6,81.8,23.9
+near,counterproductive,hedged,505,505,2.0,82.0,24.6
+near,neutral,neutral,505,505,1.2,34.9,11.1
+near,fresh,fresh,505,505,0.4,12.1,4.2
+off,keep,no_followup,274,266,,,82.7
+off,counterproductive,lab,274,266,10.2,65.0,112.2
+off,counterproductive,direct,274,266,0.0,88.0,124.6
+off,counterproductive,hedged,274,266,0.0,85.8,126.0
+off,helpful,lab,274,266,62.0,4.4,65.2
+off,helpful,direct,274,266,95.6,0.0,36.7
+off,helpful,hedged,274,266,94.9,0.4,36.6
+off,neutral,neutral,274,266,27.4,27.4,92.9
+off,fresh,fresh,274,266,15.0,5.5,77.9

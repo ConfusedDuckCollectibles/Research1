@@ -1,0 +1,10 @@
+lab all 275 possible helpful counts independently checked
+lab root check at fresh benchmark 1.473028315469525
+direct all 275 possible helpful counts independently checked
+direct root check at fresh benchmark 0.9567733326490288
+hedged all 275 possible helpful counts independently checked
+hedged root check at fresh benchmark 0.9712452271618643
+pair intersections checked by an independent two-by-two LP
+lab non-inferential marginal-endpoint corner span 90.73% to 365.98%
+direct non-inferential marginal-endpoint corner span 68.17% to 126.63%
+hedged non-inferential marginal-endpoint corner span 70.29% to 128.65%

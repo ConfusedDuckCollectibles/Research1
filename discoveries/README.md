@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [When does a second opinion help an AI draft?](clinical-ai-second-opinion-bounds/): in a neonatal benchmark, at least 238 initially near-expert estimates moved farther with a tentative wrong suggestion but not with a neutral follow-up; mean error and regression counts can favor different review policies.
+
 - [An ordinary surface obstruction in the remaining 86-point genus-seven case](genus7-f25-86-ordinary-surface-exclusion/): 2,420 marked lattice candidates force one surface system; all 712 sections there with 86 points are singular. Other candidates remain.
 
 - [How black-hole siren growth affects lens calibration](hubble-siren-growth-lens-calibration/): an eightfold spectral-only information increase gives about 9% uncertainty with the current bright siren and lens sample, versus about 5.4% when the full calibration improves together.

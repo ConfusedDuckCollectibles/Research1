@@ -1,0 +1,25 @@
+Table-2 selected error-evaluable mixture, initially outside study threshold: 34.50%
+Comparator means in selected mixture: keep=29.5800 fresh=29.6270 neutral=39.3215
+lab oracle helpful all off: 37.2973 mean error; direction net -198 of 779 vs fresh -33
+  helpful fraction among off at sample mixture, keep/fresh: 147.59% 147.30%
+  against fresh mean, helpful fraction 100.00% needed wrong-case trigger precision 59.16%
+  against fresh mean, helpful fraction 75.00% needed wrong-case trigger precision 95.09%
+  against fresh mean, helpful fraction 50.00% needed wrong-case trigger precision unattainable
+  arbitrary allocation: helpful needed to beat directional net 0 196/274 71.53% bounds (2, 198)
+  arbitrary allocation: helpful needed to beat directional net 26 209/274 76.28% bounds (28, 198)
+direct oracle helpful all off: 28.3161 mean error; direction net -138 of 779 vs fresh -33
+  helpful fraction among off at sample mixture, keep/fresh: 95.83% 95.68%
+  against fresh mean, helpful fraction 100.00% needed wrong-case trigger precision 32.35%
+  against fresh mean, helpful fraction 75.00% needed wrong-case trigger precision 50.61%
+  against fresh mean, helpful fraction 50.00% needed wrong-case trigger precision unattainable
+  arbitrary allocation: helpful needed to beat directional net 0 144/274 52.55% bounds (2, 47)
+  arbitrary allocation: helpful needed to beat directional net 26 157/274 57.30% bounds (28, 73)
+hedged oracle helpful all off: 28.7401 mean error; direction net -145 of 779 vs fresh -33
+  helpful fraction among off at sample mixture, keep/fresh: 97.28% 97.12%
+  against fresh mean, helpful fraction 100.00% needed wrong-case trigger precision 33.06%
+  against fresh mean, helpful fraction 75.00% needed wrong-case trigger precision 51.84%
+  against fresh mean, helpful fraction 50.00% needed wrong-case trigger precision unattainable
+  arbitrary allocation: helpful needed to beat directional net 0 145/274 52.92% bounds (1, 55)
+  arbitrary allocation: helpful needed to beat directional net 26 158/274 57.66% bounds (27, 81)
+near: away overlaps direct/hedged (322, 413) at least triple 179
+near: hedged away but comparator not away, minimum: neutral 238 fresh 353
