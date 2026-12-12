@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Replayed the DYAMOND supplemental MRI decision](dyamond-mri-early-threshold/): five invasive diagnoses alone reach the interim count boundary, and the reanalysis recovers the planned two-stage error rates.
+
 - [Isolated the ACT temperature penalty on a JWST power-boost model](jwst-boost-act-primary/): temperature drives the fixed-background mismatch, while early-only support or a free smooth temperature residual greatly weakens it.
 
 - [Bounded the ctDNA-only overlap in SURVIVE](survive-ctdna-confirmation-overlap/): the first table allows 1 to 25 of 28 confirmed diagnoses after ctDNA-only positivity; it cannot identify the test’s incremental clinical value.
