@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Separated fractional and absolute flare color in Orion](orion-flare-relative-colors/): two candidates brighten more relative to their hosts at longer wavelengths, including one with higher absolute energy in the shorter band.
+
 - [Checked follow-up counts in Prepare for Kidney Care](prepare-kidney-care-followup-counts/): two tables that include post-death zeros differ by 2,144 visit records. The effect on the adjusted secondary result is unknown.
 
 - [Checked the Hintereisferner glacier calibration code](hintereisferner-calibration-likelihood/): the released two-stage scripts score all three data streams in both stages, unlike the documented split. The effect on the original fitted results is unknown.
