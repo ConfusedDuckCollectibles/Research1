@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Tested the input cutoff in a forest dark-energy fit](priya-eboss-support/): public code clamps the response below its stated support; withholding or reweighting those data is not equivalent in a public-emulator replay.
+
 - [Separated the lidERA discontinuation and symptom findings](lidera-discontinuation-symptoms/): most of the overall difference is in pain-coded stops; timing and questionnaire bounds narrow what can be claimed.
 
 - [Separated two projected slopes in a dark-halo lensing test](lensing-projected-slope/): the plotted theoretical trace uses a local derivative, while the B1938+666 observation uses a mass-weighted interior slope.
