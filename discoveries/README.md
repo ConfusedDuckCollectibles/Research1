@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Checked the NEONOD2 interim noninferiority claim](neonod2-five-year-margin/): the reported comparison is not the original five-year test, and the interim curve does not clear an optimistic log–log precision bound.
+
 - [Measured overlap in the Antarctic cavity tipping runs](antarctic-cavity-tipping-overlap/): hotter untipped runs overlap tipping runs by 0.13 C for Ross and 0.53 C for Filchner-Ronne; peak warming alone cannot classify the simulations.
 
 - [Replayed the POSNOC noninferiority margin](posnoc-analysis-margin/): both changes to the available-case analysis were needed to cross the margin; one additional omission-arm recurrence reverses that sensitivity result.
