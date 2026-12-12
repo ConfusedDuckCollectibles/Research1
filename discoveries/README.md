@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Swapped solar-neutrino inputs in an exotic-cooling preprint](solar-neutrino-flux-transposition/): two measured channels do not match the cited fit; the underlying model inputs are unverified.
+
 - [No 86-point genus-seven curve over F25](genus7-f25-86-exclusion/): the final five ordinary surface systems have no admissible point-count pair over F25 and F625. The unrestricted range is now 84–85.
 
 - [Which El Niño had the latest carbon-growth peak?](el-nino-carbon-peak-ranking/): the paper’s supplement puts 2023/24 fourth-latest across events with a defined lag, but latest of the five strong nonvolcanic events in the 12-month calculation.
