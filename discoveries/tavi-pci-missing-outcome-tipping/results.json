@@ -1,0 +1,98 @@
+{
+  "observed": {
+    "assigned_events_valve_first": 105,
+    "denominator_valve_first": 473,
+    "assigned_events_pci_first": 112,
+    "denominator_pci_first": 463,
+    "difference_pp": -1.991333,
+    "upper_score_limit_pp": 3.419849,
+    "one_sided_p": 0.0009438,
+    "passes_margin": true
+  },
+  "selected_completions": {
+    "paper_split_20_5": {
+      "assigned_events_valve_first": 125,
+      "denominator_valve_first": 498,
+      "assigned_events_pci_first": 117,
+      "denominator_pci_first": 488,
+      "difference_pp": 1.124992,
+      "upper_score_limit_pp": 6.494897,
+      "one_sided_p": 0.0228416,
+      "passes_margin": true
+    },
+    "shift_one_21_4": {
+      "assigned_events_valve_first": 126,
+      "denominator_valve_first": 498,
+      "assigned_events_pci_first": 116,
+      "denominator_pci_first": 488,
+      "difference_pp": 1.530713,
+      "upper_score_limit_pp": 6.899434,
+      "one_sided_p": 0.0321078,
+      "passes_margin": false
+    },
+    "all_excess_25_0": {
+      "assigned_events_valve_first": 130,
+      "denominator_valve_first": 498,
+      "assigned_events_pci_first": 112,
+      "denominator_pci_first": 488,
+      "difference_pp": 3.153598,
+      "upper_score_limit_pp": 8.51639,
+      "one_sided_p": 0.1039336,
+      "passes_margin": false
+    },
+    "least_excess_0_25": {
+      "assigned_events_valve_first": 105,
+      "denominator_valve_first": 498,
+      "assigned_events_pci_first": 137,
+      "denominator_pci_first": 488,
+      "difference_pp": -6.989433,
+      "upper_score_limit_pp": -1.621074,
+      "one_sided_p": 4e-07,
+      "passes_margin": true
+    },
+    "balanced_25_25": {
+      "assigned_events_valve_first": 130,
+      "denominator_valve_first": 498,
+      "assigned_events_pci_first": 137,
+      "denominator_pci_first": 488,
+      "difference_pp": -1.969353,
+      "upper_score_limit_pp": 3.578791,
+      "one_sided_p": 0.0012353,
+      "passes_margin": true
+    }
+  },
+  "failing_count_pairs": 55,
+  "total_count_pairs": 676,
+  "first_failing_valve_first_count_by_pci_first_count": {
+    "0": 16,
+    "1": 17,
+    "2": 18,
+    "3": 19,
+    "4": 20,
+    "5": 21,
+    "6": 22,
+    "7": 23,
+    "8": 24,
+    "9": 25,
+    "10": null,
+    "11": null,
+    "12": null,
+    "13": null,
+    "14": null,
+    "15": null,
+    "16": null,
+    "17": null,
+    "18": null,
+    "19": null,
+    "20": null,
+    "21": null,
+    "22": null,
+    "23": null,
+    "24": null,
+    "25": null
+  },
+  "all_completions_crude_point_difference_pp": [
+    -6.989433142405688,
+    3.153597998551583
+  ]
+}
