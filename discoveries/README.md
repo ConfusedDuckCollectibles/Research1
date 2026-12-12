@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Compared two period-drift clocks for Ansky’s eruptions](ansky-exact-period-drift/): both fit an increasing period, but after refitting the exact constant-drift clock puts cycle 50 about 17–19 days later.
+
 - [Bounded stroke-or-bleeding timing after high-risk TIA in OCEANIC-STROKE](oceanic-stroke-tia-event-timing/): the early and later recorded event counts point in opposite directions for every feasible overlap, but the full subgroup comparison is unresolved.
 
 - [Replayed TRAPPIST-1’s Paβ ratio from the displayed spectra](trappist1-pab-figure-replay/): seven visits agree to within 90 ppm, but the July 2018 and July 2020 ratios do not reproduce.
