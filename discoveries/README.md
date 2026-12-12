@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Compared public versions of the Can-Prevent-Lung trial](can-prevent-lung-endpoint-audit/): the registry, article and attached protocol describe different primary tests; diameter and volume can classify the same growth differently.
+
 - [Matched apparent pulsar motion from different supernova kicks](j0653-kick-projection/): three modeled histories at the same distance and apparent motion have kicks of 326, 431 and 558 km/s; their unmeasured radial velocities differ.
 
 - [Exact maximum: 84 points for genus seven over F25](genus7-f25-maximum/): the last 85-point case is ruled out by exact searches and a parity obstruction for a double cover.

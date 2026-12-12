@@ -1,0 +1,24 @@
+n=35; critical count=28; rate=80.000%
+  reference 65%: pass probability 4.1938%
+  reference 70%: pass probability 13.2647%
+  reference 75%: pass probability 32.2282%
+  reference 80%: pass probability 59.9333%
+  reference 85%: pass probability 85.6188%
+n=40; critical count=32; rate=80.000%
+  reference 65%: pass probability 3.0255%
+  reference 70%: pass probability 11.1009%
+  reference 75%: pass probability 29.9832%
+  reference 80%: pass probability 59.3127%
+  reference 85%: pass probability 86.4598%
+With 35 observed outcomes out of 40:
+  observed successes=27; minimum successes among 5 missing: 5
+  observed successes=28; minimum successes among 5 missing: 4
+  observed successes=29; minimum successes among 5 missing: 3
+  observed successes=30; minimum successes among 5 missing: 2
+  observed successes=31; minimum successes among 5 missing: 1
+  observed successes=32; minimum successes among 5 missing: 0
+Diameter cutoffs under equal scaling:
+  +20% diameter => +72.8000% volume
+  +20% volume => +6.2659% diameter
+  (3, 15)->(7, 15) mm: sum-diameter growth 22.2222%; sum-volume growth 9.2887%
+  (3, 15)->(3, 16) mm: sum-diameter growth 5.5556%; sum-volume growth 21.1934%
