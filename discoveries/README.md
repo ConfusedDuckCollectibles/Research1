@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Checked persistence of the Antarctic Intermediate Water shift](aaiw-transition-persistence/): post-2015 salinification weakens sharply when the first two years are left out, but densification persists.
+
 - [Checked the Euclid halo-shape field split](euclid-halo-field-split/): the printed late-type north–south difference is 4.22 times its quoted uncertainty; the early-type aligned signal survives a conservative cross-bin covariance check.
 
 - [Separated fractional and absolute flare color in Orion](orion-flare-relative-colors/): two candidates brighten more relative to their hosts at longer wavelengths, including one with higher absolute energy in the shorter band.

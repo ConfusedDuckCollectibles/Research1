@@ -1,0 +1,44 @@
+All slopes per decade. Monthly runs use HAC12 for OLS, conditional on digitization.
+AAIW salinity (author notebook)
+  2004–2015: Sen, OLS, HAC12 lo and hi: -0.00553285, -0.00692143, -0.0103079, -0.00353492
+  2016–2023: Sen, OLS, HAC12 lo and hi: 0.00402439, 0.00362477, 0.00106733, 0.00618221
+  2018–2023: Sen, OLS, HAC12 lo and hi: 0.000481213, 0.000301266, -0.00229763, 0.00290016
+AAIW salinity (publisher figure)
+  2004–2015: Sen, OLS, HAC12 lo and hi: -0.00553181, -0.00695274, -0.0103479, -0.00355763
+  2016–2023: Sen, OLS, HAC12 lo and hi: 0.00402117, 0.00369247, 0.0011308, 0.00625414
+  2018–2023: Sen, OLS, HAC12 lo and hi: 0.000536156, 0.000420698, -0.00221896, 0.00306036
+  OLS digitization ranges: [(-0.007058, -0.006879), (0.003523, 0.003692), (0.000212, 0.000522)]
+Winter Water salinity (author notebook)
+  2004–2015: Sen, OLS, HAC12 lo and hi: -0.0321771, -0.0293731, -0.0478807, -0.0108655
+  2016–2023: Sen, OLS, HAC12 lo and hi: 0.031303, 0.0296614, 0.0150683, 0.0442544
+  2018–2023: Sen, OLS, HAC12 lo and hi: 0.00927319, 0.00806627, -0.0145273, 0.0306599
+Winter Water salinity (publisher figure)
+  2004–2015: Sen, OLS, HAC12 lo and hi: -0.0321768, -0.0294269, -0.0479534, -0.0109004
+  2016–2023: Sen, OLS, HAC12 lo and hi: 0.0316997, 0.0297521, 0.0153378, 0.0441663
+  2018–2023: Sen, OLS, HAC12 lo and hi: 0.0105733, 0.00843975, -0.0138015, 0.030681
+  OLS digitization ranges: [(-0.029509, -0.029126), (0.029407, 0.030533), (0.007927, 0.00906)]
+AAIW depth (author notebook)
+  2004–2015: Sen, OLS, HAC12 lo and hi: -6.95956, -8.59669, -17.3393, 0.14589
+  2016–2023: Sen, OLS, HAC12 lo and hi: 7.74462, 9.00329, 2.79228, 15.2143
+  2018–2023: Sen, OLS, HAC12 lo and hi: 3.81809, 5.34865, -2.23605, 12.9333
+AAIW depth (publisher figure)
+  2004–2015: Sen, OLS, HAC12 lo and hi: -6.92181, -8.51258, -17.1666, 0.141441
+  2016–2023: Sen, OLS, HAC12 lo and hi: 7.57073, 8.92273, 2.744, 15.1015
+  2018–2023: Sen, OLS, HAC12 lo and hi: 3.44818, 5.30208, -2.26991, 12.8741
+  OLS digitization ranges: [(-8.677507, -8.370949), (8.914115, 9.017714), (5.268371, 5.492517)]
+AAIW density (author notebook)
+  2004–2015: Sen, OLS, HAC12 lo and hi: -0.0128114, -0.0151429, -0.0213182, -0.00896754
+  2016–2023: Sen, OLS, HAC12 lo and hi: 0.00811909, 0.00859738, 0.00444241, 0.0127523
+  2018–2023: Sen, OLS, HAC12 lo and hi: 0.00705731, 0.00711387, 0.00231482, 0.0119129
+AAIW density (publisher figure)
+  2004–2015: Sen, OLS, HAC12 lo and hi: -0.0126742, -0.0151185, -0.0212887, -0.00894831
+  2016–2023: Sen, OLS, HAC12 lo and hi: 0.00796197, 0.00856158, 0.00445109, 0.0126721
+  2018–2023: Sen, OLS, HAC12 lo and hi: 0.00706725, 0.00709719, 0.00238033, 0.011814
+  OLS digitization ranges: [(-0.015254, -0.01508), (0.007791, 0.008725), (0.006717, 0.007349)]
+Red annual meltwater-transport model ensemble (mSv/decade; no HAC for these illustrative small windows)
+  1994–2015: Sen +15.54, OLS +15.65, OLS across extraction widths +15.62 to +15.65
+  2016–2024: Sen -28.29, OLS -41.86, OLS across extraction widths -41.89 to -41.86
+  2018–2024: Sen -6.76, OLS +0.48, OLS across extraction widths +0.48 to +0.48
+  2016–2023: Sen -25.83, OLS -35.49, OLS across extraction widths -35.55 to -35.49
+  2018–2023: Sen +21.96, OLS +30.94, OLS across extraction widths +30.89 to +30.94
+Meltwater magnitude averages (mSv): 1994–2016 118.40; 2018–2024 96.47
