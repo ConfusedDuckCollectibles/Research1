@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Two rank-four 85-point Weil types excluded](genus7-f25-85-rank4-surface-exclusion/): the genus-seven census is down to nine candidate types; the overall bound remains 84–85.
+
 - [Which summers support Greenland’s 60% melt attribution?](greenland-summer-attribution-coverage/): the published slopes reproduce through 2023; three public model series show that adding 2024 changes the fitted total decline.
 
 - [Two 85-point Weil types excluded on the maximal elliptic surface](genus7-f25-85-rank3-surface-exclusion/): two-map lattices reduce to determinant-six and singular determinant-seven systems, none with the required point counts.
