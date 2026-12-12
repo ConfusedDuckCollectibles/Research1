@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Separated two projected slopes in a dark-halo lensing test](lensing-projected-slope/): the plotted theoretical trace uses a local derivative, while the B1938+666 observation uses a mass-weighted interior slope.
+
 - [Recovered the event counts behind MINDACT UltraLow](mindact-ultralow-event-counts/): the younger eight-year comparison rests on seven observed events; it does not establish treatment equivalence.
 
 - [Narrowed the genus-five point bound over F₁₉](genus5-f19-upper-bound/): a computer-assisted proof rules out 57, leaving 55 or 56; the exact maximum remains open.
