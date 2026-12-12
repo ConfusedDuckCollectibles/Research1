@@ -1,0 +1,21 @@
+140 h^-1 Mpc: December 392.81 ± 27.62; March corrected center 377.06 km/s
+kmin=0.000000, min Q certified: [16.3588, 16.3588]
+December diagonal: Q=25.647; normal equivalent z=3.044; simulation p=0.003025 (SE~0.000063)
+December nested-shell proxy: Q=35.399; normal equivalent z=4.053; simulation p=0.000137 (SE~0.000014)
+December smooth corr + nugget: Q=40.524; normal equivalent z=4.523; simulation p=0.000064 (SE~0.000009)
+December min-Q covariance witness: Q=16.359; normal equivalent z=1.883; simulation p=0.063327 (SE~0.000281)
+March center, December diagonal (sensitivity): Q=24.411; normal equivalent z=2.903; simulation p=0.004617 (SE~0.000078)
+Literature GP diagonal: Q=15.866; normal equivalent z=1.814; simulation p=0.070580 (SE~0.000296)
+Literature GP full covariance: Q=14.887; normal equivalent z=1.674; simulation p=0.094443 (SE~0.000338)
+Corrected literature GP diagonal: Q=16.982; normal equivalent z=1.969; simulation p=0.049536 (SE~0.000251)
+Corrected literature GP full covariance: Q=15.625; normal equivalent z=1.780; simulation p=0.075620 (SE~0.000305)
+kmin=0.001571, min Q certified: [16.6559, 16.6559]
+December diagonal: Q=26.030; normal equivalent z=3.087; simulation p=0.002633 (SE~0.000059)
+December nested-shell proxy: Q=35.646; normal equivalent z=4.076; simulation p=0.000124 (SE~0.000013)
+December smooth corr + nugget: Q=40.796; normal equivalent z=4.547; simulation p=0.000063 (SE~0.000009)
+December min-Q covariance witness: Q=16.656; normal equivalent z=1.924; simulation p=0.057964 (SE~0.000270)
+March center, December diagonal (sensitivity): Q=24.729; normal equivalent z=2.940; simulation p=0.004176 (SE~0.000074)
+Literature GP diagonal: Q=16.375; normal equivalent z=1.885; simulation p=0.060155 (SE~0.000275)
+Literature GP full covariance: Q=15.367; normal equivalent z=1.743; simulation p=0.081771 (SE~0.000316)
+Corrected literature GP diagonal: Q=17.531; normal equivalent z=2.043; simulation p=0.041697 (SE~0.000231)
+Corrected literature GP full covariance: Q=16.130; normal equivalent z=1.851; simulation p=0.064957 (SE~0.000285)
