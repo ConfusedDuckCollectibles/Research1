@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Tested mixed gamma-ray trapping in SN 2024vjm](sn2024vjm-trapping-mixture/): early and late luminosity constraints strongly limit fast-leaking light in a radioactive mixture, with the bound sensitive to the input ratios.
+
 - [Tested standard cusps against 136 nearby-galaxy profiles](manga-nfw-shape-census/): 128 fit the released shape intervals; in two of the eight that do not, subtracting all measured atomic gas cannot close the gap under the tested decomposition.
 
 - [Compared public versions of the Can-Prevent-Lung trial](can-prevent-lung-endpoint-audit/): the registry, article and attached protocol describe different primary tests; diameter and volume can classify the same growth differently.
