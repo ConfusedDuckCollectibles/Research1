@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Tested one-factor case mix in HORIZON-Breast07](horizon-breast07-control-mix/): none of three published subgroup splits reaches the new control rate by reweighting alone, but a joint-mix counterexample does. This is not an indirect drug ranking.
+
 - [Tested mixed gamma-ray trapping in SN 2024vjm](sn2024vjm-trapping-mixture/): early and late luminosity constraints strongly limit fast-leaking light in a radioactive mixture, with the bound sensitive to the input ratios.
 
 - [Tested standard cusps against 136 nearby-galaxy profiles](manga-nfw-shape-census/): 128 fit the released shape intervals; in two of the eight that do not, subtracting all measured atomic gas cannot close the gap under the tested decomposition.
