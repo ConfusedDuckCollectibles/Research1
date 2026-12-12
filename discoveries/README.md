@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Bounded early completion with a negative year-two leukemia blood test in MAJIC](majic-early-completion-mrd/): at the stricter threshold, at least 104 of 301 with VO versus at most 67 of 306 with AV, using the reconstructed denominators. Not a survival result.
+
 - [Rechecked the reported North Pacific glacial oxygen drop](north-pacific-oxygen-core-windows/): two cited cores do not reproduce the same decline in matched age windows.
 
 - [Checked the fatal-event gap in LOTIS-5](lotis5-fatal-event-age-window/): the age mix explains little of the full-window gap; the shorter window reverses the crude comparison.

@@ -1,0 +1,12 @@
+stop counts (AV, VO): 67 242
+m5 MRD counts (AV, VO): 117 163
+m5 False (0, 67, 306) (104, 163, 301) 12.656..54.153 pp
+  VO documented stopping count required: 204
+m5 True (0, 67, 306) (73, 163, 301) 2.357..54.153 pp
+  VO documented stopping count required: 235
+m4 MRD counts (AV, VO): 158 208
+m4 False (0, 67, 306) (149, 208, 301) 27.606..69.103 pp
+  VO documented stopping count required: 159
+m4 True (0, 67, 306) (118, 208, 301) 17.307..69.103 pp
+  VO documented stopping count required: 190
+Recorded severe infections (AV, VO): 25 31
