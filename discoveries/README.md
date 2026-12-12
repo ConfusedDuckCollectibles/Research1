@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Matched the Scandinavian glacier records through 2025](scandinavia-glacier-panel-2025/): the 12-glacier north-south gap reversed in 2025, and the 2024 balance year alone flips the preceding decade average. Two signs in the Swedish release do not reconcile.
+
 - [Tested one-factor case mix in HORIZON-Breast07](horizon-breast07-control-mix/): none of three published subgroup splits reaches the new control rate by reweighting alone, but a joint-mix counterexample does. This is not an indirect drug ranking.
 
 - [Tested mixed gamma-ray trapping in SN 2024vjm](sn2024vjm-trapping-mixture/): early and late luminosity constraints strongly limit fast-leaking light in a radioactive mixture, with the bound sensitive to the input ratios.
