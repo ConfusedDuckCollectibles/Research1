@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Tested the cylindrical no-dark-matter rotation-curve model](ndgr-cylindrical-convexity/): an exact bound exceeds three reported fits under the stated equations; outer radii also expose a systematic overprediction.
+
 - [Replayed the DYAMOND supplemental MRI decision](dyamond-mri-early-threshold/): five invasive diagnoses alone reach the interim count boundary, and the reanalysis recovers the planned two-stage error rates.
 
 - [Isolated the ACT temperature penalty on a JWST power-boost model](jwst-boost-act-primary/): temperature drives the fixed-background mismatch, while early-only support or a free smooth temperature residual greatly weakens it.
