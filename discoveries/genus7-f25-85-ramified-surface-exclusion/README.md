@@ -1,0 +1,31 @@
+# Five more 85-point genus-seven Weil types are excluded
+
+**Result.** A smooth, projective, geometrically connected genus-seven curve over F25 with 85 rational points cannot have shifted real Weil polynomial
+$$
+x^4(x^3-11x^2+kx-25)\quad(31\le k\le34),\qquad
+x^4(x-5)^2(x-1).
+$$
+Here $x=\pi+\bar\pi+10$. The four cubic types require 437, 439, 441 and 443 points over F625, and the last type requires 445. This leaves four candidate types in our census: $(x-1)^4(x^3-7x^2+11x-1)$, $(x-1)^4(x^3-7x^2+12x-1)$, $(x-1)^4(x^3-7x^2+12x-2)$ and $(x-5)(x-1)^6$. It does **not** settle the unrestricted maximum, which remains 84 or 85. This is a computer-assisted result produced with AI assistance and not externally peer reviewed.
+
+## From determinant five to two elliptic maps
+
+Let $A$ be the maximal isotypic fourfold in the Jacobian. The polarization on it has determinant five and kernel of order 25: the complementary constant coefficient has absolute value 25, by the [maximal-factor gluing estimate including at characteristic five](../genus7-f25-88-exclusion/), and determinant one would split the principal polarization. Quotient by an isotropic alpha-five subgroup exactly as in the [earlier ramified calculation](../genus7-f25-86-four-types/). The quaternionic Hom lattice is the inverse image of a hyperplane in a principal maximal module modulo its quaternion uniformizer. The prior principal census has eight classes. The calculation covers all 16,276 residue hyperplanes in each class, including degenerate ones.
+
+For each hyperplane we enumerate short vectors of norm at most five. The norm is the degree of the corresponding elliptic map. A map of degree at most two is impossible because the maximal elliptic curve $E$ has only 36 rational points. Independent maps of degrees $a,b$ and cross term $c$ give a cycle with determinant $ab-N(c)$. A possible common generic degree $e>1$ must be a proper common divisor of $a,b$, and must divide every trace pairing of the cross term. If $e=a$ or $b$, the normalized image is elliptic and the two maps are dependent. A certified birational pair of determinant at most five is impossible by adjunction, because the arithmetic genus of the image is $1+ab-N(c)$.
+
+The remaining markings are 288 with minimum degree three and 366 with minimum degree four. Each degree-three mark has a determinant-six (3,3) birational pair. For each degree-four mark a determinant-seven (4,4) birational pair exists, with cross term in one of two two-sided diagonal-unit classes, allowing a swap of factors. The file `expected-lattice.txt` contains the per-class finite census, recomputed using reversed integral bases. In it, nd is the nondegeneracy flag. A pair label is determinant / degrees and cross-term norm; for (4,4) determinant seven the final field encodes 100 plus the orbit index.
+
+For the four cubic polynomials the degree-four marks are in fact unavailable. Exactly one simple Hensel factor of the complementary polynomial vanishes modulo five (the derivative at zero is a unit); the kernel lies in the height-two, dimension-one summand and is its full 5-torsion. This is the nondegenerate-hyperplane case, precisely as in the [earlier local argument](../genus7-f25-86-cubic-cover/#forcing-degree-three). The checker eliminates all degree-four marks when restricting to these hyperplanes. We keep them for the last type. The determinant-six scan uses all five extension targets; the determinant-seven scan uses 445, the only remaining target for that branch.
+
+## Counting the candidate images
+
+The image of a birational pair has divisor polarization given by the adjugate of its degree matrix. We use $y^2=x^3+1$ for $E$; for the endomorphism coordinates see the [previous surface census](../genus7-f25-85-rank3-surface-exclusion/). The graph convention uses off-diagonal $-c$.
+
+* **Determinant six.** The image has arithmetic genus seven and so is smooth. The two diagonal-unit classes of norm-three cross terms have 30 rational twist representatives in total. Two traversals of the resulting six-dimensional section spaces agree: 44,604 sections with 85 points survive the first projection cap; 7,776 survive both caps. None has a required F625 point count. Keeping sections that meet the counts even if they have other geometric defects is conservative.
+* **Determinant seven.** The image has arithmetic genus eight and its normalization has genus seven. It is therefore geometrically integral with exactly one rational singularity of delta invariant one. The only cross-term representatives needed, after applying diagonal units and swapping factors, are `(-3,-4,-2,3)` and `(-3,-4,-2,4)`. The Picard twist quotient by rational translations is trivial: the determinant-seven polarization has kernel killed by seven, but the rational points of $E^2$ have exponent six. We evaluate all projective sections through the required singularity, using at every rational grid point the vanishing of the section and its two first derivatives. At a point on the graph removed from the auxiliary divisor, divide first in the local ring; on that graph the singularity test is equivalent to vanishing of the first and second transverse coefficients and the mixed coefficient of the numerator. We reconstruct the section spaces by restriction to the opposite graph using disjoint samples. For a delta-one singularity, the pairs of image counts compatible with normalized counts `(85,445)` are precisely `(84,444)`, `(85,445)`, `(86,444)` (split node, cusp, nonsplit node). Two opposite projective traversals agree on all counts; none of these pairs occurs.
+
+The numerical searches retain sections with extra singularities or non-integral components when they survive the filters. This does not remove any genuine candidate. A genuine integral image also cannot contain a projection fiber, so each projection cap is valid.
+
+## Reproduce
+
+Run `bash replay.sh` here with Python 3 + SymPy, curl, Bash and a C++20 compiler with OpenMP and AVX2. The scripts fetch only read-only inputs pinned to public commits. The marked lattice basis reversal, the two independent graph restriction samples, and opposite finite-field traversal orders give exact cross-checks. This result narrows the search; it is not announced as an unrestricted record.
