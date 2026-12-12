@@ -1,0 +1,17 @@
+Tec+Tal: randomized=278, inferred safety=271, infections grades 3/4=86, grade 5=3
+Tal+Pom: randomized=282, inferred safety=280, infections grades 3/4=71, grade 5=4
+EPd/PVd: randomized=278, inferred safety=266, infections grades 3/4=66, grade 5=3
+
+Tec+Tal compared with Tal+Pom
+ grades 3/4: exploratory treated-count Fisher p=0.1087
+ grades 3/4: randomized completion difference +5.05 to +8.28 pp
+ grades 3–5: randomized completion difference +3.63 to +9.36 pp
+ pfs_12_pct: +15.5 pp; marginal-limit range [+5.30,+25.40]; exploratory log-log [+8.33,+22.67]
+ os_12_pct: +2.5 pp; marginal-limit range [-5.30,+10.40]; exploratory log-log [-2.96,+7.96]
+
+Tec+Tal compared with EPd/PVd
+ grades 3/4: exploratory treated-count Fisher p=0.0847
+ grades 3/4: randomized completion difference +2.88 to +9.71 pp
+ grades 3–5: randomized completion difference +1.80 to +10.79 pp
+ pfs_12_pct: +58.2 pp; marginal-limit range [+46.80,+67.90]; exploratory log-log [+50.56,+65.84]
+ os_12_pct: +11.7 pp; marginal-limit range [+2.80,+20.40]; exploratory log-log [+5.45,+17.95]

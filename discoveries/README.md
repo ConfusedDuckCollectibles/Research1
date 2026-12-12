@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Compared the two active MonumenTAL-6 arms](monumental6-active-arms/): the one-year progression-free gap is larger than the survival gap; omitted safety participants cannot erase the observed infection ordering.
+
 - [Measured the viewing-angle coverage of a black-hole disk test](gw-disk-orientation-coverage/): at 100 Schwarzschild radii, the paper’s optimistic contour covers about 42% of isotropic directions.
 
 - [Checked the earlier dichloroacetate survival comparison in PDCD](pdcd-dca-survival-sensitivity/): all observed rates favored treatment, but the earlier comparison was too imprecise to determine the benefit after counting follow-up beyond stopping.

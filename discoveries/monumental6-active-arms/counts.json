@@ -1,0 +1,24 @@
+{
+  "source": "https://onlineprogram.hematology.org/paper-details.aspx?pid=692431",
+  "trial": "NCT06208150",
+  "arms": {
+    "Tec+Tal": {
+      "randomized": 278,
+      "pfs_12_pct": [88.6, 83.8, 92.0],
+      "os_12_pct": [91.3, 87.0, 94.2],
+      "safety_pct": {"ae34":84.9,"ae5":3.3,"all_stop":5.9,"infection34":31.7,"infection5":1.1,"hypogamma":59.8,"ig":92.3,"crs":65.3,"crs1":53.9,"crs2":10.0,"icans":6.3,"taste":76.0,"weight":40.6,"ataxia":3.3,"ataxia_stop":0.7}
+    },
+    "Tal+Pom": {
+      "randomized": 282,
+      "pfs_12_pct": [73.1, 66.6, 78.5],
+      "os_12_pct": [88.8, 83.8, 92.3],
+      "safety_pct": {"ae34":85.0,"ae5":2.9,"all_stop":6.4,"infection34":25.4,"infection5":1.4,"hypogamma":46.8,"ig":79.6,"crs":63.9,"crs1":47.9,"crs2":13.9,"icans":5.0,"taste":73.9,"weight":38.9,"ataxia":5.7,"ataxia3":0.7,"ataxia_stop":1.1}
+    },
+    "EPd/PVd": {
+      "randomized": 278,
+      "pfs_12_pct": [30.4, 24.1, 37.0],
+      "os_12_pct": [79.6, 73.8, 84.2],
+      "safety_pct": {"ae34":77.4,"ae5":2.3,"all_stop":3.8,"infection34":24.8,"infection5":1.1,"hypogamma":30.8,"ig":31.6,"taste":4.5,"weight":5.3}
+    }
+  }
+}
