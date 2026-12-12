@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Two ordinary 85-point Weil types excluded](genus7-f25-85-ordinary-det4-exclusion/): all 96 candidate divisors with 85 points are singular; two possible Weil types remain.
+
 - [Five ramified 85-point Weil types excluded](genus7-f25-85-ramified-surface-exclusion/): four candidate types now remain; the unrestricted genus-seven maximum is still 84 or 85.
 
 - [What drives WASP-107 b’s apparent orbital decay?](wasp107b-decay-leverage/): omitting either of two precise Webb transits or allowing one second of extra timing scatter changes the inference.
