@@ -1,0 +1,298 @@
+{
+  "matching_checks": {
+    "annual": {
+      "matched_model_country_scenario_points": 2198,
+      "max_baseline_shift_discrepancy_across_anchors": 2.5e-15
+    },
+    "winter": {
+      "matched_model_country_scenario_points": 2198,
+      "max_baseline_shift_discrepancy_across_anchors": 3e-15
+    }
+  },
+  "results": {
+    "annual/1850–1899": {
+      "ssp126": {
+        "country_count": 34,
+        "all_available": {
+          "countries_at_levels": {
+            "25": 0,
+            "50": 0,
+            "75": 4,
+            "100": 11
+          },
+          "max_on_open_intervals": 11,
+          "first_open_interval_with_18": null
+        },
+        "three_direct": {
+          "countries_at_levels": {
+            "25": 0,
+            "50": 0,
+            "75": 6,
+            "100": 11
+          },
+          "max_on_open_intervals": 11,
+          "first_open_interval_with_18": null
+        }
+      },
+      "ssp245": {
+        "country_count": 34,
+        "all_available": {
+          "countries_at_levels": {
+            "25": 0,
+            "50": 0,
+            "75": 1,
+            "100": 3
+          },
+          "max_on_open_intervals": 3,
+          "first_open_interval_with_18": null
+        },
+        "three_direct": {
+          "countries_at_levels": {
+            "25": 0,
+            "50": 0,
+            "75": 1,
+            "100": 3
+          },
+          "max_on_open_intervals": 3,
+          "first_open_interval_with_18": null
+        }
+      },
+      "ssp370": {
+        "country_count": 34,
+        "all_available": {
+          "countries_at_levels": {
+            "25": 0,
+            "50": 0,
+            "75": 0,
+            "100": 2
+          },
+          "max_on_open_intervals": 2,
+          "first_open_interval_with_18": null
+        },
+        "three_direct": {
+          "countries_at_levels": {
+            "25": 0,
+            "50": 0,
+            "75": 0,
+            "100": 1
+          },
+          "max_on_open_intervals": 1,
+          "first_open_interval_with_18": null
+        }
+      }
+    },
+    "annual/1991–2020": {
+      "ssp126": {
+        "country_count": 34,
+        "all_available": {
+          "countries_at_levels": {
+            "25": 0,
+            "50": 3,
+            "75": 17,
+            "100": 30
+          },
+          "max_on_open_intervals": 30,
+          "first_open_interval_with_18": 77.6764664
+        },
+        "three_direct": {
+          "countries_at_levels": {
+            "25": 0,
+            "50": 3,
+            "75": 18,
+            "100": 29
+          },
+          "max_on_open_intervals": 29,
+          "first_open_interval_with_18": 72.07367776
+        }
+      },
+      "ssp245": {
+        "country_count": 34,
+        "all_available": {
+          "countries_at_levels": {
+            "25": 0,
+            "50": 0,
+            "75": 3,
+            "100": 9
+          },
+          "max_on_open_intervals": 9,
+          "first_open_interval_with_18": null
+        },
+        "three_direct": {
+          "countries_at_levels": {
+            "25": 0,
+            "50": 0,
+            "75": 4,
+            "100": 10
+          },
+          "max_on_open_intervals": 10,
+          "first_open_interval_with_18": null
+        }
+      },
+      "ssp370": {
+        "country_count": 34,
+        "all_available": {
+          "countries_at_levels": {
+            "25": 0,
+            "50": 0,
+            "75": 1,
+            "100": 3
+          },
+          "max_on_open_intervals": 3,
+          "first_open_interval_with_18": null
+        },
+        "three_direct": {
+          "countries_at_levels": {
+            "25": 0,
+            "50": 0,
+            "75": 1,
+            "100": 3
+          },
+          "max_on_open_intervals": 3,
+          "first_open_interval_with_18": null
+        }
+      }
+    },
+    "winter/1850–1899": {
+      "ssp126": {
+        "country_count": 34,
+        "all_available": {
+          "countries_at_levels": {
+            "25": 0,
+            "50": 0,
+            "75": 5,
+            "100": 10
+          },
+          "max_on_open_intervals": 10,
+          "first_open_interval_with_18": null
+        },
+        "three_direct": {
+          "countries_at_levels": {
+            "25": 0,
+            "50": 1,
+            "75": 4,
+            "100": 8
+          },
+          "max_on_open_intervals": 8,
+          "first_open_interval_with_18": null
+        }
+      },
+      "ssp245": {
+        "country_count": 34,
+        "all_available": {
+          "countries_at_levels": {
+            "25": 0,
+            "50": 0,
+            "75": 2,
+            "100": 5
+          },
+          "max_on_open_intervals": 5,
+          "first_open_interval_with_18": null
+        },
+        "three_direct": {
+          "countries_at_levels": {
+            "25": 0,
+            "50": 0,
+            "75": 1,
+            "100": 5
+          },
+          "max_on_open_intervals": 5,
+          "first_open_interval_with_18": null
+        }
+      },
+      "ssp370": {
+        "country_count": 34,
+        "all_available": {
+          "countries_at_levels": {
+            "25": 0,
+            "50": 0,
+            "75": 0,
+            "100": 2
+          },
+          "max_on_open_intervals": 2,
+          "first_open_interval_with_18": null
+        },
+        "three_direct": {
+          "countries_at_levels": {
+            "25": 0,
+            "50": 0,
+            "75": 0,
+            "100": 2
+          },
+          "max_on_open_intervals": 2,
+          "first_open_interval_with_18": null
+        }
+      }
+    },
+    "winter/1991–2020": {
+      "ssp126": {
+        "country_count": 34,
+        "all_available": {
+          "countries_at_levels": {
+            "25": 0,
+            "50": 6,
+            "75": 28,
+            "100": 34
+          },
+          "max_on_open_intervals": 34,
+          "first_open_interval_with_18": 69.84460499
+        },
+        "three_direct": {
+          "countries_at_levels": {
+            "25": 0,
+            "50": 3,
+            "75": 29,
+            "100": 34
+          },
+          "max_on_open_intervals": 34,
+          "first_open_interval_with_18": 68.90903968
+        }
+      },
+      "ssp245": {
+        "country_count": 34,
+        "all_available": {
+          "countries_at_levels": {
+            "25": 0,
+            "50": 0,
+            "75": 5,
+            "100": 10
+          },
+          "max_on_open_intervals": 10,
+          "first_open_interval_with_18": null
+        },
+        "three_direct": {
+          "countries_at_levels": {
+            "25": 0,
+            "50": 1,
+            "75": 4,
+            "100": 9
+          },
+          "max_on_open_intervals": 9,
+          "first_open_interval_with_18": null
+        }
+      },
+      "ssp370": {
+        "country_count": 34,
+        "all_available": {
+          "countries_at_levels": {
+            "25": 0,
+            "50": 0,
+            "75": 2,
+            "100": 4
+          },
+          "max_on_open_intervals": 4,
+          "first_open_interval_with_18": null
+        },
+        "three_direct": {
+          "countries_at_levels": {
+            "25": 0,
+            "50": 0,
+            "75": 1,
+            "100": 4
+          },
+          "max_on_open_intervals": 4,
+          "first_open_interval_with_18": null
+        }
+      }
+    }
+  }
+}
