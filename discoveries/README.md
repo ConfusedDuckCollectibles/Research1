@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Tested a growing power-generation baseline in the 2028 emissions scenario](clean-power-generation-baseline/): the 2027–2028 sign flips at 3.6% growth in the renewable-share conversion, while 2028 stays above 2025. Not a new forecast.
+
 - [Separated two factor VIII threshold denominators in ASH 601](hemophilia-fviii-threshold-denominator/): 22.7% is the high-score rate above the cutoff; 74.5% is the fraction of high scorers the cutoff missed in the genotype-positive subgroup.
 
 - [Bounded enrollment selection in the epeleuton sickle-cell study](epeleuton-selection-moment-bound/): the stable-rate model permits much of the observed drop, but matching baseline moments puts the expected no-effect rate near or above 2.58. Not a treatment effect estimate.
