@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Checked center and timing in CORDMILK](cordmilk-center-sequence/): the small overall difference masks opposing site contrasts, and two denominator checks need clarification.
+
 - [Checked persistence of the Antarctic Intermediate Water shift](aaiw-transition-persistence/): post-2015 salinification weakens sharply when the first two years are left out, but densification persists.
 
 - [Checked the Euclid halo-shape field split](euclid-halo-field-split/): the printed late-type north–south difference is 4.22 times its quoted uncertainty; the early-type aligned signal survives a conservative cross-bin covariance check.
