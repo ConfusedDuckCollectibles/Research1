@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Tested a shared diameter across M87’s 86 GHz observations](m87-86ghz-diameter/): the penalty for sharing one scale is larger in the data than in a fixed-source mock, and falls when the resolved 2018 epoch is fit separately.
+
 - [Recovered the events outside survodutide’s shorter follow-up window](synchronize-cvot-followup-windows/): the extra observed time had a higher crude cardiovascular event rate on survodutide, without establishing a stopping effect or changing the primary result.
 
 - [Tested the input cutoff in a forest dark-energy fit](priya-eboss-support/): public code clamps the response below its stated support; withholding or reweighting those data is not equivalent in a public-emulator replay.
