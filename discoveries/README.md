@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Matched apparent pulsar motion from different supernova kicks](j0653-kick-projection/): three modeled histories at the same distance and apparent motion have kicks of 326, 431 and 558 km/s; their unmeasured radial velocities differ.
+
 - [Exact maximum: 84 points for genus seven over F25](genus7-f25-maximum/): the last 85-point case is ruled out by exact searches and a parity obstruction for a double cover.
 
 - [Where the first year went in OptiTROP-Breast03](optitrop-breast03-first-year-time/): about 2.74 more months before progression, while time alive overall differed by 0.31 months at the interim cut; a survival benefit is not established.
