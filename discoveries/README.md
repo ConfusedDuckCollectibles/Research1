@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Recovered the event counts behind MINDACT UltraLow](mindact-ultralow-event-counts/): the younger eight-year comparison rests on seven observed events; it does not establish treatment equivalence.
+
 - [Narrowed the genus-five point bound over F₁₉](genus5-f19-upper-bound/): a computer-assisted proof rules out 57, leaving 55 or 56; the exact maximum remains open.
 
 - [Checked HARMONIA’s early blood-marker comparison](harmonia-biomarker-between-arms/): every compatible paired threshold table gives a nonsignificant exact between-arm benchmark; the clinical result is unchanged.

@@ -1,0 +1,17 @@
+No CT n=36, CT n=52; marginal histories 2, 21; events {(2, 3)}, {(3, 4)}
+No CT n=37, CT n=51; marginal histories 3, 20; events {(2, 3)}, {(3, 4)}
+No CT n=38, CT n=50; marginal histories 4, 18; events {(2, 3)}, {(3, 4)}
+No CT n=39, CT n=49; marginal histories 5, 13; events {(2, 3)}, {(3, 4)}
+No CT n=40, CT n=48; marginal histories 5, 7; events {(2, 3)}, {(3, 4)}
+No CT n=41, CT n=47; marginal histories 6, 3; events {(2, 3)}, {(3, 4)}
+DMFI 5y: no CT 2, CT 3; 8y: no CT 3, CT 4. BCSS 8y: one each.
+Older DMFI by 5y/8y: no CT 2/2, CT 1/2. All ages by 8y: no CT 5, CT 6.
+
+Independent integer recursion:
+36 52 [ '2,3' ] [ '3,4' ]
+37 51 [ '2,3' ] [ '3,4' ]
+38 50 [ '2,3' ] [ '3,4' ]
+39 49 [ '2,3' ] [ '3,4' ]
+40 48 [ '2,3' ] [ '3,4' ]
+41 47 [ '2,3' ] [ '3,4' ]
+Pooled point estimates force two older no-CT events; older CT one by year 5, two by year 8.
