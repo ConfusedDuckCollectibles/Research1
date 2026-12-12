@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Stress-tested the ocean and land carbon uptake trends](ocean-oxygen-station-sensitivity/): the ocean trend stays positive with a flat outgassing correction, while the ocean-versus-land ranking can change in a matched station check.
+
 - [Checked which models support the permafrost boundary](permafrost-boundary-model-support/): the recent departure holds across leave-one-out averages, but the onset of continuous temperature exceedance shifts by decades.
 
 - [Tested a growing power-generation baseline in the 2028 emissions scenario](clean-power-generation-baseline/): the 2027–2028 sign flips at 3.6% growth in the renewable-share conversion, while 2028 stays above 2025. Not a new forecast.

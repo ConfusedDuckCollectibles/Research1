@@ -1,0 +1,13 @@
+25-window published ocean, land: 0.626692 0.172000
+Ocean trend with no outgassing trend / neither outgassing nor metals trend: 0.530488 0.455783
+Slope contributions fossil/outgassing/metals/oxygen residual: -0.458127 0.096204 0.074705 0.913910
+22-window published ocean, budget total, tie threshold, rounding-only bound: 0.596838 0.916206 0.458103 0.013665
+seasonally adjusted, filled
+  three-station reference and pair range: 0.639846 0.504117 0.682882 ('LJO', 'SPO') ('MLO', 'CGO')
+  archive-anchored pairs, low-pair land, low-pair ocean with outgassing trend held flat: 0.461109 0.639874 0.455097 0.392599
+seasonally adjusted, fit
+  three-station reference and pair range: 0.631153 0.493277 0.671850 ('LJO', 'SPO') ('MLO', 'CGO')
+  archive-anchored pairs, low-pair land, low-pair ocean with outgassing trend held flat: 0.458963 0.637535 0.457243 0.390452
+seasonally adjusted, measured only
+  three-station reference and pair range: 0.637054 0.505878 0.681399 ('LJO', 'SPO') ('MLO', 'CGO')
+  archive-anchored pairs, low-pair land, low-pair ocean with outgassing trend held flat: 0.465662 0.641183 0.450544 0.397151
