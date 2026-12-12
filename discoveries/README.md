@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Replayed the POSNOC noninferiority margin](posnoc-analysis-margin/): both changes to the available-case analysis were needed to cross the margin; one additional omission-arm recurrence reverses that sensitivity result.
+
 - [Checked the new geodynamo model archive](geodynamo-calibration-archive/): the latest figure script substitutes surface heat loss for mantle cooling, and the printed transition runs backward on the model clock.
 
 - [Tested stage and follow-up sensitivity in WISDOM](wisdom-stage-ascertainment/): the original noninferiority margin survives every staged-case assignment tested, but counts alone do not recover the later superiority result.
