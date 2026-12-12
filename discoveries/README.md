@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Bounded the ctDNA-only overlap in SURVIVE](survive-ctdna-confirmation-overlap/): the first table allows 1 to 25 of 28 confirmed diagnoses after ctDNA-only positivity; it cannot identify the test’s incremental clinical value.
+
 - [Checked the NEONOD2 interim noninferiority claim](neonod2-five-year-margin/): the reported comparison is not the original five-year test, and the interim curve does not clear an optimistic log–log precision bound.
 
 - [Measured overlap in the Antarctic cavity tipping runs](antarctic-cavity-tipping-overlap/): hotter untipped runs overlap tipping runs by 0.13 C for Ross and 0.53 C for Filchner-Ronne; peak warming alone cannot classify the simulations.
