@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Measured the viewing-angle coverage of a black-hole disk test](gw-disk-orientation-coverage/): at 100 Schwarzschild radii, the paper’s optimistic contour covers about 42% of isotropic directions.
+
 - [Checked the earlier dichloroacetate survival comparison in PDCD](pdcd-dca-survival-sensitivity/): all observed rates favored treatment, but the earlier comparison was too imprecise to determine the benefit after counting follow-up beyond stopping.
 
 - [Compared two period-drift clocks for Ansky’s eruptions](ansky-exact-period-drift/): both fit an increasing period, but after refitting the exact constant-drift clock puts cycle 50 about 17–19 days later.

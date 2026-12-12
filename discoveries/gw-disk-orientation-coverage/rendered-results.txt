@@ -1,0 +1,12 @@
+radius_Rs  undetected_theta_low_deg  undetected_theta_high_deg  uniform_theta_detected  isotropic_detected
+        5                    55.966                     67.456                 0.9362             0.9119
+       10                    60.638                     79.149                 0.8972             0.8490
+       20                    61.277                     89.564                 0.8428             0.7635
+       50                    56.170                    104.043                 0.7340             0.6003
+       75                    51.064                    111.072                 0.6666             0.5060
+      100                    45.319                    117.127                 0.6011             0.4204
+      125                    40.851                    123.220                 0.5424             0.3479
+      150                    33.300                    127.660                 0.4758             0.2766
+Outer 50% crossing for uniform theta: 143.11 Rs
+Outer 50% crossing for isotropic: 75.98 Rs
+3.2–100 Rs [log-radius first, linear radius second; uniform theta then isotropic]: 0.8292 0.7472 0.7408 0.6151
