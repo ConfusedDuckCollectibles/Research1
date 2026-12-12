@@ -1,0 +1,11 @@
+Possible older treated denominators: (81, 82, 83, 84, 85, 86, 87) (66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79)
+Age 75+ risk difference (percentage points): 15.3605 to 17.2214
+Age <75 risk difference (percentage points): 3.0109 to 4.0582
+Common-age standardized risk difference (percentage points): 8.3664 to 8.7864
+Symmetric two-bin age-composition contribution (percentage points): -0.0147 to 0.3052
+Crude long-window risk difference (percentage points): 8.6668
+Short-window count possibilities at printed precision: (3,) (5, 6)
+Added by longer window if nested: Age 75+ excess count: 11 to 16
+Added by longer window if nested: Age <75 excess count: 4 to 10
+Added by longer window if nested: Total excess count: 20 to 21
+Excess events recorded in long but not short, without nesting: 15 to 24
