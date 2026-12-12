@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Exact maximum for genus-seven double covers of the 46-point genus-two curve](genus7-f25-maximal-genus2-double-covers/): the maximum is 84, with an explicit witness and two exact replays. This excludes five candidates for an unrestricted 85-point curve.
+
 - [Swapped solar-neutrino inputs in an exotic-cooling preprint](solar-neutrino-flux-transposition/): two measured channels do not match the cited fit; the underlying model inputs are unverified.
 
 - [No 86-point genus-seven curve over F25](genus7-f25-86-exclusion/): the final five ordinary surface systems have no admissible point-count pair over F25 and F625. The unrestricted range is now 84–85.
