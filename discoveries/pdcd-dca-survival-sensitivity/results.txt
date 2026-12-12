@@ -1,0 +1,13 @@
+row  rate ratio  one-sided p  exact 95% upper bound
+Main     0.0000        0.0262                  1.0193
+S1       0.1319        0.0397                  1.1783
+S2       0.0000        0.0264                  1.0229
+S3       0.1672        0.0877                  1.6899
+S4       0.0000        0.0004                  0.3410
+S5       0.0000        0.0038                  0.5695
+S6       0.0000        0.0345                  1.1475
+S7       0.0000        0.0248                  0.9971
+S8       0.1291        0.0375                  1.1540
+S9       0.0000  suppressed (controls can be reused)
+S10      0.1393  suppressed (controls can be reused)
+Main historical/treated background rate multiplier at one-sided p=.05: 1.333237

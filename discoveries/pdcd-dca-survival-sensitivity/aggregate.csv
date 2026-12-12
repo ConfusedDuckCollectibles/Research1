@@ -1,0 +1,12 @@
+analysis,description,dca_deaths,dca_person_years,control_deaths,control_person_years,p_published_logrank,extend_after_stopping,with_replacement
+Main,Sex- and age-matched,0,59.3,4,39.9,0.027,no,no
+S1,Extended follow-up,1,64.48,5,42.51,0.0357,yes,no
+S2,Exclude 1980s births,0,55.77,4,37.66,0.0255,no,no
+S3,Extended follow-up and exclude 1980s births,1,57.36,4,38.37,0.0899,yes,no
+S4,Age matching,0,68.80,7,33.81,0.0019,no,no
+S5,Full cohorts,0,70.61,7,57.96,0.0030,no,no
+S6,Match sex and follow-up duration,0,59.59,4,45.14,0.0211,no,no
+S7,Impute missing diagnosis age to zero,0,59.34,4,39.06,0.0273,no,no
+S8,Extended follow-up and impute missing diagnosis age to zero,1,64.48,5,41.63,0.0357,yes,no
+S9,Match with replacement,0,67.21,4,47.81,0.0295,no,yes
+S10,Extended follow-up and match with replacement,1,72.35,5,50.38,0.0443,yes,yes
