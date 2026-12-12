@@ -1,0 +1,13 @@
+Mass intervals alone: 135/136 compatible; excluded 8244-12703
+Four masses, effective-radius mass and 5–20 kpc slope: 128/136 compatible
+Witness found with scale <=100 kpc: 126/136 (illustrative cutoff)
+Excluded galaxy | upper slope | min gas-only subtraction, 1e9 solar masses | min / measured HI
+12487-12705 | 0.90 | 12.650 | 0.711
+7815-12705  | 0.79 | 11.545 | 1.326
+8150-6103   | 0.90 | 7.279 | 0.960
+8244-12703  | 0.79 | 12.089 | 1.872
+8258-12704  | 0.72 | 19.384 | 0.886
+8453-12705  | 0.67 | 24.820 | 2.370
+8616-9102   | 0.92 | 10.497 | 0.694
+8994-12705  | 0.91 | 6.596 | 0.239
+Even 1.4 × all measured HI is insufficient after allowing printed rounding: 8244-12703, 8453-12705

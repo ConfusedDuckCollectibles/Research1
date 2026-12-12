@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Tested standard cusps against 136 nearby-galaxy profiles](manga-nfw-shape-census/): 128 fit the released shape intervals; in two of the eight that do not, subtracting all measured atomic gas cannot close the gap under the tested decomposition.
+
 - [Compared public versions of the Can-Prevent-Lung trial](can-prevent-lung-endpoint-audit/): the registry, article and attached protocol describe different primary tests; diameter and volume can classify the same growth differently.
 
 - [Matched apparent pulsar motion from different supernova kicks](j0653-kick-projection/): three modeled histories at the same distance and apparent motion have kicks of 326, 431 and 558 km/s; their unmeasured radial velocities differ.
