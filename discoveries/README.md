@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [No 86-point genus-seven curve over F25](genus7-f25-86-exclusion/): the final five ordinary surface systems have no admissible point-count pair over F25 and F625. The unrestricted range is now 84–85.
+
 - [Which El Niño had the latest carbon-growth peak?](el-nino-carbon-peak-ranking/): the paper’s supplement puts 2023/24 fourth-latest across events with a defined lag, but latest of the five strong nonvolcanic events in the 12-month calculation.
 
 - [Missing-outcome tipping point in TAVI PCI](tavi-pci-missing-outcome-tipping/): all 676 completions stay below the point-estimate margin; the score test fails only with at least 16 more imputed events in the valve-first arm.
