@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Tested red-galaxy kSZ amplitude and shape across apertures](lrg-ksz-aperture-shape/): the central deficit persists when changing aperture cuts; the correlated measurements do not require an extra shape tilt in the fixed-template check.
+
 - [Separated complete response from MRD status in EXCALIBER-RRMM](excaliber-mrd-response-decomposition/): almost all of the 16.75-point combined gain reflects more complete responders; the recorded MRD-negative fraction among responders was about 88% in both arms.
 
 - [Tested a different mass prior on the published KATRIN fits](katrin-physical-mass-prior/): it raises the 90th posterior percentile by about 0.10 eV without changing either spectral model or the official bound.
