@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Integrated the final EMBER-3 breast cancer survival curves](ember3-final-survival-area/): about 3.25 additional months alive within 36 months, distinct from the 11.2-month median gap and not a confirmed survival result.
+
 - [Located the prior sensitivity in ACT × DESI filament lensing](act-desi-satellite-prior/): about 79% of the headline tail probability comes from the lowest tenth of the adopted satellite-fraction prior.
 
 - [Compared the two active MonumenTAL-6 arms](monumental6-active-arms/): the one-year progression-free gap is larger than the survival gap; omitted safety participants cannot erase the observed infection ordering.
