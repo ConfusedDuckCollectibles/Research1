@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Checked which models support the permafrost boundary](permafrost-boundary-model-support/): the recent departure holds across leave-one-out averages, but the onset of continuous temperature exceedance shifts by decades.
+
 - [Tested a growing power-generation baseline in the 2028 emissions scenario](clean-power-generation-baseline/): the 2027–2028 sign flips at 3.6% growth in the renewable-share conversion, while 2028 stays above 2025. Not a new forecast.
 
 - [Separated two factor VIII threshold denominators in ASH 601](hemophilia-fviii-threshold-denominator/): 22.7% is the high-score rate above the cutoff; 74.5% is the fraction of high scorers the cutoff missed in the genotype-positive subgroup.
