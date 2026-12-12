@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Separated complete response from MRD status in EXCALIBER-RRMM](excaliber-mrd-response-decomposition/): almost all of the 16.75-point combined gain reflects more complete responders; the recorded MRD-negative fraction among responders was about 88% in both arms.
+
 - [Tested a different mass prior on the published KATRIN fits](katrin-physical-mass-prior/): it raises the 90th posterior percentile by about 0.10 eV without changing either spectral model or the official bound.
 
 - [Integrated the final EMBER-3 breast cancer survival curves](ember3-final-survival-area/): about 3.25 additional months alive within 36 months, distinct from the 11.2-month median gap and not a confirmed survival result.
