@@ -14,6 +14,7 @@ for f in el.py base.py sections.py fastorb.py auto.py screen.cpp reverse.cpp; do
 for j in "${jobs[@]}"; do wait "$j"; done
 sed 's/int main(){/int oldverify(){/' verify.cpp > helper.cpp
 sed -i '/^F=\[/a F.extend([((3,4),(-3,-2,-1,2)),((3,4),(-2,-3,-1,3))])' el.py
+python3 init.py
 python3 orbits.py
 export OMP_NUM_THREADS="${OMP_NUM_THREADS:-6}"
 jobs=()
