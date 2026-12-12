@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Checked the new geodynamo model archive](geodynamo-calibration-archive/): the latest figure script substitutes surface heat loss for mantle cooling, and the printed transition runs backward on the model clock.
+
 - [Tested stage and follow-up sensitivity in WISDOM](wisdom-stage-ascertainment/): the original noninferiority margin survives every staged-case assignment tested, but counts alone do not recover the later superiority result.
 
 - [Tested 2010 WD81’s Neptune resonance](wd81-neptune-resonance/): the 3:1 phase stays locked across ten million simulated years, while the perihelion angle drifts.
