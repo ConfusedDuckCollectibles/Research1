@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Isolated the ACT temperature penalty on a JWST power-boost model](jwst-boost-act-primary/): temperature drives the fixed-background mismatch, while early-only support or a free smooth temperature residual greatly weakens it.
+
 - [Bounded the ctDNA-only overlap in SURVIVE](survive-ctdna-confirmation-overlap/): the first table allows 1 to 25 of 28 confirmed diagnoses after ctDNA-only positivity; it cannot identify the test’s incremental clinical value.
 
 - [Checked the NEONOD2 interim noninferiority claim](neonod2-five-year-margin/): the reported comparison is not the original five-year test, and the interim curve does not clear an optimistic log–log precision bound.
