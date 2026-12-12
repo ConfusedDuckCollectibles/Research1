@@ -1,0 +1,278 @@
+{
+  "at_12_months_others_later": {
+    "1994/95": 13,
+    "2004/05": 11,
+    "2006/07": 14
+  },
+  "supplement_lags": {
+    "1982/83": 2,
+    "1987/88": 0,
+    "1991/92": null,
+    "1994/95": 13,
+    "1997/98": 4,
+    "2002/03": 1,
+    "2004/05": 11,
+    "2006/07": 14,
+    "2009/10": 4,
+    "2015/16": 2,
+    "2018/19": 5,
+    "2023/24": 7
+  },
+  "oni_strength_of_later_events": {
+    "1994/95": 1.09,
+    "2004/05": 0.7,
+    "2006/07": 0.94
+  },
+  "observed_growth_window_checks": {
+    "4": {
+      "1982/83": {
+        "lag_months": 5,
+        "cumulative_anomaly_ppm": 0.24512
+      },
+      "1987/88": {
+        "lag_months": 10,
+        "cumulative_anomaly_ppm": 1.03594
+      },
+      "1991/92": {
+        "lag_months": 4,
+        "cumulative_anomaly_ppm": -1.23926
+      },
+      "1994/95": {
+        "lag_months": 17,
+        "cumulative_anomaly_ppm": 0.42626
+      },
+      "1997/98": {
+        "lag_months": 5,
+        "cumulative_anomaly_ppm": 1.47011
+      },
+      "2002/03": {
+        "lag_months": 5,
+        "cumulative_anomaly_ppm": 0.46866
+      },
+      "2004/05": {
+        "lag_months": 7,
+        "cumulative_anomaly_ppm": 0.5718
+      },
+      "2006/07": {
+        "lag_months": 8,
+        "cumulative_anomaly_ppm": 0.03159
+      },
+      "2009/10": {
+        "lag_months": 8,
+        "cumulative_anomaly_ppm": -0.02244
+      },
+      "2015/16": {
+        "lag_months": 1,
+        "cumulative_anomaly_ppm": 0.53953
+      },
+      "2018/19": {
+        "lag_months": 8,
+        "cumulative_anomaly_ppm": 0.10582
+      },
+      "2023/24": {
+        "lag_months": 11,
+        "cumulative_anomaly_ppm": 0.84507
+      }
+    },
+    "6": {
+      "1982/83": {
+        "lag_months": 6,
+        "cumulative_anomaly_ppm": 0.43522
+      },
+      "1987/88": {
+        "lag_months": 10,
+        "cumulative_anomaly_ppm": 0.95366
+      },
+      "1991/92": {
+        "lag_months": null,
+        "cumulative_anomaly_ppm": -1.25679
+      },
+      "1994/95": {
+        "lag_months": 16,
+        "cumulative_anomaly_ppm": 0.3936
+      },
+      "1997/98": {
+        "lag_months": 7,
+        "cumulative_anomaly_ppm": 1.45136
+      },
+      "2002/03": {
+        "lag_months": 7,
+        "cumulative_anomaly_ppm": 0.52468
+      },
+      "2004/05": {
+        "lag_months": 8,
+        "cumulative_anomaly_ppm": 0.52285
+      },
+      "2006/07": {
+        "lag_months": 11,
+        "cumulative_anomaly_ppm": 0.10973
+      },
+      "2009/10": {
+        "lag_months": 7,
+        "cumulative_anomaly_ppm": -0.07595
+      },
+      "2015/16": {
+        "lag_months": 1,
+        "cumulative_anomaly_ppm": 0.51103
+      },
+      "2018/19": {
+        "lag_months": 7,
+        "cumulative_anomaly_ppm": 0.05945
+      },
+      "2023/24": {
+        "lag_months": 3,
+        "cumulative_anomaly_ppm": 0.86954
+      }
+    },
+    "8": {
+      "1982/83": {
+        "lag_months": 1,
+        "cumulative_anomaly_ppm": 0.49885
+      },
+      "1987/88": {
+        "lag_months": 6,
+        "cumulative_anomaly_ppm": 0.97048
+      },
+      "1991/92": {
+        "lag_months": null,
+        "cumulative_anomaly_ppm": -1.19316
+      },
+      "1994/95": {
+        "lag_months": 15,
+        "cumulative_anomaly_ppm": 0.40127
+      },
+      "1997/98": {
+        "lag_months": 7,
+        "cumulative_anomaly_ppm": 1.46402
+      },
+      "2002/03": {
+        "lag_months": 6,
+        "cumulative_anomaly_ppm": 0.55421
+      },
+      "2004/05": {
+        "lag_months": 5,
+        "cumulative_anomaly_ppm": 0.48765
+      },
+      "2006/07": {
+        "lag_months": 10,
+        "cumulative_anomaly_ppm": 0.1005
+      },
+      "2009/10": {
+        "lag_months": 5,
+        "cumulative_anomaly_ppm": -0.11751
+      },
+      "2015/16": {
+        "lag_months": 2,
+        "cumulative_anomaly_ppm": 0.45695
+      },
+      "2018/19": {
+        "lag_months": 7,
+        "cumulative_anomaly_ppm": 0.0143
+      },
+      "2023/24": {
+        "lag_months": 9,
+        "cumulative_anomaly_ppm": 0.9027
+      }
+    },
+    "10": {
+      "1982/83": {
+        "lag_months": 2,
+        "cumulative_anomaly_ppm": 0.43001
+      },
+      "1987/88": {
+        "lag_months": 0,
+        "cumulative_anomaly_ppm": 0.96717
+      },
+      "1991/92": {
+        "lag_months": null,
+        "cumulative_anomaly_ppm": -1.20797
+      },
+      "1994/95": {
+        "lag_months": 13,
+        "cumulative_anomaly_ppm": 0.38284
+      },
+      "1997/98": {
+        "lag_months": 3,
+        "cumulative_anomaly_ppm": 1.44866
+      },
+      "2002/03": {
+        "lag_months": 1,
+        "cumulative_anomaly_ppm": 0.57305
+      },
+      "2004/05": {
+        "lag_months": 10,
+        "cumulative_anomaly_ppm": 0.48618
+      },
+      "2006/07": {
+        "lag_months": 12,
+        "cumulative_anomaly_ppm": 0.06434
+      },
+      "2009/10": {
+        "lag_months": 5,
+        "cumulative_anomaly_ppm": -0.07284
+      },
+      "2015/16": {
+        "lag_months": 1,
+        "cumulative_anomaly_ppm": 0.43318
+      },
+      "2018/19": {
+        "lag_months": 5,
+        "cumulative_anomaly_ppm": -0.01119
+      },
+      "2023/24": {
+        "lag_months": 6,
+        "cumulative_anomaly_ppm": 0.87058
+      }
+    },
+    "12": {
+      "1982/83": {
+        "lag_months": 2,
+        "cumulative_anomaly_ppm": 0.41345
+      },
+      "1987/88": {
+        "lag_months": 0,
+        "cumulative_anomaly_ppm": 0.96874
+      },
+      "1991/92": {
+        "lag_months": null,
+        "cumulative_anomaly_ppm": -1.26298
+      },
+      "1994/95": {
+        "lag_months": 13,
+        "cumulative_anomaly_ppm": 0.33802
+      },
+      "1997/98": {
+        "lag_months": 4,
+        "cumulative_anomaly_ppm": 1.36309
+      },
+      "2002/03": {
+        "lag_months": 1,
+        "cumulative_anomaly_ppm": 0.5346
+      },
+      "2004/05": {
+        "lag_months": 11,
+        "cumulative_anomaly_ppm": 0.42796
+      },
+      "2006/07": {
+        "lag_months": 14,
+        "cumulative_anomaly_ppm": -0.00418
+      },
+      "2009/10": {
+        "lag_months": 4,
+        "cumulative_anomaly_ppm": -0.07173
+      },
+      "2015/16": {
+        "lag_months": 2,
+        "cumulative_anomaly_ppm": 0.43426
+      },
+      "2018/19": {
+        "lag_months": 5,
+        "cumulative_anomaly_ppm": 0.00401
+      },
+      "2023/24": {
+        "lag_months": 7,
+        "cumulative_anomaly_ppm": 0.88734
+      }
+    }
+  }
+}

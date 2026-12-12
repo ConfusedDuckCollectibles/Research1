@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Which El Niño had the latest carbon-growth peak?](el-nino-carbon-peak-ranking/): the paper’s supplement puts 2023/24 fourth-latest across events with a defined lag, but latest of the five strong nonvolcanic events in the 12-month calculation.
+
 - [Missing-outcome tipping point in TAVI PCI](tavi-pci-missing-outcome-tipping/): all 676 completions stay below the point-estimate margin; the score test fails only with at least 16 more imputed events in the valve-first arm.
 
 - [Determinant-seven exclusion in the 86-point genus-seven case](genus7-f25-86-determinant-seven-exclusion/): the two-orientation census and singular-divisor calculation reduce the remaining 2,779 marked candidates to 51 determinant-eight cases. The unrestricted bound remains 84–86.
