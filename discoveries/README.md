@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Is the solar dark-matter curve an observed Super-K limit?](solar-absorption-superk-provenance/): the stated statistic uses predicted counts and a background-only rejection threshold, not an observed solar-direction likelihood.
+
 - [Exact maximum for genus-seven double covers of the 46-point genus-two curve](genus7-f25-maximal-genus2-double-covers/): the maximum is 84, with an explicit witness and two exact replays. This excludes five candidates for an unrestricted 85-point curve.
 
 - [Swapped solar-neutrino inputs in an exotic-cooling preprint](solar-neutrino-flux-transposition/): two measured channels do not match the cited fit; the underlying model inputs are unverified.
