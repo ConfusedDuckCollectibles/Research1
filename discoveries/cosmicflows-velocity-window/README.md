@@ -4,6 +4,8 @@ A recent preprint uses galaxy motions to ask whether nearby structure can make d
 
 This is a reproducibility and measurement-window audit. It does **not** establish what input file the authors used, refute the local-flow explanation, or measure dark energy.
 
+**Follow-up:** [Supernova distance test](supernova.md). Neither fixed central flow improves the Pantheon+ Hubble diagram; the DES-Dovekie cross-check is more constraining for the Bézier curve than for the Gaussian-process curve.
+
 ## What the figures show
 
 - [Luongo and Muccino, preprint v1](https://arxiv.org/html/2612.15859v1#S2.SS3): section II.3 describes non-overlapping shells. Equation 15 predicts the speed at one radius from the mass enclosed within it. Appendix A describes extrapolating six source curves from H₀ = 74.6–76.6 to 67.36.

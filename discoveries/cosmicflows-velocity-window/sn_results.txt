@@ -1,0 +1,112 @@
+GP_tot.pdf
+0.025 CMB n1306 null=1155.90517 Om0=0.33407 Om1=0.52522 dchi2_solid=81.57184 best=-0.07014+/-0.10832 dchi2_free=-0.41482
+0.025 HD  n1306 null=1153.62382 Om0=0.32870 Om1=0.51725 dchi2_solid=76.26446 best=-0.02892+/-0.10832 dchi2_free=-0.07092
+0.050 CMB n1052 null=916.32250 Om0=0.33281 Om1=0.47640 dchi2_solid=57.28548 best=0.00265+/-0.12634 dchi2_free=-0.00044
+0.050 HD  n1052 null=915.82201 Om0=0.33289 Om1=0.47629 dchi2_solid=55.93381 best=0.01354+/-0.12653 dchi2_free=-0.01148
+0.100 CMB n959 null=831.50048 Om0=0.34273 Om1=0.36459 dchi2_solid=14.09091 best=0.06148+/-0.26881 dchi2_free=-0.05179
+0.100 HD  n959 null=831.48948 Om0=0.34262 Om1=0.36448 dchi2_solid=13.70871 best=0.07231+/-0.26897 dchi2_free=-0.07143
+Bezier_tot.pdf
+0.025 CMB n1306 null=1155.90517 Om0=0.33407 Om1=0.50630 dchi2_solid=103.07015 best=-0.03966+/-0.09581 dchi2_free=-0.17055
+0.025 HD  n1306 null=1153.62382 Om0=0.32870 Om1=0.49835 dchi2_solid=97.13756 best=-0.00468+/-0.09568 dchi2_free=-0.00240
+0.050 CMB n1052 null=916.32250 Om0=0.33281 Om1=0.45301 dchi2_solid=75.17485 best=0.02384+/-0.10961 dchi2_free=-0.04738
+0.050 HD  n1052 null=915.82201 Om0=0.33289 Om1=0.45290 dchi2_solid=73.64649 best=0.03295+/-0.10971 dchi2_free=-0.09036
+0.100 CMB n959 null=831.50048 Om0=0.34273 Om1=0.33622 dchi2_solid=26.57018 best=0.10669+/-0.17971 dchi2_free=-0.34883
+0.100 HD  n959 null=831.48948 Om0=0.34262 Om1=0.33612 dchi2_solid=26.04915 best=0.11377+/-0.17983 dchi2_free=-0.39588
+
+
+unique keys True True
+matched zCMB 1820 of 1820 Pantheon ID matches 339
+GP_tot.pdf 0.1 1471 dChi2 1.7155 om0,1 0.3181 0.3216 best 0.3335 +/- 0.4657 dChi2best -0.4920
+GP_tot.pdf 0.15 1459 dChi2 1.9302 om0,1 0.3204 0.3121 best -0.5917 +/- 1.0407 dChi2best -0.3176
+GP_tot.pdf 0.2 1444 dChi2 1.9529 om0,1 0.3229 0.3119 best -0.8453 +/- 1.0856 dChi2best -0.5677
+GP_tot.pdf 0.3 1323 dChi2 2.3116 om0,1 0.3436 0.3279 best -1.1626 +/- 1.0808 dChi2best -1.0545
+Bezier_tot.pdf 0.1 1471 dChi2 11.3243 om0,1 0.3181 0.3035 best 0.0985 +/- 0.2694 dChi2best -0.1332
+Bezier_tot.pdf 0.15 1459 dChi2 11.3329 om0,1 0.3204 0.2930 best -0.1111 +/- 0.3247 dChi2best -0.1168
+Bezier_tot.pdf 0.2 1444 dChi2 11.5597 om0,1 0.3229 0.2929 best -0.1489 +/- 0.3295 dChi2best -0.2035
+Bezier_tot.pdf 0.3 1323 dChi2 6.1904 om0,1 0.3436 0.3432 best -0.1040 +/- 0.4363 dChi2best -0.0567
+
+
+GP_tot.pdf
+0.050 Hvol=  5.51 v=   1142 vfig=   1143 HradFixed=  5.87 BAOfRuler=  8.71
+0.100 Hvol=  2.03 v=   1681 vfig=   1683 HradFixed= -2.03 BAOfRuler= -0.87
+0.200 Hvol=  0.19 v=    405 vfig=    404 HradFixed= -0.46 BAOfRuler= -0.90
+0.295 Hvol=  0.18 v=    412 vfig=    413 HradFixed= -0.21 BAOfRuler= -0.26
+0.400 Hvol=  0.25 v=    328 vfig=    327 HradFixed=  0.30 BAOfRuler=  0.46
+0.510 Hvol=  1.81 v=   1097 vfig=   1095 HradFixed=  4.18 BAOfRuler=  5.95
+0.706 Hvol=  1.55 v=   2598 vfig=   2597 HradFixed=  2.37 BAOfRuler=  3.19
+0.934 Hvol= -0.09 v=   2411 vfig=   2412 HradFixed= -1.94 BAOfRuler= -3.28
+1.321 Hvol= -0.14 v=   1542 vfig=   1542 HradFixed= -1.23 BAOfRuler= -2.18
+1.484 Hvol= -0.12 v=   1210 vfig=   1214 HradFixed= -0.92 BAOfRuler= -1.64
+2.330 Hvol= -0.07 v=    448 vfig=    448 HradFixed= -0.35 BAOfRuler= -0.66
+0.025–2.26 n1306 k1 flow: dchi2_fixed=199.72 amp=-0.157 +-0.081, dchi2_free=-3.77
+0.025–2.26 n1306 k1 homog: dchi2_fixed=100.22 amp=-0.188 +-0.117, dchi2_free=-2.57
+0.025–2.26 n1306 k2 flow: dchi2_fixed=102.70 amp=-0.118 +-0.110, dchi2_free=-1.16
+0.025–2.26 n1306 k2 homog: dchi2_fixed=29.90 amp=-0.079 +-0.197, dchi2_free=-0.16
+0.025–2.26 n1306 k5 flow: dchi2_fixed=89.91 amp=-0.066 +-0.112, dchi2_free=-0.34
+0.025–2.26 n1306 k5 homog: dchi2_fixed=25.87 amp=-0.011 +-0.199, dchi2_free=-0.00
+0.05–2.26 n1052 k1 flow: dchi2_fixed=101.80 amp=-0.060 +-0.105, dchi2_free=-0.33
+0.05–2.26 n1052 k1 homog: dchi2_fixed=59.39 amp=-0.083 +-0.140, dchi2_free=-0.35
+0.05–2.26 n1052 k2 flow: dchi2_fixed=63.08 amp=-0.009 +-0.127, dchi2_free=-0.01
+0.05–2.26 n1052 k2 homog: dchi2_fixed=21.35 amp=0.028 +-0.210, dchi2_free=-0.02
+0.05–2.26 n1052 k5 flow: dchi2_fixed=61.07 amp=0.001 +-0.128, dchi2_free=-0.00
+0.05–2.26 n1052 k5 homog: dchi2_fixed=20.14 amp=0.048 +-0.212, dchi2_free=-0.05
+0.1–2.26 n959 k1 flow: dchi2_fixed=22.93 amp=-0.019 +-0.213, dchi2_free=-0.01
+0.1–2.26 n959 k1 homog: dchi2_fixed=23.11 amp=-0.054 +-0.219, dchi2_free=-0.06
+0.1–2.26 n959 k2 flow: dchi2_fixed=17.31 amp=0.051 +-0.228, dchi2_free=-0.05
+0.1–2.26 n959 k2 homog: dchi2_fixed=8.48 amp=0.125 +-0.297, dchi2_free=-0.18
+0.1–2.26 n959 k5 flow: dchi2_fixed=14.20 amp=0.051 +-0.252, dchi2_free=-0.04
+0.1–2.26 n959 k5 homog: dchi2_fixed=6.63 amp=0.123 +-0.337, dchi2_free=-0.13
+0.025–0.4 n999 k1 flow: dchi2_fixed=189.67 amp=-0.169 +-0.084, dchi2_free=-4.04
+0.025–0.4 n999 k1 homog: dchi2_fixed=85.36 amp=-0.194 +-0.127, dchi2_free=-2.31
+0.025–0.4 n999 k2 flow: dchi2_fixed=42.33 amp=-0.205 +-0.182, dchi2_free=-1.26
+0.025–0.4 n999 k2 homog: dchi2_fixed=4.32 amp=0.118 +-0.421, dchi2_free=-0.08
+0.025–0.4 n999 k5 flow: dchi2_fixed=40.62 amp=-0.185 +-0.184, dchi2_free=-1.02
+0.025–0.4 n999 k5 homog: dchi2_fixed=5.48 amp=0.013 +-0.422, dchi2_free=-0.00
+0.1–0.8 n930 k1 flow: dchi2_fixed=23.79 amp=-0.039 +-0.213, dchi2_free=-0.03
+0.1–0.8 n930 k1 homog: dchi2_fixed=24.92 amp=-0.110 +-0.221, dchi2_free=-0.25
+0.1–0.8 n930 k2 flow: dchi2_fixed=13.54 amp=0.135 +-0.232, dchi2_free=-0.34
+0.1–0.8 n930 k2 homog: dchi2_fixed=2.75 amp=0.360 +-0.319, dchi2_free=-1.28
+0.1–0.8 n930 k5 flow: dchi2_fixed=12.43 amp=0.103 +-0.253, dchi2_free=-0.16
+0.1–0.8 n930 k5 homog: dchi2_fixed=2.69 amp=0.334 +-0.351, dchi2_free=-0.91
+Bezier_tot.pdf
+0.050 Hvol=  5.45 v=   1142 vfig=   1144 HradFixed=  5.71 BAOfRuler=  8.57
+0.100 Hvol=  2.54 v=   1734 vfig=   1734 HradFixed= -0.73 BAOfRuler=  0.57
+0.200 Hvol= -1.40 v=     31 vfig=     31 HradFixed= -4.29 BAOfRuler= -6.26
+0.295 Hvol=  1.16 v=    -92 vfig=    -92 HradFixed=  3.64 BAOfRuler=  5.38
+0.400 Hvol=  3.03 v=   1892 vfig=   1892 HradFixed=  6.44 BAOfRuler=  9.62
+0.510 Hvol=  2.38 v=   3546 vfig=   3546 HradFixed=  3.08 BAOfRuler=  5.41
+0.706 Hvol=  0.36 v=   3477 vfig=   3477 HradFixed= -1.96 BAOfRuler= -2.94
+0.934 Hvol=  0.05 v=   2263 vfig=   2263 HradFixed= -1.41 BAOfRuler= -2.61
+1.321 Hvol=  0.23 v=   1711 vfig=   1711 HradFixed= -0.20 BAOfRuler= -0.67
+1.484 Hvol=  0.09 v=   1568 vfig=   1568 HradFixed= -0.48 BAOfRuler= -1.05
+2.330 Hvol= -0.16 v=    383 vfig=    383 HradFixed= -0.60 BAOfRuler= -1.02
+0.025–2.26 n1306 k1 flow: dchi2_fixed=206.59 amp=-0.128 +-0.078, dchi2_free=-2.68
+0.025–2.26 n1306 k1 homog: dchi2_fixed=97.39 amp=-0.146 +-0.115, dchi2_free=-1.62
+0.025–2.26 n1306 k2 flow: dchi2_fixed=127.15 amp=-0.077 +-0.095, dchi2_free=-0.65
+0.025–2.26 n1306 k2 homog: dchi2_fixed=38.78 amp=-0.016 +-0.163, dchi2_free=-0.01
+0.025–2.26 n1306 k5 flow: dchi2_fixed=112.35 amp=-0.030 +-0.097, dchi2_free=-0.10
+0.025–2.26 n1306 k5 homog: dchi2_fixed=33.43 amp=0.047 +-0.165, dchi2_free=-0.08
+0.05–2.26 n1052 k1 flow: dchi2_fixed=108.70 amp=-0.023 +-0.098, dchi2_free=-0.05
+0.05–2.26 n1052 k1 homog: dchi2_fixed=56.38 amp=-0.025 +-0.136, dchi2_free=-0.03
+0.05–2.26 n1052 k2 flow: dchi2_fixed=81.46 amp=0.019 +-0.109, dchi2_free=-0.03
+0.05–2.26 n1052 k2 homog: dchi2_fixed=27.47 amp=0.085 +-0.174, dchi2_free=-0.24
+0.05–2.26 n1052 k5 flow: dchi2_fixed=79.39 amp=0.027 +-0.109, dchi2_free=-0.06
+0.05–2.26 n1052 k5 homog: dchi2_fixed=26.10 amp=0.101 +-0.175, dchi2_free=-0.33
+0.1–2.26 n959 k1 flow: dchi2_fixed=33.51 amp=0.077 +-0.159, dchi2_free=-0.24
+0.1–2.26 n959 k1 homog: dchi2_fixed=21.26 amp=0.079 +-0.199, dchi2_free=-0.16
+0.1–2.26 n959 k2 flow: dchi2_fixed=31.74 amp=0.094 +-0.160, dchi2_free=-0.35
+0.1–2.26 n959 k2 homog: dchi2_fixed=12.21 amp=0.195 +-0.224, dchi2_free=-0.76
+0.1–2.26 n959 k5 flow: dchi2_fixed=26.74 amp=0.105 +-0.172, dchi2_free=-0.38
+0.1–2.26 n959 k5 homog: dchi2_fixed=9.17 amp=0.217 +-0.249, dchi2_free=-0.76
+0.025–0.4 n999 k1 flow: dchi2_fixed=207.45 amp=-0.142 +-0.079, dchi2_free=-3.25
+0.025–0.4 n999 k1 homog: dchi2_fixed=93.79 amp=-0.159 +-0.119, dchi2_free=-1.79
+0.025–0.4 n999 k2 flow: dchi2_fixed=53.39 amp=-0.106 +-0.151, dchi2_free=-0.49
+0.025–0.4 n999 k2 homog: dchi2_fixed=4.98 amp=0.222 +-0.334, dchi2_free=-0.44
+0.025–0.4 n999 k5 flow: dchi2_fixed=51.16 amp=-0.086 +-0.151, dchi2_free=-0.32
+0.025–0.4 n999 k5 homog: dchi2_fixed=6.07 amp=0.160 +-0.335, dchi2_free=-0.23
+0.1–0.8 n930 k1 flow: dchi2_fixed=33.02 amp=0.083 +-0.159, dchi2_free=-0.28
+0.1–0.8 n930 k1 homog: dchi2_fixed=22.25 amp=0.058 +-0.199, dchi2_free=-0.08
+0.1–0.8 n930 k2 flow: dchi2_fixed=28.79 amp=0.128 +-0.161, dchi2_free=-0.64
+0.1–0.8 n930 k2 homog: dchi2_fixed=6.92 amp=0.316 +-0.230, dchi2_free=-1.88
+0.1–0.8 n930 k5 flow: dchi2_fixed=26.01 amp=0.116 +-0.172, dchi2_free=-0.45
+0.1–0.8 n930 k5 homog: dchi2_fixed=6.09 amp=0.307 +-0.252, dchi2_free=-1.49
