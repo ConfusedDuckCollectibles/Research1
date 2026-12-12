@@ -4,6 +4,8 @@ Original, reproducible findings whose scope and limits are documented.
 
 - [Exact maximum: 84 points for genus seven over F25](genus7-f25-maximum/): the last 85-point case is ruled out by exact searches and a parity obstruction for a double cover.
 
+- [Where the first year went in OptiTROP-Breast03](optitrop-breast03-first-year-time/): about 2.74 more months before progression, while time alive overall differed by 0.31 months at the interim cut; a survival benefit is not established.
+
 - [Do two bands agree on which black hole is feeding faster?](mgb2016-accretion-normalization/): the ultraviolet and X-ray estimates rank the MG B2016+112 pair oppositely when the same lens-corrected mass scale is used.
 
 - [One 85-point genus-seven candidate remains](genus7-f25-85-ordinary-det5-exclusion/): excludes the determinant-five type by exact counts and an order-five symmetry; the maximum is still 84 or 85.
