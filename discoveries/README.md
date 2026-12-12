@@ -253,7 +253,7 @@ Original, reproducible findings whose scope and limits are documented.
 
 - [Uranus η-ring occultation tests](uranus-eta-ring-occultation-tests/): the candidate ripple predicts five later dates better than a constant baseline, but is less unusual when measurements are weighted or centered by date.
 
-- [MASTERPLAN progression and survival bounds](masterplan-progression-state-bounds/): survival gaps at 12 and 18 months persist under all censoring assignments; a separate Figure 2 risk-table label exceeds the entire control arm.
+- [MASTERPLAN progression and survival bounds](masterplan-progression-state-bounds/): survival gaps at 12 and 18 months persist under all censoring assignments; an appendix replay also bounds the 12-month local first-event gap and checks conflicting risk tables.
 
 - [No 88-point genus-seven curve over F25](genus7-f25-88-exclusion/): a quaternionic-lattice and split-cover exclusion lowers the upper bound to 87; the exact maximum is still open.
 

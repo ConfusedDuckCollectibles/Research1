@@ -35,3 +35,21 @@ In the publisher's Figure 2, the control row at month 12 prints **31 (1)**. Only
 ## Replay
 
 Requires Python 3 with NumPy ≥2 and Pillow. Poppler (`pdftotext`) and Tesseract enable the optional text and OCR checks. Run `python -B replay.py` in this directory. The script downloads and verifies the three publisher inputs (or accepts a local cache path as its argument). No publisher images, PDFs, or patient records are redistributed here. See [results.txt](results.txt) for an example run. Figure 3 risk-table values are manually transcribed in [bounds.py](bounds.py); checking that transcription against the publisher is part of any independent replication.
+
+## Follow-up: recovering the 12-month locoregional counts
+
+The supplementary subgroup curves and the main figure both imply **9 recorded local or regional first events among 49 people assigned to SBRT, versus 13 among 25 controls**, by the 12-month tick on the published analysis clock. This is an observed first-event count, not a reinterpretation of the adjusted hazard ratio. [Appendix 1 curves and Appendix 4 table](https://ars.els-cdn.com/content/image/1-s2.0-S1470204526005322-mmc1.pdf) yield the counts independently in two ways: by replaying the PDF's curve jumps, and by using the displayed incidence estimates and censor counts to bound how many events an Aalen–Johansen curve can represent.
+
+| Baseline clinical classification | Assigned SBRT: local first, competing first, censored | Control: local first, competing first, censored |
+| --- | ---: | ---: |
+| Potentially operable | 6, 7, 4 | 9, 4, 0 |
+| Inoperable | 3, 3, 5 | 4, 3, 1 |
+| Pooled appendix rows | 9, 10, 9 | 13, 7, 1 |
+
+Distant-first progression or death before local recurrence counts as a competing event; synchronous local and distant progression can count as a local event under the trial definition. Using the larger censor count printed in the appendix, **even if all nine censored SBRT participants had an otherwise unrecorded local first event by month 12 and no censored controls did, the gap would still favor SBRT by 15.27 percentage points** (18/49 versus 13/25). This is an outcome-completion bound for this sample, not a confidence interval or a claim about statistical significance under every completion.
+
+The observed competing-event fraction was also lower in the SBRT arm in the appendix (10/49 versus 7/25). The main figure gives the same direction if its valid flanking control risk counts, 6 and 3, bracket the true month-12 risk count: 9/49 versus between 5/25 and 8/25. So the observed first-event difference was not accompanied by a greater *fraction* of patients assigned to SBRT recording a competing event first. That does not identify what would have happened without competing events, establish a survival mechanism, or rule out differences in timing or detection. If the question is local recurrence **regardless of whether distant disease was documented first**, individual follow-up is missing. It would take at least 17 extra SBRT local events among the 19 censored or competing-first appendix slots, with none added to controls, to overturn the crude direction. Counting deaths among those slots is deliberately conservative; deaths cannot be followed by recurrence.
+
+The [main Figure 2](https://ars.els-cdn.com/content/image/1-s2.0-S1470204526005322-gr2_lrg.jpg) and the pooled subgroup risk tables differ at other ticks too. At 12 months the SBRT arm shows 23 at risk and 8 censored in the main figure, versus 21 and 9 when subgroup rows are summed. The control subgroup rows sum to 4 at risk and 1 censored, but **4 is not a verified correction** for the invalid main-figure label. We do not know whether chart construction, time handling, or a different convention explains the discrepancies.
+
+Replay the follow-up with `python -B recurrence_bound.py` (Python 3 and PyMuPDF). The script verifies the publisher PDF and does not redistribute it. See [example output](recurrence_results.txt). This aggregate audit has not been independently peer reviewed.

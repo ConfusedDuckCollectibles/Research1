@@ -1,0 +1,6 @@
+potentially operable [(31, 14, 4, 6, 7), (17, 4, 0, 9, 4)]
+inoperable [(18, 7, 5, 3, 3), (8, 0, 1, 4, 3)]
+pooled appendix (N, at risk, censored, local first, competing first) [(49, 21, 9, 9, 10), (25, 4, 1, 13, 7)]
+main Figure 2 competing-first: 9/49 vs 5 to 8 /25, conditional on flanking risk counts
+control minus SBRT, all censor completions, pp: 15.2653 37.6327
+minimum extra SBRT local events needed to overturn the crude gap: 17 out of 19 censored or competing-first slots (assuming none added to control)
