@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Located the prior sensitivity in ACT × DESI filament lensing](act-desi-satellite-prior/): about 79% of the headline tail probability comes from the lowest tenth of the adopted satellite-fraction prior.
+
 - [Compared the two active MonumenTAL-6 arms](monumental6-active-arms/): the one-year progression-free gap is larger than the survival gap; omitted safety participants cannot erase the observed infection ordering.
 
 - [Measured the viewing-angle coverage of a black-hole disk test](gw-disk-orientation-coverage/): at 100 Schwarzschild radii, the paper’s optimistic contour covers about 42% of isotropic directions.
