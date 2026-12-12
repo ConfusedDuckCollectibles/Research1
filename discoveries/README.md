@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [An ordinary surface obstruction in the remaining 86-point genus-seven case](genus7-f25-86-ordinary-surface-exclusion/): 2,420 marked lattice candidates force one surface system; all 712 sections there with 86 points are singular. Other candidates remain.
+
 - [How black-hole siren growth affects lens calibration](hubble-siren-growth-lens-calibration/): an eightfold spectral-only information increase gives about 9% uncertainty with the current bright siren and lens sample, versus about 5.4% when the full calibration improves together.
 
 - [What restored blood flow can explain in stroke-cooling trials](stroke-cooling-reperfusion-bounds/): all compatible CHILL-ART tables favor cooling among observed reperfusers, but neither study identifies a benefit among people who would reperfuse under either assignment.

@@ -1,0 +1,6 @@
+5,225 representatives; mass 160120367/165888
+43,373 marked norm-three complements
+26,973 short-map exclusions; 11,201 low-determinant exclusions
+2,420 surface-class exclusions; 2,779 unexcluded by these tests
+10,172,526 sections; 712 points=86 hits; all 712 have two distinct rational singular points
+hit-set SHA-256 d400a172832f05669977af140291616e7ce4ac081adb696309833ef3ae39c272
