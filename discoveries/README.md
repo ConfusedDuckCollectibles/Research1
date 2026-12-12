@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Determinant-seven exclusion in the 86-point genus-seven case](genus7-f25-86-determinant-seven-exclusion/): the two-orientation census and singular-divisor calculation reduce the remaining 2,779 marked candidates to 51 determinant-eight cases. The unrestricted bound remains 84–86.
+
 - [Which baseline changes the European cooling answer?](amoc-cooling-baseline-coverage/): at 75% Atlantic overturning weakening under the low-emissions case, most model estimates put 28 of 34 winter country masks below 1991–2020, versus five below 1850–1899. This is conditional, not a forecast.
 
 - [When does a second opinion help an AI draft?](clinical-ai-second-opinion-bounds/): in a neonatal benchmark, at least 238 initially near-expert estimates moved farther with a tentative wrong suggestion but not with a neutral follow-up; mean error and regression counts can favor different review policies.
