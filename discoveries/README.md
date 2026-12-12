@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Recovered the events outside survodutide’s shorter follow-up window](synchronize-cvot-followup-windows/): the extra observed time had a higher crude cardiovascular event rate on survodutide, without establishing a stopping effect or changing the primary result.
+
 - [Tested the input cutoff in a forest dark-energy fit](priya-eboss-support/): public code clamps the response below its stated support; withholding or reweighting those data is not equivalent in a public-emulator replay.
 
 - [Separated the lidERA discontinuation and symptom findings](lidera-discontinuation-symptoms/): most of the overall difference is in pain-coded stops; timing and questionnaire bounds narrow what can be claimed.
