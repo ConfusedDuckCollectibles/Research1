@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Two 85-point Weil types excluded on the maximal elliptic surface](genus7-f25-85-rank3-surface-exclusion/): two-map lattices reduce to determinant-six and singular determinant-seven systems, none with the required point counts.
+
 - [No 85-point cyclic cubic cover of the maximal elliptic curve](genus7-f25-cyclic-cubic-76/): among genus-seven cyclic cubic covers with point count 1 modulo 3, the maximum is exactly 76. The unrestricted genus-seven case remains open.
 
 - [Is the solar dark-matter curve an observed Super-K limit?](solar-absorption-superk-provenance/): the stated statistic uses predicted counts and a background-only rejection threshold, not an observed solar-direction likelihood.
