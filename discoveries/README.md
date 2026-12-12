@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Measured overlap in the Antarctic cavity tipping runs](antarctic-cavity-tipping-overlap/): hotter untipped runs overlap tipping runs by 0.13 C for Ross and 0.53 C for Filchner-Ronne; peak warming alone cannot classify the simulations.
+
 - [Replayed the POSNOC noninferiority margin](posnoc-analysis-margin/): both changes to the available-case analysis were needed to cross the margin; one additional omission-arm recurrence reverses that sensitivity result.
 
 - [Checked the new geodynamo model archive](geodynamo-calibration-archive/): the latest figure script substitutes surface heat loss for mantle cooling, and the printed transition runs backward on the model clock.
