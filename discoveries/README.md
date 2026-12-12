@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Do two bands agree on which black hole is feeding faster?](mgb2016-accretion-normalization/): the ultraviolet and X-ray estimates rank the MG B2016+112 pair oppositely when the same lens-corrected mass scale is used.
+
 - [Two ordinary 85-point Weil types excluded](genus7-f25-85-ordinary-det4-exclusion/): all 96 candidate divisors with 85 points are singular; two possible Weil types remain.
 
 - [Five ramified 85-point Weil types excluded](genus7-f25-85-ramified-surface-exclusion/): four candidate types now remain; the unrestricted genus-seven maximum is still 84 or 85.
