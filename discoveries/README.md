@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Separated the lidERA discontinuation and symptom findings](lidera-discontinuation-symptoms/): most of the overall difference is in pain-coded stops; timing and questionnaire bounds narrow what can be claimed.
+
 - [Separated two projected slopes in a dark-halo lensing test](lensing-projected-slope/): the plotted theoretical trace uses a local derivative, while the B1938+666 observation uses a mass-weighted interior slope.
 
 - [Recovered the event counts behind MINDACT UltraLow](mindact-ultralow-event-counts/): the younger eight-year comparison rests on seven observed events; it does not establish treatment equivalence.

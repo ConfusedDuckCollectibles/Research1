@@ -1,0 +1,27 @@
+Safety: arm event counts; SOC minus G percentage points
+AE discontinuation 110 171 2.9051
+coded musculoskeletal pain 33 82 2.3518
+AE discontinuation without that code 77 89 0.5534
+Fraction of observed risk difference in pain category (%) 80.9523
+PRO: G minus SOC percentage points; exact feasible ranges
+Severe joint pain reported item comparison -8.4746
+  all outside item unknown range -48.6553 36.2500 first G-only added positive to reverse 3
+  only survey noncompleters unknown range -43.2008 26.8750 first G-only added positive to reverse 3
+Very much bothered reported item comparison -8.0995
+  survey noncompleters unknown range -44.6591 25.4167 first G-only added positive to reverse 4
+Fraction represented by the symptom denominator, if nested in safety AE stops (%) 53.6364 34.5029
+Timing: printed cumulative percentages at months 6, 12, 18, 24
+Giredestrant 6-month share of 24-month cumulative percentage (rounding only) 34.0659 37.0787
+SOC 6-month share of 24-month cumulative percentage (rounding only) 38.4615 40.4255
+SOC minus G cumulative gap and pain-coded fraction, point estimates
+6 1.2 0.9 75.0000
+12 2.0 1.5 75.0000
+18 2.2 1.7 77.2727
+24 2.6 2.1 80.7692
+
+Safety differences 2.9051 2.3518 0.5534 80.9523
+Severe joint pain/all outside item unknown -48.6553 36.2500 3
+Severe joint pain/only questionnaire noncompletion -43.2008 26.8750 3
+Very much bothered/only questionnaire noncompletion -44.6591 25.4167 4
+Giredestrant timing 34.0659 37.0787
+SOC timing 38.4615 40.4255
