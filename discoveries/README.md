@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Separated proxy evidence from averaging in Arctic winter sea-ice projections](arctic-march-ice-weighting-baseline/): under SSP5, the late-century 95% ensemble-mean band narrows by about 18% against its matching prior, versus 83% against the individual-model spread.
+
 - [Bounded the effect of shared errors on the galaxy bulk-flow anomaly](bulk-flow-covariance-envelope/): the same published error bars permit 1.92 sigma in a certified extremal construction or 4.08 sigma under a nested-shell proxy. Neither reconstructs the survey covariance.
 
 - [Bounded early completion with a negative year-two leukemia blood test in MAJIC](majic-early-completion-mrd/): at the stricter threshold, at least 104 of 301 with VO versus at most 67 of 306 with AV, using the reconstructed denominators. Not a survival result.
