@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Replayed the accretion estimates for a distant pair of black holes](mg-b2016-accretion-consistency/): the published X-ray inputs imply at least eight times the quoted narrow-band luminosity for one source under the stated model; the evidence for two nuclei is unaffected.
+
 - [Separated proxy evidence from averaging in Arctic winter sea-ice projections](arctic-march-ice-weighting-baseline/): under SSP5, the late-century 95% ensemble-mean band narrows by about 18% against its matching prior, versus 83% against the individual-model spread.
 
 - [Bounded the effect of shared errors on the galaxy bulk-flow anomaly](bulk-flow-covariance-envelope/): the same published error bars permit 1.92 sigma in a certified extremal construction or 4.08 sigma under a nested-shell proxy. Neither reconstructs the survey covariance.
