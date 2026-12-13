@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [Checked whether seismic peaks match known white-dwarf binaries](seismic-binary-frequency-audit/): two reported frequencies fall outside the ranges allowed by optical timing and Earth’s motion; the peaks’ origin remains unknown.
+
 - [Replayed the accretion estimates for a distant pair of black holes](mg-b2016-accretion-consistency/): the published X-ray inputs imply at least eight times the quoted narrow-band luminosity for one source under the stated model; the evidence for two nuclei is unaffected.
 
 - [Separated proxy evidence from averaging in Arctic winter sea-ice projections](arctic-march-ice-weighting-baseline/): under SSP5, the late-century 95% ensemble-mean band narrows by about 18% against its matching prior, versus 83% against the individual-model spread.
