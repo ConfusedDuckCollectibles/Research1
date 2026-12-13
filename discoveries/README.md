@@ -2,6 +2,8 @@
 
 Original, reproducible findings whose scope and limits are documented.
 
+- [A five-point test of a no-dark-matter galaxy model](ndgr-ngc2403-shape-test/): exact SPARC checks rule out the tested cylindrical interior and two simple Kepler continuations for NGC 2403; the broader dark-matter question remains open.
+
 - [Checked whether seismic peaks match known white-dwarf binaries](seismic-binary-frequency-audit/): two reported frequencies fall outside the ranges allowed by optical timing and Earth’s motion; the peaks’ origin remains unknown.
 
 - [Replayed the accretion estimates for a distant pair of black holes](mg-b2016-accretion-consistency/): the published X-ray inputs imply at least eight times the quoted narrow-band luminosity for one source under the stated model; the evidence for two nuclei is unaffected.
